@@ -76,6 +76,10 @@ def extract(items: list[Article]) -> list[Pair]:
             for j, m in enumerate(tokens):
                 word = m.group().upper()
                 hint = HINT.get(word)
+                if word == "BRIDGE" and j and tokens[j - 1].group().lower() == "to":
+                    continue
+                if word == "GAMES" and "game" in line.lower().replace("games", ""):
+                    continue
                 if not 3 <= len(word) <= 9 or word in STOP or len(set(word)) < 3:
                     continue
                 named = (
@@ -108,6 +112,20 @@ def extract(items: list[Article]) -> list[Pair]:
                         r"\b(?:a|an|and|for|with|in|on|the|to|of|at|by|from|as|over|after|will|is|has|its|their|that|under|into|or|was|during|his|her|through|between)$",
                         phrase,
                         re.IGNORECASE,
+                    )
+                ):
+                    continue
+                if i and not (heads - STOP - {word}).intersection(
+                    t.upper() for t in TOKEN.findall(phrase)
+                ):
+                    continue
+                if (
+                    i
+                    and not hint
+                    and word not in heads
+                    and not any(
+                        t.istitle() and t.upper() not in STOP
+                        for t in TOKEN.findall(phrase)
                     )
                 ):
                     continue

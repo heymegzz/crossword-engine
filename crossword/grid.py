@@ -206,7 +206,7 @@ def portfolio(pool: list[Pair], seed: int = 73, limit: int = 100) -> list[Layout
                     extra = len(pair.answer) + len(board) - len(trial) - 1
                     score = (
                         pair.quality
-                        + 0.95 * (pair.article.topic not in topics)
+                        + 1.6 * (pair.article.topic not in topics)
                         + extra
                         + 2.3 * rng.random()
                     )
