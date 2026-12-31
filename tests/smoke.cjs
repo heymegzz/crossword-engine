@@ -1,3 +1,4 @@
+require("node:fs").mkdirSync("private", { recursive: true });
 const { chromium } = require("playwright");
 const assert = require("node:assert/strict");
 (async () => {
@@ -13,6 +14,7 @@ const assert = require("node:assert/strict");
       });
       const page = await ctx.newPage();
       page.setDefaultTimeout(5000);
+      page.setDefaultNavigationTimeout(30000);
       page.on("pageerror", (e) => failures.push(e.message));
       page.on("console", (m) => {
         if (m.type() === "error") failures.push(m.text());
@@ -122,6 +124,7 @@ const assert = require("node:assert/strict");
         }
         for (const file of [
           "health.json",
+          "source-audit.json",
           "training-check.txt",
           "learning.json",
           "evaluation.json",

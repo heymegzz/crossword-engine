@@ -53,6 +53,22 @@ class Artifacts(TestCase):
                 self.assertEqual(e["after"][f], [a + ch["hits"], b + ch["misses"]])
         self.assertEqual(signature(log[-1]["after"]), meta["frozen"])
 
+    def test_second_source_check(self):
+        for name in ["source-audit.json", "final-sources.json"]:
+            if name.startswith("final") and load(API / "index.json")["kind"] != "final":
+                continue
+            records = load(API / name)
+            self.assertEqual(len(records), 24 if name.startswith("final") else 64)
+            for row in records:
+                p = load(API / "answers" / (row["puzzle"] + ".json"))
+                w = next(w for w in p["words"] if w["id"] == row["word"])
+                self.assertTrue(row["verified"])
+                self.assertEqual(row["url"], w["source"]["url"])
+                self.assertEqual(row["published"][:10], p["news_date"])
+                self.assertEqual(
+                    row["modified"][:10] != p["news_date"], row["later_day_edit"]
+                )
+
     def test_dates_and_release_safety(self):
         with patch("crossword.release.evaluate") as evaluate:
             with self.assertRaises(ValueError):
