@@ -25,11 +25,17 @@ def main() -> None:
     check = sub.add_parser("check")
     check.add_argument("folder", type=Path)
     check.add_argument("--checker", type=Path, default=CHECKER)
+    release = sub.add_parser("finalize")
+    release.add_argument("--submit", required=True)
     args = parser.parse_args()
     if args.task == "train":
         train(args.out)
     elif args.task == "check":
         print(audit(args.folder, args.checker))
+    elif args.task == "finalize":
+        from .release import finalize
+
+        finalize(args.submit)
     else:
         evaluate(args.training, args.out, getattr(args, "submit", None))
 

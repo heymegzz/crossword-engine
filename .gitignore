@@ -10,3 +10,4 @@ private/
 runs/
 .DS_Store
 *.pyc
+build/
