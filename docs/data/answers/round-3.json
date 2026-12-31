@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-22",
+  "grid": [
+    "ANKUR####",
+    "##E#A#B##",
+    "##RAJKOT#",
+    "##A#A#A##",
+    "##L###R##",
+    "#MADRID##",
+    "##M#O####",
+    "###GAMES#",
+    "####D####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "ANKUR",
+      "clue": "Indian Air Force inducts indigenous HTT- 40 basic trainer aircraft – ___ in Chennai",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian Air Force inducts indigenous HTT- 40 basic trainer aircraft – Ankur in Chennai",
+        "url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-at-air-force-station-tambaram-today/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "KERALAM",
+      "clue": "State · Bird flu confirmed in Kollam district of ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bird flu confirmed in Kollam district of Keralam",
+        "url": "https://newsonair.gov.in/bird-flu-confirmed-in-kollam-district-of-keralam/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "RAJA",
+      "clue": "… resolution, introduced by Congressman ___ Krishnamoorthi, received bipartisan support, including …",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US House passes resolution recognising Indian American contributions",
+        "url": "https://newsonair.gov.in/us-house-passes-resolution-recognising-indian-american-contributions/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "BOARD",
+      "clue": "… Committee of the National ___ for Wildlife in New Delhi",
+      "topic": "other",
+      "source": {
+        "title": "Environment Minister Bhupender Yadav chairs 93rd meeting of Standing Committee of National Board for Wildlife",
+        "url": "https://newsonair.gov.in/environment-minister-bhupender-yadav-chairs-93rd-meeting-of-standing-committee-of-national-board-for-wildlife/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "RAJKOT",
+      "clue": "City · India defeats Sri Lanka in first T20 International in ___",
+      "topic": "sports",
+      "source": {
+        "title": "India defeats Sri Lanka in first T20 International in Rajkot",
+        "url": "https://newsonair.gov.in/t20i-indian-men-defeat-lanka-by-five-wickets-in-first-match/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "MADRID",
+      "clue": "City · … India at Iberseries and Platino Industria in ___ in September 2025",
+      "topic": "entertainment",
+      "source": {
+        "title": "Indian film ‘The Dragon Letter’ shortlisted in Live Action Short Film category for 99th Academy Awards 2027",
+        "url": "https://newsonair.gov.in/indian-film-the-dragon-letter-shortlisted-in-live-action-short-film-category-for-99th-academy-awards-2027/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "ROAD",
+      "clue": "Transport · Delhi govt announces 10-point ___ Safety Action Plan following DTC bus accident",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delhi govt announces 10-point Road Safety Action Plan following DTC bus accident",
+        "url": "https://newsonair.gov.in/delhi-govt-announces-10-point-road-safety-action-plan-following-dtc-bus-accident/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "GAMES",
+      "clue": "Event · The ___ were held from December 11 to 22, 2026, across six host …",
+      "topic": "sports",
+      "source": {
+        "title": "Closing ceremony of 8th Edition of Khelo India Youth Games 2026 to be held in Hyderabad",
+        "url": "https://newsonair.gov.in/closing-ceremony-of-8th-edition-of-khelo-india-youth-games-2026-to-be-held-in-hyderabad/",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "ROAD"
+        },
+        {
+          "word": "1A",
+          "guess": "ANKUR"
+        },
+        {
+          "word": "8A",
+          "guess": "GAMES"
+        },
+        {
+          "word": "2D",
+          "guess": "KERALAM"
+        },
+        {
+          "word": "5A",
+          "guess": "RAJKOT"
+        },
+        {
+          "word": "4D",
+          "guess": "BOARD"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "ROAD"
+        },
+        {
+          "word": "6A",
+          "guess": "MADRID"
+        },
+        {
+          "word": "1A",
+          "guess": "ANKUR"
+        },
+        {
+          "word": "2D",
+          "guess": "KERALAM"
+        },
+        {
+          "word": "5A",
+          "guess": "RAJKOT"
+        },
+        {
+          "word": "4D",
+          "guess": "BOARD"
+        },
+        {
+          "word": "8A",
+          "guess": "GAMES"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "ROAD"
+        },
+        {
+          "word": "1A",
+          "guess": "ANKUR"
+        },
+        {
+          "word": "3D",
+          "guess": "RAJA"
+        },
+        {
+          "word": "5A",
+          "guess": "RAJKOT"
+        },
+        {
+          "word": "2D",
+          "guess": "KERALAM"
+        },
+        {
+          "word": "4D",
+          "guess": "BOARD"
+        },
+        {
+          "word": "8A",
+          "guess": "RAJYA"
+        },
+        {
+          "word": "6A",
+          "guess": "HATRED"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

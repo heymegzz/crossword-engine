@@ -1,0 +1,347 @@
+[
+  {
+    "record": {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GYAN"
+        },
+        {
+          "word": "4A",
+          "guess": "GOLD"
+        },
+        {
+          "word": "6D",
+          "guess": "GULF"
+        },
+        {
+          "word": "8A",
+          "guess": "FOG"
+        },
+        {
+          "word": "2D",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "1A",
+          "guess": "BANKING"
+        },
+        {
+          "word": "5A",
+          "guess": "YEARS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    "events": [
+      {
+        "order": 1,
+        "word": "3D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 2,
+        "word": "4A",
+        "topic": "sports",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 3,
+        "word": "6D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 4,
+        "word": "8A",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 5,
+        "word": "2D",
+        "topic": "entertainment",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 6,
+        "word": "1A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 2
+      },
+      {
+        "order": 7,
+        "word": "5A",
+        "topic": "current_affairs",
+        "correct": false,
+        "empty": false,
+        "streak": 1,
+        "support": 1
+      },
+      {
+        "order": 8,
+        "word": "7A",
+        "topic": "other",
+        "correct": false,
+        "empty": true,
+        "streak": 2,
+        "support": 2
+      }
+    ]
+  },
+  {
+    "record": {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GYAN"
+        },
+        {
+          "word": "6D",
+          "guess": "GULF"
+        },
+        {
+          "word": "8A",
+          "guess": "FOG"
+        },
+        {
+          "word": "2D",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "1A",
+          "guess": "BANKING"
+        },
+        {
+          "word": "5A",
+          "guess": "SYAMA"
+        },
+        {
+          "word": "4A",
+          "guess": "GULF"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    "events": [
+      {
+        "order": 1,
+        "word": "3D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 2,
+        "word": "6D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 3,
+        "word": "8A",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 4,
+        "word": "2D",
+        "topic": "entertainment",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 5,
+        "word": "1A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 2
+      },
+      {
+        "order": 6,
+        "word": "5A",
+        "topic": "current_affairs",
+        "correct": false,
+        "empty": false,
+        "streak": 1,
+        "support": 1
+      },
+      {
+        "order": 7,
+        "word": "4A",
+        "topic": "sports",
+        "correct": false,
+        "empty": false,
+        "streak": 2,
+        "support": 1
+      },
+      {
+        "order": 8,
+        "word": "7A",
+        "topic": "other",
+        "correct": false,
+        "empty": true,
+        "streak": 3,
+        "support": 2
+      }
+    ]
+  },
+  {
+    "record": {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GYAN"
+        },
+        {
+          "word": "1A",
+          "guess": "BANKING"
+        },
+        {
+          "word": "6D",
+          "guess": "GULF"
+        },
+        {
+          "word": "8A",
+          "guess": "FOG"
+        },
+        {
+          "word": "5A",
+          "guess": "TRADE"
+        },
+        {
+          "word": "2D",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "7A",
+          "guess": "YUMNAM"
+        },
+        {
+          "word": "4A",
+          "guess": "WILL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    "events": [
+      {
+        "order": 1,
+        "word": "3D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 2,
+        "word": "1A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 3,
+        "word": "6D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 4,
+        "word": "8A",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 5,
+        "word": "5A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 6,
+        "word": "2D",
+        "topic": "entertainment",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 2
+      },
+      {
+        "order": 7,
+        "word": "7A",
+        "topic": "other",
+        "correct": false,
+        "empty": false,
+        "streak": 1,
+        "support": 2
+      },
+      {
+        "order": 8,
+        "word": "4A",
+        "topic": "sports",
+        "correct": false,
+        "empty": false,
+        "streak": 2,
+        "support": 1
+      }
+    ]
+  }
+]

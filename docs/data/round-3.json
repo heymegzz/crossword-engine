@@ -1,0 +1,89 @@
+{
+  "id": "round-3",
+  "date": "2026-12-22",
+  "mask": [
+    ".....####",
+    "##.#.#.##",
+    "##......#",
+    "##.#.#.##",
+    "##.###.##",
+    "#......##",
+    "##.#.####",
+    "###.....#",
+    "####.####"
+  ],
+  "entries": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "clue": "Indian Air Force inducts indigenous HTT- 40 basic trainer aircraft – ___ in Chennai",
+      "direction": "across",
+      "topic": "current_affairs",
+      "size": 5
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 3,
+      "clue": "State · Bird flu confirmed in Kollam district of ___",
+      "direction": "down",
+      "topic": "current_affairs",
+      "size": 7
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 5,
+      "clue": "… resolution, introduced by Congressman ___ Krishnamoorthi, received bipartisan support, including …",
+      "direction": "down",
+      "topic": "current_affairs",
+      "size": 4
+    },
+    {
+      "id": "4D",
+      "row": 2,
+      "col": 7,
+      "clue": "… Committee of the National ___ for Wildlife in New Delhi",
+      "direction": "down",
+      "topic": "other",
+      "size": 5
+    },
+    {
+      "id": "5A",
+      "row": 3,
+      "col": 3,
+      "clue": "City · India defeats Sri Lanka in first T20 International in ___",
+      "direction": "across",
+      "topic": "sports",
+      "size": 6
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 2,
+      "clue": "City · … India at Iberseries and Platino Industria in ___ in September 2025",
+      "direction": "across",
+      "topic": "entertainment",
+      "size": 6
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 5,
+      "clue": "Transport · Delhi govt announces 10-point ___ Safety Action Plan following DTC bus accident",
+      "direction": "down",
+      "topic": "current_affairs",
+      "size": 4
+    },
+    {
+      "id": "8A",
+      "row": 8,
+      "col": 4,
+      "clue": "Event · The ___ were held from December 11 to 22, 2026, across six host …",
+      "direction": "across",
+      "topic": "sports",
+      "size": 5
+    }
+  ]
+}

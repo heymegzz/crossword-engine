@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "adaptive-3",
+  "news_date": "2026-12-26",
+  "grid": [
+    "######S##",
+    "DELHI#T##",
+    "####S#R#J",
+    "##KOLKATA",
+    "#A##A#I#M",
+    "#SUMMIT#M",
+    "#I######U",
+    "SARDAR###",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "STRAIT",
+      "clue": "… claims 2 more oil tankers exploded after striking naval mines near ___ of Hormuz",
+      "topic": "current_affairs",
+      "source": {
+        "title": "IRGC claims 2 more oil tankers exploded after striking naval mines near Strait of Hormuz",
+        "url": "https://newsonair.gov.in/irgc-claims-2-more-oil-tankers-exploded-after-striking-naval-mines-near-strait-of-hormuz/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "DELHI",
+      "clue": "City · PM Modi to chair 6th National Conference of Chief Secretaries in New ___ today",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi to chair 6th National Conference of Chief Secretaries in New Delhi today",
+        "url": "https://newsonair.gov.in/pm-modi-to-chair-the-sixth-national-conference-of-chief-secretaries-in-new-delhi-today/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "ISLAM",
+      "clue": "Bangladeshi filmmaker Morshedul ___ taken into police custody in Dhaka",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bangladeshi filmmaker Morshedul Islam taken into police custody in Dhaka",
+        "url": "https://newsonair.gov.in/bangladeshi-filmmaker-morshedul-islam-taken-into-police-custody-in-dhaka/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "JAMMU",
+      "clue": "City · In ___ and Kashmir, the Shri Mata Vaishno Devi Yatra …",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vaishno Devi Yatra suspended amid heavy rainfall, snowfall in J&K",
+        "url": "https://newsonair.gov.in/vaishno-devi-yatra-suspended-amid-heavy-rainfall-snowfall-in-jk/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "KOLKATA",
+      "clue": "City · … at the Vivekananda Yuba Bharati Hockey Stadium in ___ tomorrow",
+      "topic": "sports",
+      "source": {
+        "title": "16th Hockey India Sr Women National Championship: Punjab & Odisha will play final in Kolkata tomorrow",
+        "url": "https://newsonair.gov.in/16th-hockey-india-sr-women-national-championship-punjab-odisha-will-play-final-in-kolkata-tomorrow/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "ASIA",
+      "clue": "… nine places to lead South ___ in the 2026 global rankings",
+      "topic": "other",
+      "source": {
+        "title": "India rises nine places to lead South Asia in 2026 global tourism rankings",
+        "url": "https://newsonair.gov.in/india-rises-nine-places-to-lead-south-asia-in-2026-global-tourism-rankings/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "SUMMIT",
+      "clue": "Event · … of the three-day Nandurbar Development ___ 2026, CM said the government would …",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Fadnavis says Maharashtra committed to Nandurbar’s development",
+        "url": "https://newsonair.gov.in/fadnavis-says-maharashtra-committed-to-nandurbars-development/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "SARDAR",
+      "clue": "HM Amit Shah pays tribute to ___ Udham Singh on his birth anniversary",
+      "topic": "current_affairs",
+      "source": {
+        "title": "HM Amit Shah pays tribute to Sardar Udham Singh on his birth anniversary",
+        "url": "https://newsonair.gov.in/home-minister-amit-shah-pays-tribute-to-sardar-udham-singh-on-his-birth-anniversary/",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SARDAR"
+        },
+        {
+          "word": "1D",
+          "guess": "STRAIT"
+        },
+        {
+          "word": "3D",
+          "guess": "ISLAM"
+        },
+        {
+          "word": "2A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "5A",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "6D",
+          "guess": "ASIA"
+        },
+        {
+          "word": "4D",
+          "guess": "LARGE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SARDAR"
+        },
+        {
+          "word": "1D",
+          "guess": "STRAIT"
+        },
+        {
+          "word": "3D",
+          "guess": "ISLAM"
+        },
+        {
+          "word": "2A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "6D",
+          "guess": "ASIA"
+        },
+        {
+          "word": "5A",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "4D",
+          "guess": "LARGE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SUMMIT"
+        },
+        {
+          "word": "8A",
+          "guess": "SARDAR"
+        },
+        {
+          "word": "1D",
+          "guess": "STRAIT"
+        },
+        {
+          "word": "3D",
+          "guess": "ISLAM"
+        },
+        {
+          "word": "2A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "6D",
+          "guess": "ASIA"
+        },
+        {
+          "word": "4D",
+          "guess": "JAMMU"
+        },
+        {
+          "word": "5A",
+          "guess": "KOLKATA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

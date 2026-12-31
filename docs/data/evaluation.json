@@ -1,0 +1,1342 @@
+{
+  "id": "42c6ef21-4571-45f6-bc18-ddd763df7b36",
+  "started": "2026-12-31T12:04:02.651283+05:30",
+  "kind": "rehearsal",
+  "dates": [
+    "2026-12-07",
+    "2026-12-09",
+    "2026-12-26"
+  ],
+  "revision": "a3024d512fbadc638e5780930ca6212b5638db92",
+  "config": {
+    "implementation": {
+      "__init__.py": "de6cc79b35302c35c2e8fe22e5034827ced842cd110ec0aebd9a8663a1396143",
+      "content.py": "db0fa7860e11fe015d47d666aee27b64887434adb67d804190a6b2df77721c9c",
+      "experiment.py": "f2cc5425be72c1c0af6d43b4ef9de89eea38960ec2a07e2657caeeaf3003ab2a",
+      "grid.py": "22920c3bd3cd6d196c9a68f8c9be53703d1d97f514bb586b9b3a4120670fcf34",
+      "news.py": "b00d558ed7109943234df89a712fac59ea5f4229889e7d42ed3dfc313ba00680",
+      "policy.py": "91acf62a263e88be59d6b300c1e6028aafecb2d1199c0279e001b8950c2d2ec7",
+      "reader.py": "8c63f0ef109c5e2f26608e8c21d2b0b832a2989944563a238336cd3888a9a121",
+      "scoring.py": "63dec454ec020a2d604326738eb2aa88f379b09b7ac121c20f4990a26911d7ad"
+    },
+    "reader": "8c63f0ef109c5e2f26608e8c21d2b0b832a2989944563a238336cd3888a9a121",
+    "prior": [
+      2,
+      1
+    ],
+    "seed": 73,
+    "limit": 100,
+    "model": "beta-attempt-v1",
+    "reader_model": "lexical-window-v1",
+    "timezone": "Asia/Kolkata"
+  },
+  "python": "3.14.5",
+  "parent": "fa986bf6-de1a-4d73-96b6-c96ecc7db3e7",
+  "frozen": "d24423fd3e30a1f31c6c7c2c1a2d7eb6076b71d00cecd473e49df8d7b3770b0f",
+  "results": [
+    {
+      "news_date": "2026-12-07",
+      "corpus": "799c84735657540ee7da4d87a2e49ca20ff4381eb59db44adb6a8e169fc935b5",
+      "portfolio": "c9686bd987e4b2ab14444fe4b10e9aff108e129b5e0c80f797ab963b2d35e256",
+      "prepare_s": 1.162,
+      "baseline": {
+        "selected": 73,
+        "ranking": {
+          "cost": 0.5122899519890263,
+          "expected_distance": {
+            "sports_fan": 0.8905654625819237,
+            "entertainment_fan": 0.6689529035208048,
+            "current_affairs_fan": 0.6055479347660419
+          },
+          "quality": 1.9875,
+          "crossings": 10,
+          "topics": 4
+        },
+        "metrics": {
+          "distance": 2,
+          "worst": 2,
+          "hit_rate": 0.0,
+          "give_up_rate": 0,
+          "attempts": 24,
+          "accuracy": 1.0,
+          "spread": 0
+        },
+        "validation": "geometry, provenance and replay passed",
+        "evidence": {
+          "1A": {
+            "url": "https://newsonair.gov.in/world-chess-championship-match-ends-in-a-draw-uzbekistans-javokhir-sindarov-leads-d-gukesh-6-4-in-game-10/",
+            "published": "2026-12-07T12:22:14+05:30",
+            "depth": "echo",
+            "line": 1,
+            "offset": 13,
+            "quality": 2.8
+          },
+          "2D": {
+            "url": "https://newsonair.gov.in/india-clinch-five-silver-and-two-bronze-medals-on-final-day-of-asian-rowing-championship/",
+            "published": "2026-12-07T19:28:03+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 20,
+            "quality": 2.8
+          },
+          "3D": {
+            "url": "https://newsonair.gov.in/bombay-hc-extends-interim-relief-to-actor-imran-khan-in-leave-india-notice-case/",
+            "published": "2026-12-07T21:55:31+05:30",
+            "depth": "echo",
+            "line": 1,
+            "offset": 4,
+            "quality": 0.9
+          },
+          "4A": {
+            "url": "https://newsonair.gov.in/indian-ambassador-meets-nepals-chief-secretary-discusses-follow-up-to-pm-shahs-india-visit/",
+            "published": "2026-12-07T16:27:20+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 24,
+            "quality": 1.9
+          },
+          "5D": {
+            "url": "https://newsonair.gov.in/imd-forecasts-dense-to-very-dense-fog-conditions-over-punjab-till-tomorrow-dense-fog-expected-in-several-states-today/",
+            "published": "2026-12-07T13:35:21+05:30",
+            "depth": "echo",
+            "line": 1,
+            "offset": 95,
+            "quality": 2.2
+          },
+          "6D": {
+            "url": "https://newsonair.gov.in/officer-trainees-of-indian-revenue-service-call-on-president-droupadi-murmu/",
+            "published": "2026-12-07T14:10:36+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 70,
+            "quality": 1.8
+          },
+          "7A": {
+            "url": "https://newsonair.gov.in/union-minister-bhupender-yadav-discusses-biodiversity-conservation-with-kyrgyz-republic-representative/",
+            "published": "2026-12-07T18:27:25+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 15,
+            "quality": 1.3
+          },
+          "8A": {
+            "url": "https://newsonair.gov.in/delhi-cabinet-minister-parvesh-sahib-singh-reviews-ongoing-efforts-towards-yamuna-river-cleaning-rejuvenation/",
+            "published": "2026-12-07T13:00:07+05:30",
+            "depth": "echo",
+            "line": 1,
+            "offset": 95,
+            "quality": 2.2
+          }
+        },
+        "id": "baseline-1",
+        "plays": [
+          {
+            "persona": "sports_fan",
+            "attempts": [
+              {
+                "word": "2D",
+                "guess": "SILVER"
+              },
+              {
+                "word": "4A",
+                "guess": "NEPAL"
+              },
+              {
+                "word": "7A",
+                "guess": "BHUPENDER"
+              },
+              {
+                "word": "1A",
+                "guess": "CHESS"
+              },
+              {
+                "word": "6D",
+                "guess": "MURMU"
+              },
+              {
+                "word": "5D",
+                "guess": "PUNJAB"
+              },
+              {
+                "word": "8A",
+                "guess": "YAMUNA"
+              },
+              {
+                "word": "3D",
+                "guess": "BOMBAY"
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 8
+          },
+          {
+            "persona": "entertainment_fan",
+            "attempts": [
+              {
+                "word": "2D",
+                "guess": "SILVER"
+              },
+              {
+                "word": "4A",
+                "guess": "NEPAL"
+              },
+              {
+                "word": "7A",
+                "guess": "BHUPENDER"
+              },
+              {
+                "word": "3D",
+                "guess": "BOMBAY"
+              },
+              {
+                "word": "6D",
+                "guess": "MURMU"
+              },
+              {
+                "word": "5D",
+                "guess": "PUNJAB"
+              },
+              {
+                "word": "1A",
+                "guess": "CHESS"
+              },
+              {
+                "word": "8A",
+                "guess": "YAMUNA"
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 8
+          },
+          {
+            "persona": "current_affairs_fan",
+            "attempts": [
+              {
+                "word": "2D",
+                "guess": "SILVER"
+              },
+              {
+                "word": "4A",
+                "guess": "NEPAL"
+              },
+              {
+                "word": "8A",
+                "guess": "YAMUNA"
+              },
+              {
+                "word": "7A",
+                "guess": "BHUPENDER"
+              },
+              {
+                "word": "6D",
+                "guess": "MURMU"
+              },
+              {
+                "word": "5D",
+                "guess": "PUNJAB"
+              },
+              {
+                "word": "1A",
+                "guess": "CHESS"
+              },
+              {
+                "word": "3D",
+                "guess": "BOMBAY"
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 8
+          }
+        ],
+        "seconds": 0.02
+      },
+      "adaptive": {
+        "selected": 28,
+        "ranking": {
+          "cost": -0.012261263906643116,
+          "expected_distance": {
+            "sports_fan": 0.27617915869817633,
+            "entertainment_fan": 0.3713491842973724,
+            "current_affairs_fan": 0.41730130240205554
+          },
+          "quality": 1.9625,
+          "crossings": 7,
+          "topics": 4
+        },
+        "metrics": {
+          "distance": 1.3333333333333333,
+          "worst": 2,
+          "hit_rate": 0.0,
+          "give_up_rate": 0,
+          "attempts": 24,
+          "accuracy": 0.9166666666666666,
+          "spread": 1
+        },
+        "validation": "geometry, provenance and replay passed",
+        "evidence": {
+          "1A": {
+            "url": "https://newsonair.gov.in/pm-modi-says-indias-soft-power-influence-growing-worldwide-at-india-biennale26/",
+            "published": "2026-12-07T20:53:55+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 3,
+            "quality": 1.8
+          },
+          "2D": {
+            "url": "https://newsonair.gov.in/health-minister-jp-nadda-launches-swasthya-sangam-digital-system-to-strengthen-allied-healthcare-sector/",
+            "published": "2026-12-07T18:31:07+05:30",
+            "depth": "detail",
+            "line": 1,
+            "offset": 82,
+            "quality": 2.2
+          },
+          "3D": {
+            "url": "https://newsonair.gov.in/bombay-hc-extends-interim-relief-to-actor-imran-khan-in-leave-india-notice-case/",
+            "published": "2026-12-07T21:55:31+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 42,
+            "quality": 1.2
+          },
+          "4A": {
+            "url": "https://newsonair.gov.in/manipur-assembly-ratifies-132nd-constitutional-amendment-bill/",
+            "published": "2026-12-07T14:35:05+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 57,
+            "quality": 1.8
+          },
+          "5A": {
+            "url": "https://newsonair.gov.in/saudi-arabia-reports-drone-attack-on-riyadh-skyscraper-power-plant-on-farasan-island/",
+            "published": "2026-12-07T11:12:25+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 6,
+            "quality": 1.8
+          },
+          "6D": {
+            "url": "https://newsonair.gov.in/food-processing-ministry-receives-over-99-acres-for-national-institute-in-bihars-vaishali-district/",
+            "published": "2026-12-07T19:15:47+05:30",
+            "depth": "echo",
+            "line": 1,
+            "offset": 208,
+            "quality": 2.2
+          },
+          "7A": {
+            "url": "https://newsonair.gov.in/world-chess-championship-match-ends-in-a-draw-uzbekistans-javokhir-sindarov-leads-d-gukesh-6-4-in-game-10/",
+            "published": "2026-12-07T12:22:14+05:30",
+            "depth": "echo",
+            "line": 1,
+            "offset": 13,
+            "quality": 2.8
+          },
+          "8A": {
+            "url": "https://newsonair.gov.in/sri-lanka-arrests-39-chinese-nationals-in-major-cybercrime-crackdown-in-colombo/",
+            "published": "2026-12-07T13:52:20+05:30",
+            "depth": "detail",
+            "line": 5,
+            "offset": 19,
+            "quality": 1.9
+          }
+        },
+        "id": "adaptive-1",
+        "plays": [
+          {
+            "persona": "sports_fan",
+            "attempts": [
+              {
+                "word": "3D",
+                "guess": "IMRAN"
+              },
+              {
+                "word": "5A",
+                "guess": "ARABIA"
+              },
+              {
+                "word": "7A",
+                "guess": "CHESS"
+              },
+              {
+                "word": "1A",
+                "guess": "MODI"
+              },
+              {
+                "word": "4A",
+                "guess": "BILL"
+              },
+              {
+                "word": "2D",
+                "guess": "DELHI"
+              },
+              {
+                "word": "6D",
+                "guess": "BIHAR"
+              },
+              {
+                "word": "8A",
+                "guess": "ROWING"
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 7
+          },
+          {
+            "persona": "entertainment_fan",
+            "attempts": [
+              {
+                "word": "3D",
+                "guess": "IMRAN"
+              },
+              {
+                "word": "5A",
+                "guess": "ARABIA"
+              },
+              {
+                "word": "1A",
+                "guess": "MODI"
+              },
+              {
+                "word": "4A",
+                "guess": "BILL"
+              },
+              {
+                "word": "2D",
+                "guess": "DELHI"
+              },
+              {
+                "word": "7A",
+                "guess": "CHESS"
+              },
+              {
+                "word": "6D",
+                "guess": "BIHAR"
+              },
+              {
+                "word": "8A",
+                "guess": "RULING"
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 7
+          },
+          {
+            "persona": "current_affairs_fan",
+            "attempts": [
+              {
+                "word": "3D",
+                "guess": "IMRAN"
+              },
+              {
+                "word": "5A",
+                "guess": "ARABIA"
+              },
+              {
+                "word": "8A",
+                "guess": "RUPEES"
+              },
+              {
+                "word": "1A",
+                "guess": "MODI"
+              },
+              {
+                "word": "2D",
+                "guess": "DELHI"
+              },
+              {
+                "word": "4A",
+                "guess": "BILL"
+              },
+              {
+                "word": "7A",
+                "guess": "CHESS"
+              },
+              {
+                "word": "6D",
+                "guess": "BIHAR"
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 8
+          }
+        ],
+        "seconds": 0.02
+      }
+    },
+    {
+      "news_date": "2026-12-09",
+      "corpus": "62d5f3d5daae48acf56c02186f1c0a92ab74e0b4b486e425324a5c95bc8288cd",
+      "portfolio": "bf3594f6564485c5d42148ab022012fbfc646d53170369b4587e0dbee6def558",
+      "prepare_s": 1.87,
+      "baseline": {
+        "selected": 72,
+        "ranking": {
+          "cost": 0.5635399519890265,
+          "expected_distance": {
+            "sports_fan": 0.8905654625819237,
+            "entertainment_fan": 0.6689529035208048,
+            "current_affairs_fan": 0.6055479347660419
+          },
+          "quality": 2.2,
+          "crossings": 10,
+          "topics": 3
+        },
+        "metrics": {
+          "distance": 0,
+          "worst": 0,
+          "hit_rate": 1.0,
+          "give_up_rate": 0,
+          "attempts": 24,
+          "accuracy": 0.75,
+          "spread": 0
+        },
+        "validation": "geometry, provenance and replay passed",
+        "evidence": {
+          "1A": {
+            "url": "https://newsonair.gov.in/two-cyclonic-systems-develop-on-either-side-of-equator-in-indian-ocean/",
+            "published": "2026-12-09T20:07:08+05:30",
+            "depth": "detail",
+            "line": 3,
+            "offset": 109,
+            "quality": 1.2
+          },
+          "2D": {
+            "url": "https://newsonair.gov.in/akashvani-to-host-71st-sarvabhasha-kavi-sammelan-in-thiruvananthapuram-on-december-9/",
+            "published": "2026-12-09T10:49:40+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 58,
+            "quality": 2.8
+          },
+          "3D": {
+            "url": "https://newsonair.gov.in/india-reaffirms-commitment-to-equitable-access-to-next-generation-tb-vaccines-at-global-summit/",
+            "published": "2026-12-09T08:06:24+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 88,
+            "quality": 2.8
+          },
+          "4A": {
+            "url": "https://newsonair.gov.in/forest-department-deploys-drones-cctv-cameras-and-trained-elephants-to-capture-scaped-tiger-at-vandalur-rescue-centre-in-tamil-nadu/",
+            "published": "2026-12-09T08:18:31+05:30",
+            "depth": "echo",
+            "line": 6,
+            "offset": 70,
+            "quality": 2.2
+          },
+          "4D": {
+            "url": "https://newsonair.gov.in/electronics-minister-ashwini-vaishnaw-meets-senior-executives-of-mitsubishi-fujifilm-and-sumitomo-chemical-in-tokyo/",
+            "published": "2026-12-09T13:51:20+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 111,
+            "quality": 2.2
+          },
+          "5D": {
+            "url": "https://newsonair.gov.in/mos-kirti-vardhan-singh-criticises-sp-chief-akhilesh-yadavs-ayodhya-temple-visit-calls-it-a-political-move/",
+            "published": "2026-12-09T10:36:28+05:30",
+            "depth": "detail",
+            "line": 4,
+            "offset": 47,
+            "quality": 1.8
+          },
+          "6A": {
+            "url": "https://newsonair.gov.in/15th-edition-of-international-admirals-cup-sailing-championship-underway-in-keralam/",
+            "published": "2026-12-09T17:28:15+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 77,
+            "quality": 2.8
+          },
+          "7A": {
+            "url": "https://newsonair.gov.in/pm-modi-to-undertake-4-nation-visit-to-czech-republic-canada-us-belgium-from-dec-10/",
+            "published": "2026-12-09T22:22:47+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 3,
+            "quality": 1.8
+          }
+        },
+        "id": "baseline-2",
+        "plays": [
+          {
+            "persona": "sports_fan",
+            "attempts": [
+              {
+                "word": "2D",
+                "guess": "KERALA"
+              },
+              {
+                "word": "7A",
+                "guess": "MODI"
+              },
+              {
+                "word": "4D",
+                "guess": "TOKYO"
+              },
+              {
+                "word": "6A",
+                "guess": "KERALAM"
+              },
+              {
+                "word": "3D",
+                "guess": "SUMMIT"
+              },
+              {
+                "word": "4A",
+                "guess": "TIGER"
+              },
+              {
+                "word": "1A",
+                "guess": ""
+              },
+              {
+                "word": "5D",
+                "guess": ""
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 6
+          },
+          {
+            "persona": "entertainment_fan",
+            "attempts": [
+              {
+                "word": "2D",
+                "guess": "KERALA"
+              },
+              {
+                "word": "7A",
+                "guess": "MODI"
+              },
+              {
+                "word": "4D",
+                "guess": "TOKYO"
+              },
+              {
+                "word": "6A",
+                "guess": "KERALAM"
+              },
+              {
+                "word": "3D",
+                "guess": "SUMMIT"
+              },
+              {
+                "word": "4A",
+                "guess": "TIGER"
+              },
+              {
+                "word": "1A",
+                "guess": ""
+              },
+              {
+                "word": "5D",
+                "guess": ""
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 6
+          },
+          {
+            "persona": "current_affairs_fan",
+            "attempts": [
+              {
+                "word": "2D",
+                "guess": "KERALA"
+              },
+              {
+                "word": "1A",
+                "guess": "LANKA"
+              },
+              {
+                "word": "7A",
+                "guess": "MODI"
+              },
+              {
+                "word": "4D",
+                "guess": "TOKYO"
+              },
+              {
+                "word": "6A",
+                "guess": "KERALAM"
+              },
+              {
+                "word": "3D",
+                "guess": "SUMMIT"
+              },
+              {
+                "word": "4A",
+                "guess": "TOWER"
+              },
+              {
+                "word": "5D",
+                "guess": "KIRTI"
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 6
+          }
+        ],
+        "seconds": 0.026
+      },
+      "adaptive": {
+        "selected": 72,
+        "ranking": {
+          "cost": 0.11228757881068813,
+          "expected_distance": {
+            "sports_fan": 0.27617915869817633,
+            "entertainment_fan": 0.23238496656338672,
+            "current_affairs_fan": 0.6233743687138642
+          },
+          "quality": 2.2,
+          "crossings": 10,
+          "topics": 3
+        },
+        "metrics": {
+          "distance": 0,
+          "worst": 0,
+          "hit_rate": 1.0,
+          "give_up_rate": 0,
+          "attempts": 24,
+          "accuracy": 0.75,
+          "spread": 0
+        },
+        "validation": "geometry, provenance and replay passed",
+        "evidence": {
+          "1A": {
+            "url": "https://newsonair.gov.in/two-cyclonic-systems-develop-on-either-side-of-equator-in-indian-ocean/",
+            "published": "2026-12-09T20:07:08+05:30",
+            "depth": "detail",
+            "line": 3,
+            "offset": 109,
+            "quality": 1.2
+          },
+          "2D": {
+            "url": "https://newsonair.gov.in/akashvani-to-host-71st-sarvabhasha-kavi-sammelan-in-thiruvananthapuram-on-december-9/",
+            "published": "2026-12-09T10:49:40+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 58,
+            "quality": 2.8
+          },
+          "3D": {
+            "url": "https://newsonair.gov.in/india-reaffirms-commitment-to-equitable-access-to-next-generation-tb-vaccines-at-global-summit/",
+            "published": "2026-12-09T08:06:24+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 88,
+            "quality": 2.8
+          },
+          "4A": {
+            "url": "https://newsonair.gov.in/forest-department-deploys-drones-cctv-cameras-and-trained-elephants-to-capture-scaped-tiger-at-vandalur-rescue-centre-in-tamil-nadu/",
+            "published": "2026-12-09T08:18:31+05:30",
+            "depth": "echo",
+            "line": 6,
+            "offset": 70,
+            "quality": 2.2
+          },
+          "4D": {
+            "url": "https://newsonair.gov.in/electronics-minister-ashwini-vaishnaw-meets-senior-executives-of-mitsubishi-fujifilm-and-sumitomo-chemical-in-tokyo/",
+            "published": "2026-12-09T13:51:20+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 111,
+            "quality": 2.2
+          },
+          "5D": {
+            "url": "https://newsonair.gov.in/mos-kirti-vardhan-singh-criticises-sp-chief-akhilesh-yadavs-ayodhya-temple-visit-calls-it-a-political-move/",
+            "published": "2026-12-09T10:36:28+05:30",
+            "depth": "detail",
+            "line": 4,
+            "offset": 47,
+            "quality": 1.8
+          },
+          "6A": {
+            "url": "https://newsonair.gov.in/15th-edition-of-international-admirals-cup-sailing-championship-underway-in-keralam/",
+            "published": "2026-12-09T17:28:15+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 77,
+            "quality": 2.8
+          },
+          "7A": {
+            "url": "https://newsonair.gov.in/pm-modi-to-undertake-4-nation-visit-to-czech-republic-canada-us-belgium-from-dec-10/",
+            "published": "2026-12-09T22:22:47+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 3,
+            "quality": 1.8
+          }
+        },
+        "id": "adaptive-2",
+        "plays": [
+          {
+            "persona": "sports_fan",
+            "attempts": [
+              {
+                "word": "2D",
+                "guess": "KERALA"
+              },
+              {
+                "word": "7A",
+                "guess": "MODI"
+              },
+              {
+                "word": "4D",
+                "guess": "TOKYO"
+              },
+              {
+                "word": "6A",
+                "guess": "KERALAM"
+              },
+              {
+                "word": "3D",
+                "guess": "SUMMIT"
+              },
+              {
+                "word": "4A",
+                "guess": "TIGER"
+              },
+              {
+                "word": "1A",
+                "guess": ""
+              },
+              {
+                "word": "5D",
+                "guess": ""
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 6
+          },
+          {
+            "persona": "entertainment_fan",
+            "attempts": [
+              {
+                "word": "2D",
+                "guess": "KERALA"
+              },
+              {
+                "word": "7A",
+                "guess": "MODI"
+              },
+              {
+                "word": "4D",
+                "guess": "TOKYO"
+              },
+              {
+                "word": "6A",
+                "guess": "KERALAM"
+              },
+              {
+                "word": "3D",
+                "guess": "SUMMIT"
+              },
+              {
+                "word": "4A",
+                "guess": "TIGER"
+              },
+              {
+                "word": "1A",
+                "guess": ""
+              },
+              {
+                "word": "5D",
+                "guess": ""
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 6
+          },
+          {
+            "persona": "current_affairs_fan",
+            "attempts": [
+              {
+                "word": "2D",
+                "guess": "KERALA"
+              },
+              {
+                "word": "1A",
+                "guess": "LANKA"
+              },
+              {
+                "word": "7A",
+                "guess": "MODI"
+              },
+              {
+                "word": "4D",
+                "guess": "TOKYO"
+              },
+              {
+                "word": "6A",
+                "guess": "KERALAM"
+              },
+              {
+                "word": "3D",
+                "guess": "SUMMIT"
+              },
+              {
+                "word": "4A",
+                "guess": "TOWER"
+              },
+              {
+                "word": "5D",
+                "guess": "KIRTI"
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 6
+          }
+        ],
+        "seconds": 0.026
+      }
+    },
+    {
+      "news_date": "2026-12-26",
+      "corpus": "2cb3746ad37273430b1604ad4d180aa17f828f12920409b79d73970cf08b25a4",
+      "portfolio": "f72f049f117166be3586af6fbd5e6ef32bb69cc5b119b1619863744baece5e9e",
+      "prepare_s": 1.841,
+      "baseline": {
+        "selected": 73,
+        "ranking": {
+          "cost": 0.46953995198902626,
+          "expected_distance": {
+            "sports_fan": 0.8905654625819237,
+            "entertainment_fan": 0.6689529035208048,
+            "current_affairs_fan": 0.6055479347660419
+          },
+          "quality": 2.3375,
+          "crossings": 8,
+          "topics": 4
+        },
+        "metrics": {
+          "distance": 1.6666666666666667,
+          "worst": 2,
+          "hit_rate": 0.0,
+          "give_up_rate": 0,
+          "attempts": 24,
+          "accuracy": 0.9583333333333334,
+          "spread": 1
+        },
+        "validation": "geometry, provenance and replay passed",
+        "evidence": {
+          "1A": {
+            "url": "https://newsonair.gov.in/india-rises-nine-places-to-lead-south-asia-in-2026-global-tourism-rankings/",
+            "published": "2026-12-26T19:50:33+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 58,
+            "quality": 2.8
+          },
+          "2D": {
+            "url": "https://newsonair.gov.in/india-and-israel-to-expand-academic-scientific-partnerships-in-2027/",
+            "published": "2026-12-26T15:06:47+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 10,
+            "quality": 2.8
+          },
+          "3D": {
+            "url": "https://newsonair.gov.in/hundreds-of-flights-cancelled-due-to-ongoing-storm-conditions-across-both-coasts-of-america/",
+            "published": "2026-12-26T10:43:17+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 45,
+            "quality": 2.2
+          },
+          "4A": {
+            "url": "https://newsonair.gov.in/indian-womens-team-to-take-on-hosts-south-africa-in-first-t20i-in-benoni-today/",
+            "published": "2026-12-26T14:10:50+05:30",
+            "depth": "detail",
+            "line": 3,
+            "offset": 51,
+            "quality": 2.2
+          },
+          "5D": {
+            "url": "https://newsonair.gov.in/earthquake-of-magnitude-5-5-strikes-indonesias-sulawesi-island/",
+            "published": "2026-12-26T13:22:06+05:30",
+            "depth": "detail",
+            "line": 2,
+            "offset": 99,
+            "quality": 1.2
+          },
+          "6D": {
+            "url": "https://newsonair.gov.in/bangladeshi-filmmaker-morshedul-islam-taken-into-police-custody-in-dhaka/",
+            "published": "2026-12-26T16:24:05+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 67,
+            "quality": 2.8
+          },
+          "7A": {
+            "url": "https://newsonair.gov.in/meghalaya-east-jaintia-hills-district-administration-yet-to-verify-number-of-deaths-of-workers-at-coal-mine-blast-in-thangsko-village/",
+            "published": "2026-12-26T13:47:28+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 90,
+            "quality": 2.5
+          },
+          "8A": {
+            "url": "https://newsonair.gov.in/16th-hockey-india-sr-women-national-championship-punjab-odisha-will-play-final-in-kolkata-tomorrow/",
+            "published": "2026-12-26T10:52:31+05:30",
+            "depth": "echo",
+            "line": 1,
+            "offset": 144,
+            "quality": 2.2
+          }
+        },
+        "id": "baseline-3",
+        "plays": [
+          {
+            "persona": "sports_fan",
+            "attempts": [
+              {
+                "word": "4A",
+                "guess": "SERIES"
+              },
+              {
+                "word": "3D",
+                "guess": "STORM"
+              },
+              {
+                "word": "2D",
+                "guess": "ISRAEL"
+              },
+              {
+                "word": "1A",
+                "guess": "TOURISM"
+              },
+              {
+                "word": "7A",
+                "guess": "MEGHALAYA"
+              },
+              {
+                "word": "8A",
+                "guess": "KOLKATA"
+              },
+              {
+                "word": "6D",
+                "guess": "DHAKA"
+              },
+              {
+                "word": "5D",
+                "guess": "STRAIT"
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 8
+          },
+          {
+            "persona": "entertainment_fan",
+            "attempts": [
+              {
+                "word": "3D",
+                "guess": "STORM"
+              },
+              {
+                "word": "2D",
+                "guess": "ISRAEL"
+              },
+              {
+                "word": "1A",
+                "guess": "TOURISM"
+              },
+              {
+                "word": "7A",
+                "guess": "MEGHALAYA"
+              },
+              {
+                "word": "6D",
+                "guess": "DHAKA"
+              },
+              {
+                "word": "8A",
+                "guess": "KOLKATA"
+              },
+              {
+                "word": "4A",
+                "guess": "SERIES"
+              },
+              {
+                "word": "5D",
+                "guess": "STRAIT"
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 8
+          },
+          {
+            "persona": "current_affairs_fan",
+            "attempts": [
+              {
+                "word": "3D",
+                "guess": "STORM"
+              },
+              {
+                "word": "2D",
+                "guess": "ISRAEL"
+              },
+              {
+                "word": "1A",
+                "guess": "TOURISM"
+              },
+              {
+                "word": "7A",
+                "guess": "MEGHALAYA"
+              },
+              {
+                "word": "6D",
+                "guess": "DHAKA"
+              },
+              {
+                "word": "8A",
+                "guess": "KOLKATA"
+              },
+              {
+                "word": "5D",
+                "guess": "NACALA"
+              },
+              {
+                "word": "4A",
+                "guess": "SERIES"
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 7
+          }
+        ],
+        "seconds": 0.018
+      },
+      "adaptive": {
+        "selected": 92,
+        "ranking": {
+          "cost": 0.09086250480499378,
+          "expected_distance": {
+            "sports_fan": 0.27617915869817633,
+            "entertainment_fan": 0.3713491842973724,
+            "current_affairs_fan": 0.5151405324633785
+          },
+          "quality": 1.75,
+          "crossings": 8,
+          "topics": 4
+        },
+        "metrics": {
+          "distance": 0.6666666666666666,
+          "worst": 2,
+          "hit_rate": 0.6666666666666666,
+          "give_up_rate": 0,
+          "attempts": 24,
+          "accuracy": 0.8333333333333334,
+          "spread": 2
+        },
+        "validation": "geometry, provenance and replay passed",
+        "evidence": {
+          "1D": {
+            "url": "https://newsonair.gov.in/irgc-claims-2-more-oil-tankers-exploded-after-striking-naval-mines-near-strait-of-hormuz/",
+            "published": "2026-12-26T07:25:21+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 72,
+            "quality": 1.2
+          },
+          "2A": {
+            "url": "https://newsonair.gov.in/pm-modi-to-chair-the-sixth-national-conference-of-chief-secretaries-in-new-delhi-today/",
+            "published": "2026-12-26T14:11:15+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 69,
+            "quality": 2.8
+          },
+          "3D": {
+            "url": "https://newsonair.gov.in/bangladeshi-filmmaker-morshedul-islam-taken-into-police-custody-in-dhaka/",
+            "published": "2026-12-26T16:24:05+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 32,
+            "quality": 1.8
+          },
+          "4D": {
+            "url": "https://newsonair.gov.in/vaishno-devi-yatra-suspended-amid-heavy-rainfall-snowfall-in-jk/",
+            "published": "2026-12-26T14:30:38+05:30",
+            "depth": "detail",
+            "line": 1,
+            "offset": 3,
+            "quality": 1.7
+          },
+          "5A": {
+            "url": "https://newsonair.gov.in/16th-hockey-india-sr-women-national-championship-punjab-odisha-will-play-final-in-kolkata-tomorrow/",
+            "published": "2026-12-26T10:52:31+05:30",
+            "depth": "echo",
+            "line": 1,
+            "offset": 144,
+            "quality": 2.2
+          },
+          "6D": {
+            "url": "https://newsonair.gov.in/india-rises-nine-places-to-lead-south-asia-in-2026-global-tourism-rankings/",
+            "published": "2026-12-26T19:50:33+05:30",
+            "depth": "echo",
+            "line": 1,
+            "offset": 81,
+            "quality": 1.2
+          },
+          "7A": {
+            "url": "https://newsonair.gov.in/fadnavis-says-maharashtra-committed-to-nandurbars-development/",
+            "published": "2026-12-26T20:54:38+05:30",
+            "depth": "detail",
+            "line": 2,
+            "offset": 74,
+            "quality": 1.3
+          },
+          "8A": {
+            "url": "https://newsonair.gov.in/home-minister-amit-shah-pays-tribute-to-sardar-udham-singh-on-his-birth-anniversary/",
+            "published": "2026-12-26T12:10:00+05:30",
+            "depth": "headline",
+            "line": 0,
+            "offset": 29,
+            "quality": 1.8
+          }
+        },
+        "id": "adaptive-3",
+        "plays": [
+          {
+            "persona": "sports_fan",
+            "attempts": [
+              {
+                "word": "8A",
+                "guess": "SARDAR"
+              },
+              {
+                "word": "1D",
+                "guess": "STRAIT"
+              },
+              {
+                "word": "3D",
+                "guess": "ISLAM"
+              },
+              {
+                "word": "2A",
+                "guess": "DELHI"
+              },
+              {
+                "word": "5A",
+                "guess": "KOLKATA"
+              },
+              {
+                "word": "6D",
+                "guess": "ASIA"
+              },
+              {
+                "word": "4D",
+                "guess": "LARGE"
+              },
+              {
+                "word": "7A",
+                "guess": ""
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 6
+          },
+          {
+            "persona": "entertainment_fan",
+            "attempts": [
+              {
+                "word": "8A",
+                "guess": "SARDAR"
+              },
+              {
+                "word": "1D",
+                "guess": "STRAIT"
+              },
+              {
+                "word": "3D",
+                "guess": "ISLAM"
+              },
+              {
+                "word": "2A",
+                "guess": "DELHI"
+              },
+              {
+                "word": "6D",
+                "guess": "ASIA"
+              },
+              {
+                "word": "5A",
+                "guess": "KOLKATA"
+              },
+              {
+                "word": "4D",
+                "guess": "LARGE"
+              },
+              {
+                "word": "7A",
+                "guess": ""
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 6
+          },
+          {
+            "persona": "current_affairs_fan",
+            "attempts": [
+              {
+                "word": "7A",
+                "guess": "SUMMIT"
+              },
+              {
+                "word": "8A",
+                "guess": "SARDAR"
+              },
+              {
+                "word": "1D",
+                "guess": "STRAIT"
+              },
+              {
+                "word": "3D",
+                "guess": "ISLAM"
+              },
+              {
+                "word": "2A",
+                "guess": "DELHI"
+              },
+              {
+                "word": "6D",
+                "guess": "ASIA"
+              },
+              {
+                "word": "4D",
+                "guess": "JAMMU"
+              },
+              {
+                "word": "5A",
+                "guess": "KOLKATA"
+              }
+            ],
+            "gave_up": false,
+            "words_solved": 8
+          }
+        ],
+        "seconds": 0.02
+      }
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "distance": 1.2222222222222223,
+      "worst": 2,
+      "hit_rate": 0.3333333333333333,
+      "give_up_rate": 0,
+      "attempts": 72,
+      "accuracy": 0.9027777777777778,
+      "spread": 2
+    },
+    "adaptive": {
+      "distance": 0.6666666666666666,
+      "worst": 2,
+      "hit_rate": 0.5555555555555556,
+      "give_up_rate": 0,
+      "attempts": 72,
+      "accuracy": 0.8333333333333334,
+      "spread": 2
+    }
+  }
+}

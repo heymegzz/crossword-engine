@@ -1,0 +1,89 @@
+{
+  "id": "round-2",
+  "date": "2026-12-18",
+  "mask": [
+    "##.##.#.#",
+    "##.##.#.#",
+    "#.......#",
+    "##.##.#.#",
+    "##.##.##.",
+    "##.......",
+    "##.#.###.",
+    "####.###.",
+    "##.....#."
+  ],
+  "entries": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "clue": "State · 31st International Film Festival of ___ to conclude today",
+      "direction": "down",
+      "topic": "entertainment",
+      "size": 7
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "clue": "Sport · India Men’s ___ team scripts history with maiden World Championships bronze",
+      "direction": "down",
+      "topic": "sports",
+      "size": 6
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 8,
+      "clue": "Transport · J&K LG Manoj Sinha expresses grief over tragic ___ accident in Pathankot",
+      "direction": "down",
+      "topic": "current_affairs",
+      "size": 4
+    },
+    {
+      "id": "4A",
+      "row": 3,
+      "col": 2,
+      "clue": "State · He also highlighted ___’s progress in healthcare, medical education …",
+      "direction": "across",
+      "topic": "other",
+      "size": 7
+    },
+    {
+      "id": "5D",
+      "row": 5,
+      "col": 9,
+      "clue": "Ministry of ___ declares 21 December as Siddha Day",
+      "direction": "down",
+      "topic": "current_affairs",
+      "size": 5
+    },
+    {
+      "id": "6A",
+      "row": 6,
+      "col": 3,
+      "clue": "Sport · In Khammam, the national ___ competitions are underway with great …",
+      "direction": "across",
+      "topic": "sports",
+      "size": 7
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 5,
+      "clue": "Weather · According to IMD, ___ day conditions will prevail over Jammu-Kashmir, Ladakh …",
+      "direction": "down",
+      "topic": "other",
+      "size": 4
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 3,
+      "clue": "Office · … of senior advocate & serving ASG K M Nataraj as ___ of apex court",
+      "direction": "across",
+      "topic": "current_affairs",
+      "size": 5
+    }
+  ]
+}

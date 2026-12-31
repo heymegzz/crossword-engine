@@ -1,0 +1,89 @@
+{
+  "id": "round-4",
+  "date": "2026-12-23",
+  "mask": [
+    "......###",
+    ".########",
+    ".#......#",
+    ".##.#####",
+    "........#",
+    ".##.###.#",
+    ".#....#.#",
+    "#######.#",
+    "##......."
+  ],
+  "entries": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 1,
+      "clue": "Lok Sabha passes first batch of Supplementary Demands for ___ for 2026-27",
+      "direction": "across",
+      "topic": "current_affairs",
+      "size": 6
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 1,
+      "clue": "State · ___: DRI busts tax refund fraud of 65cr at Mundra Port",
+      "direction": "down",
+      "topic": "current_affairs",
+      "size": 7
+    },
+    {
+      "id": "2A",
+      "row": 3,
+      "col": 3,
+      "clue": "State · ___: 9 construction workers die due to toxic fumes; CM orders inquiry",
+      "direction": "across",
+      "topic": "current_affairs",
+      "size": 6
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 4,
+      "clue": "City · Prime Minister meets with Secretary-General of Muslim World League in New ___",
+      "direction": "down",
+      "topic": "current_affairs",
+      "size": 5
+    },
+    {
+      "id": "4A",
+      "row": 5,
+      "col": 1,
+      "clue": "Industry · According to Indian ___, around 14 trains are running behind schedule",
+      "direction": "across",
+      "topic": "other",
+      "size": 8
+    },
+    {
+      "id": "5D",
+      "row": 5,
+      "col": 8,
+      "clue": "Space · … yojana achieves milestone of 75 lakh rooftop ___ installations in just 2.5 years: Pralhad Joshi",
+      "direction": "down",
+      "topic": "current_affairs",
+      "size": 5
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 3,
+      "clue": "Captain Shubman ___ and Virat Kohli have retained the top …",
+      "direction": "across",
+      "topic": "sports",
+      "size": 4
+    },
+    {
+      "id": "7A",
+      "row": 9,
+      "col": 3,
+      "clue": "Currency · The funding includes 160 million ___ for the Digital Service Transformation …",
+      "direction": "across",
+      "topic": "other",
+      "size": 7
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "adaptive-1",
+  "news_date": "2026-12-07",
+  "grid": [
+    "##MODI###",
+    "I###E####",
+    "M#BILL###",
+    "R###H####",
+    "ARABIA###",
+    "N##I#####",
+    "##CHESS##",
+    "###A#####",
+    "###RUPEES"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "MODI",
+      "clue": "PM ___ says, India’s soft power making global impact",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi says, India’s soft power making global impact",
+        "url": "https://newsonair.gov.in/pm-modi-says-indias-soft-power-influence-growing-worldwide-at-india-biennale26/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "DELHI",
+      "clue": "City · … the Swasthya Sangam digital system in New ___ on Monday",
+      "topic": "other",
+      "source": {
+        "title": "Health Minister JP Nadda launches Swasthya Sangam digital system to strengthen allied healthcare sector",
+        "url": "https://newsonair.gov.in/health-minister-jp-nadda-launches-swasthya-sangam-digital-system-to-strengthen-allied-healthcare-sector/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "IMRAN",
+      "clue": "… HC extends interim relief to actor ___ Khan in ‘Leave India’ notice case",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bombay HC extends interim relief to actor Imran Khan in ‘Leave India’ notice case",
+        "url": "https://newsonair.gov.in/bombay-hc-extends-interim-relief-to-actor-imran-khan-in-leave-india-notice-case/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "BILL",
+      "clue": "Manipur Assembly ratifies 132nd Constitutional Amendment ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Manipur Assembly ratifies 132nd Constitutional Amendment Bill",
+        "url": "https://newsonair.gov.in/manipur-assembly-ratifies-132nd-constitutional-amendment-bill/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ARABIA",
+      "clue": "Saudi ___ reports drone attack on Riyadh skyscraper, power plant on Farasan island",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Saudi Arabia reports drone attack on Riyadh skyscraper, power plant on Farasan island",
+        "url": "https://newsonair.gov.in/saudi-arabia-reports-drone-attack-on-riyadh-skyscraper-power-plant-on-farasan-island/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "BIHAR",
+      "clue": "State · … Food Technology Entrepreneurship and Management at Vaishali district in ___",
+      "topic": "other",
+      "source": {
+        "title": "Food Processing Ministry receives over 99 acres for National Institute in Bihar’s Vaishali district",
+        "url": "https://newsonair.gov.in/food-processing-ministry-receives-over-99-acres-for-national-institute-in-bihars-vaishali-district/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "CHESS",
+      "clue": "Sport · In the World ___ Championship, Indian Grandmaster D",
+      "topic": "sports",
+      "source": {
+        "title": "World Chess Championship: Match ends in a draw, Uzbekistan’s Javokhir Sindarov leads D Gukesh 6-4 in Game 10",
+        "url": "https://newsonair.gov.in/world-chess-championship-match-ends-in-a-draw-uzbekistans-javokhir-sindarov-leads-d-gukesh-6-4-in-game-10/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "RUPEES",
+      "clue": "Currency · Cash in Sri Lankan ___ and US dollars was also …",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sri Lanka arrests 39 Chinese nationals in major cybercrime crackdown in Colombo",
+        "url": "https://newsonair.gov.in/sri-lanka-arrests-39-chinese-nationals-in-major-cybercrime-crackdown-in-colombo/",
+        "published_date": "2026-12-07"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "IMRAN"
+        },
+        {
+          "word": "5A",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "7A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "1A",
+          "guess": "MODI"
+        },
+        {
+          "word": "4A",
+          "guess": "BILL"
+        },
+        {
+          "word": "2D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "6D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "8A",
+          "guess": "ROWING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "IMRAN"
+        },
+        {
+          "word": "5A",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "1A",
+          "guess": "MODI"
+        },
+        {
+          "word": "4A",
+          "guess": "BILL"
+        },
+        {
+          "word": "2D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "7A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "6D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "8A",
+          "guess": "RULING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "IMRAN"
+        },
+        {
+          "word": "5A",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "8A",
+          "guess": "RUPEES"
+        },
+        {
+          "word": "1A",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "4A",
+          "guess": "BILL"
+        },
+        {
+          "word": "7A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "6D",
+          "guess": "BIHAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

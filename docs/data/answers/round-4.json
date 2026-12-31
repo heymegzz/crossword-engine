@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-23",
+  "grid": [
+    "GRANTS###",
+    "U########",
+    "J#ODISHA#",
+    "A##E#####",
+    "RAILWAYS#",
+    "A##H###O#",
+    "T#GILL#L#",
+    "#######A#",
+    "##DOLLARS"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "GRANTS",
+      "clue": "Lok Sabha passes first batch of Supplementary Demands for ___ for 2026-27",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Lok Sabha passes first batch of Supplementary Demands for Grants for 2026-27",
+        "url": "https://newsonair.gov.in/lok-sabha-passes-first-batch-of-supplementary-demands-for-grants-for-2026-27/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "GUJARAT",
+      "clue": "State · ___: DRI busts tax refund fraud of 65cr at Mundra Port",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gujarat: DRI busts tax refund fraud of 65cr at Mundra Port",
+        "url": "https://newsonair.gov.in/gujarat-dri-busts-tax-refund-fraud-of-65cr-at-mundra-port/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "ODISHA",
+      "clue": "State · ___: 9 construction workers die due to toxic fumes; CM orders inquiry",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Odisha: 9 construction workers die due to toxic fumes; CM orders inquiry",
+        "url": "https://newsonair.gov.in/odisha-9-construction-workers-die-due-to-toxic-fumes-cm-orders-inquiry/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "DELHI",
+      "clue": "City · Prime Minister meets with Secretary-General of Muslim World League in New ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Prime Minister meets with Secretary-General of Muslim World League in New Delhi",
+        "url": "https://newsonair.gov.in/prime-minister-meets-with-secretary-general-of-muslim-world-league-in-new-delhi/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "RAILWAYS",
+      "clue": "Industry · According to Indian ___, around 14 trains are running behind schedule",
+      "topic": "other",
+      "source": {
+        "title": "Several trains affected due to dense fog across northern India",
+        "url": "https://newsonair.gov.in/several-trains-affected-due-to-dense-fog-across-northern-india/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "SOLAR",
+      "clue": "Space · … yojana achieves milestone of 75 lakh rooftop ___ installations in just 2.5 years: Pralhad Joshi",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Surya Ghar yojana achieves milestone of 75 lakh rooftop solar installations in just 2.5 years: Pralhad Joshi",
+        "url": "https://newsonair.gov.in/75-lakh-rooftop-solar-installations-completed-in-just-2-5-years-pralhad-joshi/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "GILL",
+      "clue": "Captain Shubman ___ and Virat Kohli have retained the top …",
+      "topic": "sports",
+      "source": {
+        "title": "Gill & Kohli retain top two spots; Rohit Sharma climbs to fourth in ICC Men’s ODI batting rankings",
+        "url": "https://newsonair.gov.in/rohit-sharma-reaches-fourth-spot-in-icc-mens-odi-batting-ranking/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "DOLLARS",
+      "clue": "Currency · The funding includes 160 million ___ for the Digital Service Transformation …",
+      "topic": "other",
+      "source": {
+        "title": "Bangladesh gets $378m funding from World Bank for health, digital projects",
+        "url": "https://newsonair.gov.in/bangladesh-gets-378m-funding-from-world-bank-for-health-digital-projects/",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "SOLAR"
+        },
+        {
+          "word": "1A",
+          "guess": "GRANTS"
+        },
+        {
+          "word": "6A",
+          "guess": "GILL"
+        },
+        {
+          "word": "3D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "2A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "1D",
+          "guess": "GUJARAT"
+        },
+        {
+          "word": "7A",
+          "guess": "JANUARY"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "SOLAR"
+        },
+        {
+          "word": "1A",
+          "guess": "GRANTS"
+        },
+        {
+          "word": "1D",
+          "guess": "GUJARAT"
+        },
+        {
+          "word": "3D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "2A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "6A",
+          "guess": "DIED"
+        },
+        {
+          "word": "7A",
+          "guess": "WESTERN"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "SOLAR"
+        },
+        {
+          "word": "1A",
+          "guess": "GRANTS"
+        },
+        {
+          "word": "1D",
+          "guess": "GUJARAT"
+        },
+        {
+          "word": "3D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "2A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "4A",
+          "guess": "RAILWAYS"
+        },
+        {
+          "word": "7A",
+          "guess": "SUPPORT"
+        },
+        {
+          "word": "6A",
+          "guess": "WING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

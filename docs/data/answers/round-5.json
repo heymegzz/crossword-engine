@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-24",
+  "grid": [
+    "##BANKING",
+    "#####O##Y",
+    "###GOLD#A",
+    "#####K##N",
+    "###TRADE#",
+    "##G##T###",
+    "#PUNJAB##",
+    "##L######",
+    "##FOG####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "BANKING",
+      "clue": "Industry · … opposed the introduction of the ___ Corporate Governance Reform Bill",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Banking Corporate Governance Reform Bill sent to the Parliamentary Standing Committee for further scrutiny",
+        "url": "https://newsonair.gov.in/banking-corporate-governance-reform-bill-sent-to-the-parliamentary-standing-committee-for-further-scrutiny/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "KOLKATA",
+      "clue": "City · 32nd ___ International Film Festival concludes at Rabindra Sadan",
+      "topic": "entertainment",
+      "source": {
+        "title": "32nd Kolkata International Film Festival concludes at Rabindra Sadan",
+        "url": "https://newsonair.gov.in/32nd-kolkata-international-film-festival-concludes-with-awards-ceremony/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "GYAN",
+      "clue": "21,948 Gurmukhi manuscripts reported under ___ Bharatam Mission: Gajendra Singh Shekhawat in RS",
+      "topic": "current_affairs",
+      "source": {
+        "title": "21,948 Gurmukhi manuscripts reported under Gyan Bharatam Mission: Gajendra Singh Shekhawat in RS",
+        "url": "https://newsonair.gov.in/21948-gurmukhi-manuscripts-reported-under-gyan-bharatam-mission-gajendra-singh-shekhawat-in-rs/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "GOLD",
+      "clue": "Metal · … surpassing its previous best of seven ___ medals achieved in 2024",
+      "topic": "sports",
+      "source": {
+        "title": "India win 19 medals including 10 Gold to top medal’s tally at Asian Youth Archery Championships in Sharjah",
+        "url": "https://newsonair.gov.in/india-win-19-medals-including-10-gold-to-top-medals-tally-at-asian-youth-archery-championships-in-sharjah/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "TRADE",
+      "clue": "Industry · … the country’s recent ___ agreements can expand export markets …",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi says country’s growing integration with global markets is opening new opportunities for domestic manufacturers, exporters and businesses",
+        "url": "https://newsonair.gov.in/pm-modi-says-countrys-growing-integration-with-global-markets-is-opening-new-opportunities-for-domestic-manufacturers-exporters-and-businesses/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "GULF",
+      "clue": "Indian vessel Desh Mahima carries out swift rescue operation in ___ of Oman",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian vessel Desh Mahima carries out swift rescue operation in Gulf of Oman",
+        "url": "https://newsonair.gov.in/indian-vessel-desh-mahima-rescues-13-crew-members-including-six-indians-after-gulf-of-oman-attack/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "PUNJAB",
+      "clue": "State · … Jammu and Kashmir, Himachal Pradesh, ___ and Uttarakhand from 25th to 27th",
+      "topic": "other",
+      "source": {
+        "title": "IMD warns of dense fog conditions over East Uttar Pradesh tomorrow",
+        "url": "https://newsonair.gov.in/imd-warns-of-dense-fog-conditions-over-east-uttar-pradesh-tomorrow/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "FOG",
+      "clue": "Weather · IMD issues orange alert for very dense ___ in Uttar Pradesh",
+      "topic": "other",
+      "source": {
+        "title": "IMD issues orange alert for very dense fog in Uttar Pradesh",
+        "url": "https://newsonair.gov.in/imd-issues-orange-alert-for-very-dense-fog-in-uttar-pradesh/",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GYAN"
+        },
+        {
+          "word": "4A",
+          "guess": "GOLD"
+        },
+        {
+          "word": "6D",
+          "guess": "GULF"
+        },
+        {
+          "word": "8A",
+          "guess": "FOG"
+        },
+        {
+          "word": "2D",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "1A",
+          "guess": "BANKING"
+        },
+        {
+          "word": "5A",
+          "guess": "YEARS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GYAN"
+        },
+        {
+          "word": "6D",
+          "guess": "GULF"
+        },
+        {
+          "word": "8A",
+          "guess": "FOG"
+        },
+        {
+          "word": "2D",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "1A",
+          "guess": "BANKING"
+        },
+        {
+          "word": "5A",
+          "guess": "SYAMA"
+        },
+        {
+          "word": "4A",
+          "guess": "GULF"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GYAN"
+        },
+        {
+          "word": "1A",
+          "guess": "BANKING"
+        },
+        {
+          "word": "6D",
+          "guess": "GULF"
+        },
+        {
+          "word": "8A",
+          "guess": "FOG"
+        },
+        {
+          "word": "5A",
+          "guess": "TRADE"
+        },
+        {
+          "word": "2D",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "7A",
+          "guess": "YUMNAM"
+        },
+        {
+          "word": "4A",
+          "guess": "WILL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "adaptive-2",
+  "news_date": "2026-12-09",
+  "grid": [
+    "###LANKA#",
+    "######E#S",
+    "##TIGER#U",
+    "##O#A#A#M",
+    "##KERALAM",
+    "##Y#H#A#I",
+    "#MODI###T",
+    "#########",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "LANKA",
+      "clue": "… before moving away from Sri ___ in a southwesterly direction",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Two cyclonic systems develop on either side of Equator in Indian Ocean",
+        "url": "https://newsonair.gov.in/two-cyclonic-systems-develop-on-either-side-of-equator-in-indian-ocean/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "KERALA",
+      "clue": "State · Akashvani to organise 71st National Symposium of Poets in ___ for the first time",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Akashvani to organise 71st National Symposium of Poets in Kerala for the first time",
+        "url": "https://newsonair.gov.in/akashvani-to-host-71st-sarvabhasha-kavi-sammelan-in-thiruvananthapuram-on-december-9/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "SUMMIT",
+      "clue": "Event · India reaffirms commitment to equitable access to next-generation TB vaccines at global ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India reaffirms commitment to equitable access to next-generation TB vaccines at global summit",
+        "url": "https://newsonair.gov.in/india-reaffirms-commitment-to-equitable-access-to-next-generation-tb-vaccines-at-global-summit/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "TIGER",
+      "clue": "Environment · … as bait have been placed to capture the ___ alive",
+      "topic": "other",
+      "source": {
+        "title": "Forest Department deploys drones, CCTV cameras and trained elephants to capture escaped tiger in Tamil Nadu",
+        "url": "https://newsonair.gov.in/forest-department-deploys-drones-cctv-cameras-and-trained-elephants-to-capture-scaped-tiger-at-vandalur-rescue-centre-in-tamil-nadu/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "TOKYO",
+      "clue": "City · … Ashwini Vaishnaw meets senior executives of Mitsubishi, Fujifilm and Sumitomo Chemical in ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Electronics Minister Ashwini Vaishnaw meets senior executives of Mitsubishi, Fujifilm and Sumitomo Chemical in Tokyo",
+        "url": "https://newsonair.gov.in/electronics-minister-ashwini-vaishnaw-meets-senior-executives-of-mitsubishi-fujifilm-and-sumitomo-chemical-in-tokyo/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "GARHI",
+      "clue": "The couple also offered prayers at the Hanuman ___ temple",
+      "topic": "other",
+      "source": {
+        "title": "MoS Kirti Vardhan Singh criticises SP chief Akhilesh Yadav’s Ayodhya temple visit, calls it a political move",
+        "url": "https://newsonair.gov.in/mos-kirti-vardhan-singh-criticises-sp-chief-akhilesh-yadavs-ayodhya-temple-visit-calls-it-a-political-move/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "KERALAM",
+      "clue": "State · 15th edition of International Admiral’s Cup Sailing Championship underway in ___",
+      "topic": "sports",
+      "source": {
+        "title": "15th edition of International Admiral’s Cup Sailing Championship underway in Keralam",
+        "url": "https://newsonair.gov.in/15th-edition-of-international-admirals-cup-sailing-championship-underway-in-keralam/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "MODI",
+      "clue": "PM ___ to undertake 4-nation visit to Czech Republic, Canada, US & Belgium from Dec 10",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi to undertake 4-nation visit to Czech Republic, Canada, US & Belgium from Dec 10",
+        "url": "https://newsonair.gov.in/pm-modi-to-undertake-4-nation-visit-to-czech-republic-canada-us-belgium-from-dec-10/",
+        "published_date": "2026-12-09"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KERALA"
+        },
+        {
+          "word": "7A",
+          "guess": "MODI"
+        },
+        {
+          "word": "4D",
+          "guess": "TOKYO"
+        },
+        {
+          "word": "6A",
+          "guess": "KERALAM"
+        },
+        {
+          "word": "3D",
+          "guess": "SUMMIT"
+        },
+        {
+          "word": "4A",
+          "guess": "TIGER"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KERALA"
+        },
+        {
+          "word": "7A",
+          "guess": "MODI"
+        },
+        {
+          "word": "4D",
+          "guess": "TOKYO"
+        },
+        {
+          "word": "6A",
+          "guess": "KERALAM"
+        },
+        {
+          "word": "3D",
+          "guess": "SUMMIT"
+        },
+        {
+          "word": "4A",
+          "guess": "TIGER"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KERALA"
+        },
+        {
+          "word": "1A",
+          "guess": "LANKA"
+        },
+        {
+          "word": "7A",
+          "guess": "MODI"
+        },
+        {
+          "word": "4D",
+          "guess": "TOKYO"
+        },
+        {
+          "word": "6A",
+          "guess": "KERALAM"
+        },
+        {
+          "word": "3D",
+          "guess": "SUMMIT"
+        },
+        {
+          "word": "4A",
+          "guess": "TOWER"
+        },
+        {
+          "word": "5D",
+          "guess": "KIRTI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

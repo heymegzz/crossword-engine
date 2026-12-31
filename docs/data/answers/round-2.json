@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-18",
+  "grid": [
+    "##K##S#R#",
+    "##E##Q#O#",
+    "#TRIPURA#",
+    "##A##A#D#",
+    "##L##S##A",
+    "##ARCHERY",
+    "##M#O###U",
+    "####L###S",
+    "##JUDGE#H"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "KERALAM",
+      "clue": "State · 31st International Film Festival of ___ to conclude today",
+      "topic": "entertainment",
+      "source": {
+        "title": "31st International Film Festival of Keralam to conclude today",
+        "url": "https://newsonair.gov.in/31st-international-film-festival-of-keralam-to-conclude-today/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SQUASH",
+      "clue": "Sport · India Men’s ___ team scripts history with maiden World Championships bronze",
+      "topic": "sports",
+      "source": {
+        "title": "India Men’s squash team scripts history with maiden World Championships bronze",
+        "url": "https://newsonair.gov.in/india-mens-squash-team-scripts-history-with-maiden-world-championships-bronze/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "ROAD",
+      "clue": "Transport · J&K LG Manoj Sinha expresses grief over tragic ___ accident in Pathankot",
+      "topic": "current_affairs",
+      "source": {
+        "title": "J&K LG Manoj Sinha expresses grief over tragic road accident in Pathankot",
+        "url": "https://newsonair.gov.in/jk-lg-manoj-sinha-expresses-grief-over-tragic-road-accident-in-pathankot/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "TRIPURA",
+      "clue": "State · He also highlighted ___’s progress in healthcare, medical education …",
+      "topic": "other",
+      "source": {
+        "title": "Tripura CM Dr Manik Saha inaugurates 5th International Youth Festival and Heritage Fest in Agartala",
+        "url": "https://newsonair.gov.in/tripura-cm-dr-manik-saha-inaugurates-5th-international-youth-festival-and-heritage-fest-in-agartala/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "AYUSH",
+      "clue": "Ministry of ___ declares 21 December as Siddha Day",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ministry of Ayush declares 21 December as Siddha Day",
+        "url": "https://newsonair.gov.in/ministry-of-ayush-declares-21-december-as-siddha-day/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "ARCHERY",
+      "clue": "Sport · In Khammam, the national ___ competitions are underway with great …",
+      "topic": "sports",
+      "source": {
+        "title": "8th Khelo India Youth Games 2026 progressing in full swing across Telangana",
+        "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-2026-progressing-in-full-swing-across-telangana/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "COLD",
+      "clue": "Weather · According to IMD, ___ day conditions will prevail over Jammu-Kashmir, Ladakh …",
+      "topic": "other",
+      "source": {
+        "title": "IMD forecasts dense fog over Delhi, UP, Uttarakhand, Punjab, Odisha & north-eastern states tomorrow",
+        "url": "https://newsonair.gov.in/imd-forecasts-dense-fog-over-delhi-up-uttarakhand-punjab-odisha-north-eastern-states-tomorrow/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "JUDGE",
+      "clue": "Office · … of senior advocate & serving ASG K M Nataraj as ___ of apex court",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SC Collegium recommends appointment of senior advocate & serving ASG K M Nataraj as judge of apex court",
+        "url": "https://newsonair.gov.in/sc-collegium-recommends-appointment-of-senior-advocate-serving-asg-k-m-nataraj-as-judge-of-apex-court/",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ROAD"
+        },
+        {
+          "word": "8A",
+          "guess": "JUDGE"
+        },
+        {
+          "word": "2D",
+          "guess": "SQUASH"
+        },
+        {
+          "word": "6A",
+          "guess": "ARCHERY"
+        },
+        {
+          "word": "1D",
+          "guess": "KERALAM"
+        },
+        {
+          "word": "5D",
+          "guess": "AYUSH"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ROAD"
+        },
+        {
+          "word": "8A",
+          "guess": "JUDGE"
+        },
+        {
+          "word": "2D",
+          "guess": "SQUASH"
+        },
+        {
+          "word": "1D",
+          "guess": "KERALAM"
+        },
+        {
+          "word": "5D",
+          "guess": "AYUSH"
+        },
+        {
+          "word": "7D",
+          "guess": "ROAD"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ROAD"
+        },
+        {
+          "word": "8A",
+          "guess": "JUDGE"
+        },
+        {
+          "word": "2D",
+          "guess": "SQUASH"
+        },
+        {
+          "word": "1D",
+          "guess": "KERALAM"
+        },
+        {
+          "word": "5D",
+          "guess": "AYUSH"
+        },
+        {
+          "word": "6A",
+          "guess": "ARCHERY"
+        },
+        {
+          "word": "7D",
+          "guess": "COLD"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

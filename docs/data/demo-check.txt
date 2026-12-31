@@ -1,0 +1,6 @@
+PASS adaptive-1.json
+PASS adaptive-2.json
+PASS adaptive-3.json
+PASS baseline-1.json
+PASS baseline-2.json
+PASS baseline-3.json

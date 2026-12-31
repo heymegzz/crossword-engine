@@ -1,0 +1,2940 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-16",
+    "puzzle_id": "round-1",
+    "run_id": "fa986bf6-de1a-4d73-96b6-c96ecc7db3e7",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 7
+    },
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "before": {},
+    "after": {
+      "sports_fan/headline/title": [
+        5,
+        1
+      ],
+      "sports_fan/detail/full": [
+        3,
+        1
+      ],
+      "sports_fan/headline/full": [
+        3,
+        1
+      ],
+      "sports_fan/echo/title": [
+        3,
+        1
+      ],
+      "sports_fan/detail/title": [
+        2,
+        3
+      ],
+      "entertainment_fan/headline/title": [
+        5,
+        1
+      ],
+      "entertainment_fan/headline/full": [
+        3,
+        1
+      ],
+      "entertainment_fan/echo/title": [
+        3,
+        1
+      ],
+      "entertainment_fan/detail/title": [
+        2,
+        4
+      ],
+      "current_affairs_fan/detail/full": [
+        4,
+        1
+      ],
+      "current_affairs_fan/headline/full": [
+        3,
+        1
+      ],
+      "current_affairs_fan/headline/title": [
+        5,
+        1
+      ],
+      "current_affairs_fan/echo/full": [
+        3,
+        1
+      ],
+      "current_affairs_fan/detail/title": [
+        2,
+        2
+      ]
+    },
+    "initial_choice": 71,
+    "initial_choice_under_current_policy": {
+      "cost": 0.47853995198902627,
+      "expected_distance": {
+        "sports_fan": 0.8905654625819237,
+        "entertainment_fan": 0.6689529035208048,
+        "current_affairs_fan": 0.6055479347660419
+      },
+      "quality": 2.075,
+      "crossings": 10,
+      "topics": 4
+    },
+    "duration_s": 1.813,
+    "selected": 71,
+    "ranking": {
+      "cost": 0.47853995198902627,
+      "expected_distance": {
+        "sports_fan": 0.8905654625819237,
+        "entertainment_fan": 0.6689529035208048,
+        "current_affairs_fan": 0.6055479347660419
+      },
+      "quality": 2.075,
+      "crossings": 10,
+      "topics": 4
+    },
+    "metrics": {
+      "distance": 0.3333333333333333,
+      "worst": 1,
+      "hit_rate": 0.6666666666666666,
+      "give_up_rate": 0,
+      "attempts": 24,
+      "accuracy": 0.75,
+      "spread": 2
+    },
+    "validation": "geometry, provenance and replay passed",
+    "evidence": {
+      "1A": {
+        "url": "https://newsonair.gov.in/eu-accuses-russia-of-using-energy-as-a-weapon-by-targeting-ukraines-power-infrastructure-at-g20-summit/",
+        "published": "2026-12-16T12:12:32+05:30",
+        "depth": "echo",
+        "line": 1,
+        "offset": 89,
+        "quality": 2.2
+      },
+      "1D": {
+        "url": "https://newsonair.gov.in/pm-modi-meets-italian-pm-giorgia-meloni-and-mexican-president-claudia-sheinbaum-on-sidelines-of-g20-summit/",
+        "published": "2026-12-16T08:29:14+05:30",
+        "depth": "detail",
+        "line": 5,
+        "offset": 64,
+        "quality": 1.6
+      },
+      "2A": {
+        "url": "https://newsonair.gov.in/womens-cricket-india-beat-hosts-south-africa-by-80-runs-in-first-odi-of-three-match-series-in-paarl/",
+        "published": "2026-12-16T22:21:41+05:30",
+        "depth": "detail",
+        "line": 6,
+        "offset": 12,
+        "quality": 0.9
+      },
+      "2D": {
+        "url": "https://newsonair.gov.in/32nd-kolkata-international-film-festival-to-be-inaugurated-at-iconic-victoria-memorial/",
+        "published": "2026-12-16T20:45:06+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 5,
+        "quality": 2.8
+      },
+      "3D": {
+        "url": "https://newsonair.gov.in/russia-and-ukraine-exchange-500-prisoners-of-war-each-in-first-phase-of-major-swap/",
+        "published": "2026-12-16T09:31:57+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 11,
+        "quality": 1.9
+      },
+      "4A": {
+        "url": "https://newsonair.gov.in/india-wins-2026-un-small-island-developing-states-partnerships-award-for-climate-and-disaster-insurance-project/",
+        "published": "2026-12-16T14:21:36+05:30",
+        "depth": "detail",
+        "line": 5,
+        "offset": 30,
+        "quality": 1.9
+      },
+      "4D": {
+        "url": "https://newsonair.gov.in/delhi-cm-rekha-gupta-launches-six-health-initiatives-to-strengthen-preventive-healthcare/",
+        "published": "2026-12-16T08:59:16+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 0,
+        "quality": 2.8
+      },
+      "5A": {
+        "url": "https://newsonair.gov.in/shooting-archery-badminton-squash-and-wrestling-to-return-to-commonwealth-games-2030-in-ahmedabad/",
+        "published": "2026-12-16T20:47:41+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 0,
+        "quality": 2.5
+      }
+    },
+    "observations": {
+      "sports_fan": [
+        {
+          "order": 1,
+          "word": "3D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 2,
+          "word": "2A",
+          "topic": "sports",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "sports_fan/detail/full"
+        },
+        {
+          "order": 3,
+          "word": "2D",
+          "topic": "entertainment",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 4,
+          "word": "5A",
+          "topic": "sports",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 2,
+          "feature": "sports_fan/headline/full"
+        },
+        {
+          "order": 5,
+          "word": "1A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "sports_fan/echo/title"
+        },
+        {
+          "order": 6,
+          "word": "4D",
+          "topic": "other",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 7,
+          "word": "1D",
+          "topic": "current_affairs",
+          "correct": false,
+          "empty": false,
+          "streak": 1,
+          "support": 1,
+          "feature": "sports_fan/detail/title"
+        },
+        {
+          "order": 8,
+          "word": "4A",
+          "topic": "current_affairs",
+          "correct": false,
+          "empty": true,
+          "streak": 2,
+          "support": 3,
+          "feature": "sports_fan/detail/title"
+        }
+      ],
+      "entertainment_fan": [
+        {
+          "order": 1,
+          "word": "3D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 2,
+          "word": "2D",
+          "topic": "entertainment",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "entertainment_fan/headline/full"
+        },
+        {
+          "order": 3,
+          "word": "5A",
+          "topic": "sports",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 2,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 4,
+          "word": "1A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "entertainment_fan/echo/title"
+        },
+        {
+          "order": 5,
+          "word": "4D",
+          "topic": "other",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 6,
+          "word": "1D",
+          "topic": "current_affairs",
+          "correct": false,
+          "empty": true,
+          "streak": 1,
+          "support": 1,
+          "feature": "entertainment_fan/detail/title"
+        },
+        {
+          "order": 7,
+          "word": "2A",
+          "topic": "sports",
+          "correct": false,
+          "empty": true,
+          "streak": 2,
+          "support": 2,
+          "feature": "entertainment_fan/detail/title"
+        },
+        {
+          "order": 8,
+          "word": "4A",
+          "topic": "current_affairs",
+          "correct": false,
+          "empty": true,
+          "streak": 3,
+          "support": 3,
+          "feature": "entertainment_fan/detail/title"
+        }
+      ],
+      "current_affairs_fan": [
+        {
+          "order": 1,
+          "word": "4A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "current_affairs_fan/detail/full"
+        },
+        {
+          "order": 2,
+          "word": "3D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "current_affairs_fan/headline/full"
+        },
+        {
+          "order": 3,
+          "word": "2D",
+          "topic": "entertainment",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "current_affairs_fan/headline/title"
+        },
+        {
+          "order": 4,
+          "word": "5A",
+          "topic": "sports",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 2,
+          "feature": "current_affairs_fan/headline/title"
+        },
+        {
+          "order": 5,
+          "word": "4D",
+          "topic": "other",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 2,
+          "feature": "current_affairs_fan/headline/title"
+        },
+        {
+          "order": 6,
+          "word": "1A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "current_affairs_fan/echo/full"
+        },
+        {
+          "order": 7,
+          "word": "1D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 2,
+          "feature": "current_affairs_fan/detail/full"
+        },
+        {
+          "order": 8,
+          "word": "2A",
+          "topic": "sports",
+          "correct": false,
+          "empty": true,
+          "streak": 1,
+          "support": 2,
+          "feature": "current_affairs_fan/detail/title"
+        }
+      ]
+    },
+    "changes": [
+      {
+        "feature": "sports_fan/headline/title",
+        "hits": 3,
+        "misses": 0,
+        "before": 0.6666666666666666,
+        "after": 0.8333333333333334,
+        "reason": "3 of 3 attempts solved. Estimated success +16.7% vs previous estimate."
+      },
+      {
+        "feature": "sports_fan/detail/full",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.6666666666666666,
+        "after": 0.75,
+        "reason": "1 of 1 attempts solved. Estimated success +8.3% vs previous estimate."
+      },
+      {
+        "feature": "sports_fan/headline/full",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.6666666666666666,
+        "after": 0.75,
+        "reason": "1 of 1 attempts solved. Estimated success +8.3% vs previous estimate."
+      },
+      {
+        "feature": "sports_fan/echo/title",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.6666666666666666,
+        "after": 0.75,
+        "reason": "1 of 1 attempts solved. Estimated success +8.3% vs previous estimate."
+      },
+      {
+        "feature": "sports_fan/detail/title",
+        "hits": 0,
+        "misses": 2,
+        "before": 0.6666666666666666,
+        "after": 0.4,
+        "reason": "0 of 2 attempts solved. Estimated success -26.7% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/headline/title",
+        "hits": 3,
+        "misses": 0,
+        "before": 0.6666666666666666,
+        "after": 0.8333333333333334,
+        "reason": "3 of 3 attempts solved. Estimated success +16.7% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/headline/full",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.6666666666666666,
+        "after": 0.75,
+        "reason": "1 of 1 attempts solved. Estimated success +8.3% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/echo/title",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.6666666666666666,
+        "after": 0.75,
+        "reason": "1 of 1 attempts solved. Estimated success +8.3% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/detail/title",
+        "hits": 0,
+        "misses": 3,
+        "before": 0.6666666666666666,
+        "after": 0.3333333333333333,
+        "reason": "0 of 3 attempts solved. Estimated success -33.3% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/detail/full",
+        "hits": 2,
+        "misses": 0,
+        "before": 0.6666666666666666,
+        "after": 0.8,
+        "reason": "2 of 2 attempts solved. Estimated success +13.3% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/headline/full",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.6666666666666666,
+        "after": 0.75,
+        "reason": "1 of 1 attempts solved. Estimated success +8.3% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/headline/title",
+        "hits": 3,
+        "misses": 0,
+        "before": 0.6666666666666666,
+        "after": 0.8333333333333334,
+        "reason": "3 of 3 attempts solved. Estimated success +16.7% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/echo/full",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.6666666666666666,
+        "after": 0.75,
+        "reason": "1 of 1 attempts solved. Estimated success +8.3% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/detail/title",
+        "hits": 0,
+        "misses": 1,
+        "before": 0.6666666666666666,
+        "after": 0.5,
+        "reason": "0 of 1 attempts solved. Estimated success -16.7% vs previous estimate."
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-18",
+    "puzzle_id": "round-2",
+    "run_id": "fa986bf6-de1a-4d73-96b6-c96ecc7db3e7",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 7
+    },
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "before": {
+      "sports_fan/headline/title": [
+        5,
+        1
+      ],
+      "sports_fan/detail/full": [
+        3,
+        1
+      ],
+      "sports_fan/headline/full": [
+        3,
+        1
+      ],
+      "sports_fan/echo/title": [
+        3,
+        1
+      ],
+      "sports_fan/detail/title": [
+        2,
+        3
+      ],
+      "entertainment_fan/headline/title": [
+        5,
+        1
+      ],
+      "entertainment_fan/headline/full": [
+        3,
+        1
+      ],
+      "entertainment_fan/echo/title": [
+        3,
+        1
+      ],
+      "entertainment_fan/detail/title": [
+        2,
+        4
+      ],
+      "current_affairs_fan/detail/full": [
+        4,
+        1
+      ],
+      "current_affairs_fan/headline/full": [
+        3,
+        1
+      ],
+      "current_affairs_fan/headline/title": [
+        5,
+        1
+      ],
+      "current_affairs_fan/echo/full": [
+        3,
+        1
+      ],
+      "current_affairs_fan/detail/title": [
+        2,
+        2
+      ]
+    },
+    "after": {
+      "sports_fan/headline/title": [
+        9,
+        1
+      ],
+      "sports_fan/detail/full": [
+        4,
+        1
+      ],
+      "sports_fan/headline/full": [
+        4,
+        1
+      ],
+      "sports_fan/echo/title": [
+        3,
+        2
+      ],
+      "sports_fan/detail/title": [
+        2,
+        4
+      ],
+      "entertainment_fan/headline/title": [
+        9,
+        1
+      ],
+      "entertainment_fan/headline/full": [
+        4,
+        1
+      ],
+      "entertainment_fan/echo/title": [
+        3,
+        2
+      ],
+      "entertainment_fan/detail/title": [
+        2,
+        6
+      ],
+      "current_affairs_fan/detail/full": [
+        4,
+        1
+      ],
+      "current_affairs_fan/headline/full": [
+        6,
+        1
+      ],
+      "current_affairs_fan/headline/title": [
+        7,
+        1
+      ],
+      "current_affairs_fan/echo/full": [
+        3,
+        1
+      ],
+      "current_affairs_fan/detail/title": [
+        4,
+        2
+      ],
+      "current_affairs_fan/echo/title": [
+        2,
+        2
+      ]
+    },
+    "initial_choice": 77,
+    "initial_choice_under_current_policy": {
+      "cost": 0.27231352166209444,
+      "expected_distance": {
+        "sports_fan": 0.6215117026748971,
+        "entertainment_fan": 0.5503177512002745,
+        "current_affairs_fan": 0.6621527777777779
+      },
+      "quality": 2.3,
+      "crossings": 9,
+      "topics": 4
+    },
+    "duration_s": 1.336,
+    "selected": 45,
+    "ranking": {
+      "cost": 0.18673904392432567,
+      "expected_distance": {
+        "sports_fan": 0.6132330246913581,
+        "entertainment_fan": 0.4749924982853224,
+        "current_affairs_fan": 0.5387369791666666
+      },
+      "quality": 2.2624999999999997,
+      "crossings": 8,
+      "topics": 4
+    },
+    "metrics": {
+      "distance": 0.3333333333333333,
+      "worst": 1,
+      "hit_rate": 0.6666666666666666,
+      "give_up_rate": 0,
+      "attempts": 24,
+      "accuracy": 0.75,
+      "spread": 2
+    },
+    "validation": "geometry, provenance and replay passed",
+    "evidence": {
+      "1D": {
+        "url": "https://newsonair.gov.in/31st-international-film-festival-of-keralam-to-conclude-today/",
+        "published": "2026-12-18T10:25:11+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 36,
+        "quality": 2.8
+      },
+      "2D": {
+        "url": "https://newsonair.gov.in/india-mens-squash-team-scripts-history-with-maiden-world-championships-bronze/",
+        "published": "2026-12-18T20:52:20+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 12,
+        "quality": 2.8
+      },
+      "3D": {
+        "url": "https://newsonair.gov.in/jk-lg-manoj-sinha-expresses-grief-over-tragic-road-accident-in-pathankot/",
+        "published": "2026-12-18T16:30:22+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 47,
+        "quality": 2.8
+      },
+      "4A": {
+        "url": "https://newsonair.gov.in/tripura-cm-dr-manik-saha-inaugurates-5th-international-youth-festival-and-heritage-fest-in-agartala/",
+        "published": "2026-12-18T09:08:13+05:30",
+        "depth": "echo",
+        "line": 5,
+        "offset": 20,
+        "quality": 1.9
+      },
+      "5D": {
+        "url": "https://newsonair.gov.in/ministry-of-ayush-declares-21-december-as-siddha-day/",
+        "published": "2026-12-18T21:00:13+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 12,
+        "quality": 1.8
+      },
+      "6A": {
+        "url": "https://newsonair.gov.in/8th-khelo-india-youth-games-2026-progressing-in-full-swing-across-telangana/",
+        "published": "2026-12-18T15:18:14+05:30",
+        "depth": "detail",
+        "line": 6,
+        "offset": 25,
+        "quality": 1.9
+      },
+      "7D": {
+        "url": "https://newsonair.gov.in/imd-forecasts-dense-fog-over-delhi-up-uttarakhand-punjab-odisha-north-eastern-states-tomorrow/",
+        "published": "2026-12-18T20:50:13+05:30",
+        "depth": "detail",
+        "line": 2,
+        "offset": 18,
+        "quality": 1.9
+      },
+      "8A": {
+        "url": "https://newsonair.gov.in/sc-collegium-recommends-appointment-of-senior-advocate-serving-asg-k-m-nataraj-as-judge-of-apex-court/",
+        "published": "2026-12-18T19:28:42+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 84,
+        "quality": 2.2
+      }
+    },
+    "observations": {
+      "sports_fan": [
+        {
+          "order": 1,
+          "word": "3D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 2,
+          "word": "8A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 3,
+          "word": "2D",
+          "topic": "sports",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "sports_fan/headline/full"
+        },
+        {
+          "order": 4,
+          "word": "6A",
+          "topic": "sports",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "sports_fan/detail/full"
+        },
+        {
+          "order": 5,
+          "word": "1D",
+          "topic": "entertainment",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 6,
+          "word": "5D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 7,
+          "word": "4A",
+          "topic": "other",
+          "correct": false,
+          "empty": true,
+          "streak": 1,
+          "support": 3,
+          "feature": "sports_fan/echo/title"
+        },
+        {
+          "order": 8,
+          "word": "7D",
+          "topic": "other",
+          "correct": false,
+          "empty": true,
+          "streak": 2,
+          "support": 2,
+          "feature": "sports_fan/detail/title"
+        }
+      ],
+      "entertainment_fan": [
+        {
+          "order": 1,
+          "word": "3D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 2,
+          "word": "8A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 3,
+          "word": "2D",
+          "topic": "sports",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 4,
+          "word": "1D",
+          "topic": "entertainment",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "entertainment_fan/headline/full"
+        },
+        {
+          "order": 5,
+          "word": "5D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 6,
+          "word": "7D",
+          "topic": "other",
+          "correct": false,
+          "empty": false,
+          "streak": 1,
+          "support": 1,
+          "feature": "entertainment_fan/detail/title"
+        },
+        {
+          "order": 7,
+          "word": "4A",
+          "topic": "other",
+          "correct": false,
+          "empty": true,
+          "streak": 2,
+          "support": 3,
+          "feature": "entertainment_fan/echo/title"
+        },
+        {
+          "order": 8,
+          "word": "6A",
+          "topic": "sports",
+          "correct": false,
+          "empty": true,
+          "streak": 3,
+          "support": 3,
+          "feature": "entertainment_fan/detail/title"
+        }
+      ],
+      "current_affairs_fan": [
+        {
+          "order": 1,
+          "word": "3D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "current_affairs_fan/headline/full"
+        },
+        {
+          "order": 2,
+          "word": "8A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "current_affairs_fan/headline/full"
+        },
+        {
+          "order": 3,
+          "word": "2D",
+          "topic": "sports",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "current_affairs_fan/headline/title"
+        },
+        {
+          "order": 4,
+          "word": "1D",
+          "topic": "entertainment",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "current_affairs_fan/headline/title"
+        },
+        {
+          "order": 5,
+          "word": "5D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "current_affairs_fan/headline/full"
+        },
+        {
+          "order": 6,
+          "word": "6A",
+          "topic": "sports",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 3,
+          "feature": "current_affairs_fan/detail/title"
+        },
+        {
+          "order": 7,
+          "word": "7D",
+          "topic": "other",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 2,
+          "feature": "current_affairs_fan/detail/title"
+        },
+        {
+          "order": 8,
+          "word": "4A",
+          "topic": "other",
+          "correct": false,
+          "empty": true,
+          "streak": 1,
+          "support": 3,
+          "feature": "current_affairs_fan/echo/title"
+        }
+      ]
+    },
+    "changes": [
+      {
+        "feature": "sports_fan/headline/title",
+        "hits": 4,
+        "misses": 0,
+        "before": 0.8333333333333334,
+        "after": 0.9,
+        "reason": "4 of 4 attempts solved. Estimated success +6.7% vs previous estimate."
+      },
+      {
+        "feature": "sports_fan/headline/full",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.75,
+        "after": 0.8,
+        "reason": "1 of 1 attempts solved. Estimated success +5.0% vs previous estimate."
+      },
+      {
+        "feature": "sports_fan/detail/full",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.75,
+        "after": 0.8,
+        "reason": "1 of 1 attempts solved. Estimated success +5.0% vs previous estimate."
+      },
+      {
+        "feature": "sports_fan/echo/title",
+        "hits": 0,
+        "misses": 1,
+        "before": 0.75,
+        "after": 0.6,
+        "reason": "0 of 1 attempts solved. Estimated success -15.0% vs previous estimate."
+      },
+      {
+        "feature": "sports_fan/detail/title",
+        "hits": 0,
+        "misses": 1,
+        "before": 0.4,
+        "after": 0.3333333333333333,
+        "reason": "0 of 1 attempts solved. Estimated success -6.7% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/headline/title",
+        "hits": 4,
+        "misses": 0,
+        "before": 0.8333333333333334,
+        "after": 0.9,
+        "reason": "4 of 4 attempts solved. Estimated success +6.7% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/headline/full",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.75,
+        "after": 0.8,
+        "reason": "1 of 1 attempts solved. Estimated success +5.0% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/detail/title",
+        "hits": 0,
+        "misses": 2,
+        "before": 0.3333333333333333,
+        "after": 0.25,
+        "reason": "0 of 2 attempts solved. Estimated success -8.3% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/echo/title",
+        "hits": 0,
+        "misses": 1,
+        "before": 0.75,
+        "after": 0.6,
+        "reason": "0 of 1 attempts solved. Estimated success -15.0% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/headline/full",
+        "hits": 3,
+        "misses": 0,
+        "before": 0.75,
+        "after": 0.8571428571428571,
+        "reason": "3 of 3 attempts solved. Estimated success +10.7% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/headline/title",
+        "hits": 2,
+        "misses": 0,
+        "before": 0.8333333333333334,
+        "after": 0.875,
+        "reason": "2 of 2 attempts solved. Estimated success +4.2% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/detail/title",
+        "hits": 2,
+        "misses": 0,
+        "before": 0.5,
+        "after": 0.6666666666666666,
+        "reason": "2 of 2 attempts solved. Estimated success +16.7% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/echo/title",
+        "hits": 0,
+        "misses": 1,
+        "before": 0.6666666666666666,
+        "after": 0.5,
+        "reason": "0 of 1 attempts solved. Estimated success -16.7% vs previous estimate."
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-22",
+    "puzzle_id": "round-3",
+    "run_id": "fa986bf6-de1a-4d73-96b6-c96ecc7db3e7",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 6
+    },
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "before": {
+      "sports_fan/headline/title": [
+        9,
+        1
+      ],
+      "sports_fan/detail/full": [
+        4,
+        1
+      ],
+      "sports_fan/headline/full": [
+        4,
+        1
+      ],
+      "sports_fan/echo/title": [
+        3,
+        2
+      ],
+      "sports_fan/detail/title": [
+        2,
+        4
+      ],
+      "entertainment_fan/headline/title": [
+        9,
+        1
+      ],
+      "entertainment_fan/headline/full": [
+        4,
+        1
+      ],
+      "entertainment_fan/echo/title": [
+        3,
+        2
+      ],
+      "entertainment_fan/detail/title": [
+        2,
+        6
+      ],
+      "current_affairs_fan/detail/full": [
+        4,
+        1
+      ],
+      "current_affairs_fan/headline/full": [
+        6,
+        1
+      ],
+      "current_affairs_fan/headline/title": [
+        7,
+        1
+      ],
+      "current_affairs_fan/echo/full": [
+        3,
+        1
+      ],
+      "current_affairs_fan/detail/title": [
+        4,
+        2
+      ],
+      "current_affairs_fan/echo/title": [
+        2,
+        2
+      ]
+    },
+    "after": {
+      "sports_fan/headline/title": [
+        12,
+        1
+      ],
+      "sports_fan/detail/full": [
+        4,
+        1
+      ],
+      "sports_fan/headline/full": [
+        5,
+        1
+      ],
+      "sports_fan/echo/title": [
+        4,
+        2
+      ],
+      "sports_fan/detail/title": [
+        2,
+        6
+      ],
+      "entertainment_fan/headline/title": [
+        13,
+        1
+      ],
+      "entertainment_fan/headline/full": [
+        4,
+        1
+      ],
+      "entertainment_fan/echo/title": [
+        5,
+        2
+      ],
+      "entertainment_fan/detail/title": [
+        2,
+        7
+      ],
+      "current_affairs_fan/detail/full": [
+        5,
+        1
+      ],
+      "current_affairs_fan/headline/full": [
+        9,
+        1
+      ],
+      "current_affairs_fan/headline/title": [
+        8,
+        1
+      ],
+      "current_affairs_fan/echo/full": [
+        3,
+        1
+      ],
+      "current_affairs_fan/detail/title": [
+        4,
+        3
+      ],
+      "current_affairs_fan/echo/title": [
+        3,
+        3
+      ],
+      "sports_fan/echo/full": [
+        3,
+        1
+      ],
+      "entertainment_fan/detail/full": [
+        3,
+        1
+      ]
+    },
+    "initial_choice": 92,
+    "initial_choice_under_current_policy": {
+      "cost": 0.4600152713012173,
+      "expected_distance": {
+        "sports_fan": 0.8834352800000002,
+        "entertainment_fan": 0.5898965000000002,
+        "current_affairs_fan": 0.6747166979036513
+      },
+      "quality": 2.175,
+      "crossings": 10,
+      "topics": 4
+    },
+    "duration_s": 1.621,
+    "selected": 64,
+    "ranking": {
+      "cost": 0.14368898833819244,
+      "expected_distance": {
+        "sports_fan": 0.5114,
+        "entertainment_fan": 0.454058,
+        "current_affairs_fan": 0.5362427113702624
+      },
+      "quality": 1.9749999999999999,
+      "crossings": 9,
+      "topics": 4
+    },
+    "metrics": {
+      "distance": 0.3333333333333333,
+      "worst": 1,
+      "hit_rate": 0.6666666666666666,
+      "give_up_rate": 0,
+      "attempts": 24,
+      "accuracy": 0.7916666666666666,
+      "spread": 1
+    },
+    "validation": "geometry, provenance and replay passed",
+    "evidence": {
+      "1A": {
+        "url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-at-air-force-station-tambaram-today/",
+        "published": "2026-12-22T13:59:28+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 69,
+        "quality": 1.8
+      },
+      "2D": {
+        "url": "https://newsonair.gov.in/bird-flu-confirmed-in-kollam-district-of-keralam/",
+        "published": "2026-12-22T13:09:36+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 41,
+        "quality": 2.8
+      },
+      "3D": {
+        "url": "https://newsonair.gov.in/us-house-passes-resolution-recognising-indian-american-contributions/",
+        "published": "2026-12-22T10:09:37+05:30",
+        "depth": "detail",
+        "line": 2,
+        "offset": 42,
+        "quality": 0.3
+      },
+      "4D": {
+        "url": "https://newsonair.gov.in/environment-minister-bhupender-yadav-chairs-93rd-meeting-of-standing-committee-of-national-board-for-wildlife/",
+        "published": "2026-12-22T11:12:06+05:30",
+        "depth": "echo",
+        "line": 1,
+        "offset": 147,
+        "quality": 1.2
+      },
+      "5A": {
+        "url": "https://newsonair.gov.in/t20i-indian-men-defeat-lanka-by-five-wickets-in-first-match/",
+        "published": "2026-12-22T22:04:51+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 54,
+        "quality": 2.8
+      },
+      "6A": {
+        "url": "https://newsonair.gov.in/indian-film-the-dragon-letter-shortlisted-in-live-action-short-film-category-for-99th-academy-awards-2027/",
+        "published": "2026-12-22T12:35:05+05:30",
+        "depth": "detail",
+        "line": 6,
+        "offset": 164,
+        "quality": 2.2
+      },
+      "7D": {
+        "url": "https://newsonair.gov.in/delhi-govt-announces-10-point-road-safety-action-plan-following-dtc-bus-accident/",
+        "published": "2026-12-22T21:05:16+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 30,
+        "quality": 2.8
+      },
+      "8A": {
+        "url": "https://newsonair.gov.in/closing-ceremony-of-8th-edition-of-khelo-india-youth-games-2026-to-be-held-in-hyderabad/",
+        "published": "2026-12-22T13:41:37+05:30",
+        "depth": "echo",
+        "line": 2,
+        "offset": 4,
+        "quality": 1.9
+      }
+    },
+    "observations": {
+      "sports_fan": [
+        {
+          "order": 1,
+          "word": "7D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 2,
+          "word": "1A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 3,
+          "word": "8A",
+          "topic": "sports",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "sports_fan/echo/full"
+        },
+        {
+          "order": 4,
+          "word": "2D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 5,
+          "word": "5A",
+          "topic": "sports",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "sports_fan/headline/full"
+        },
+        {
+          "order": 6,
+          "word": "4D",
+          "topic": "other",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "sports_fan/echo/title"
+        },
+        {
+          "order": 7,
+          "word": "3D",
+          "topic": "current_affairs",
+          "correct": false,
+          "empty": true,
+          "streak": 1,
+          "support": 2,
+          "feature": "sports_fan/detail/title"
+        },
+        {
+          "order": 8,
+          "word": "6A",
+          "topic": "entertainment",
+          "correct": false,
+          "empty": true,
+          "streak": 2,
+          "support": 3,
+          "feature": "sports_fan/detail/title"
+        }
+      ],
+      "entertainment_fan": [
+        {
+          "order": 1,
+          "word": "7D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 2,
+          "word": "6A",
+          "topic": "entertainment",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "entertainment_fan/detail/full"
+        },
+        {
+          "order": 3,
+          "word": "1A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 4,
+          "word": "2D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 2,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 5,
+          "word": "5A",
+          "topic": "sports",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 6,
+          "word": "4D",
+          "topic": "other",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 2,
+          "feature": "entertainment_fan/echo/title"
+        },
+        {
+          "order": 7,
+          "word": "8A",
+          "topic": "sports",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "entertainment_fan/echo/title"
+        },
+        {
+          "order": 8,
+          "word": "3D",
+          "topic": "current_affairs",
+          "correct": false,
+          "empty": true,
+          "streak": 1,
+          "support": 2,
+          "feature": "entertainment_fan/detail/title"
+        }
+      ],
+      "current_affairs_fan": [
+        {
+          "order": 1,
+          "word": "7D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "current_affairs_fan/headline/full"
+        },
+        {
+          "order": 2,
+          "word": "1A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "current_affairs_fan/headline/full"
+        },
+        {
+          "order": 3,
+          "word": "3D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "current_affairs_fan/detail/full"
+        },
+        {
+          "order": 4,
+          "word": "5A",
+          "topic": "sports",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "current_affairs_fan/headline/title"
+        },
+        {
+          "order": 5,
+          "word": "2D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 2,
+          "feature": "current_affairs_fan/headline/full"
+        },
+        {
+          "order": 6,
+          "word": "4D",
+          "topic": "other",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "current_affairs_fan/echo/title"
+        },
+        {
+          "order": 7,
+          "word": "8A",
+          "topic": "sports",
+          "correct": false,
+          "empty": false,
+          "streak": 1,
+          "support": 1,
+          "feature": "current_affairs_fan/echo/title"
+        },
+        {
+          "order": 8,
+          "word": "6A",
+          "topic": "entertainment",
+          "correct": false,
+          "empty": false,
+          "streak": 2,
+          "support": 3,
+          "feature": "current_affairs_fan/detail/title"
+        }
+      ]
+    },
+    "changes": [
+      {
+        "feature": "sports_fan/headline/title",
+        "hits": 3,
+        "misses": 0,
+        "before": 0.9,
+        "after": 0.9230769230769231,
+        "reason": "3 of 3 attempts solved. Estimated success +2.3% vs previous estimate."
+      },
+      {
+        "feature": "sports_fan/echo/full",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.6666666666666666,
+        "after": 0.75,
+        "reason": "1 of 1 attempts solved. Estimated success +8.3% vs previous estimate."
+      },
+      {
+        "feature": "sports_fan/headline/full",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.8,
+        "after": 0.8333333333333334,
+        "reason": "1 of 1 attempts solved. Estimated success +3.3% vs previous estimate."
+      },
+      {
+        "feature": "sports_fan/echo/title",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.6,
+        "after": 0.6666666666666666,
+        "reason": "1 of 1 attempts solved. Estimated success +6.7% vs previous estimate."
+      },
+      {
+        "feature": "sports_fan/detail/title",
+        "hits": 0,
+        "misses": 2,
+        "before": 0.3333333333333333,
+        "after": 0.25,
+        "reason": "0 of 2 attempts solved. Estimated success -8.3% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/headline/title",
+        "hits": 4,
+        "misses": 0,
+        "before": 0.9,
+        "after": 0.9285714285714286,
+        "reason": "4 of 4 attempts solved. Estimated success +2.9% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/detail/full",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.6666666666666666,
+        "after": 0.75,
+        "reason": "1 of 1 attempts solved. Estimated success +8.3% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/echo/title",
+        "hits": 2,
+        "misses": 0,
+        "before": 0.6,
+        "after": 0.7142857142857143,
+        "reason": "2 of 2 attempts solved. Estimated success +11.4% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/detail/title",
+        "hits": 0,
+        "misses": 1,
+        "before": 0.25,
+        "after": 0.2222222222222222,
+        "reason": "0 of 1 attempts solved. Estimated success -2.8% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/headline/full",
+        "hits": 3,
+        "misses": 0,
+        "before": 0.8571428571428571,
+        "after": 0.9,
+        "reason": "3 of 3 attempts solved. Estimated success +4.3% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/detail/full",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.8,
+        "after": 0.8333333333333334,
+        "reason": "1 of 1 attempts solved. Estimated success +3.3% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/headline/title",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.875,
+        "after": 0.8888888888888888,
+        "reason": "1 of 1 attempts solved. Estimated success +1.4% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/echo/title",
+        "hits": 1,
+        "misses": 1,
+        "before": 0.5,
+        "after": 0.5,
+        "reason": "1 of 2 attempts solved. Estimated success +0.0% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/detail/title",
+        "hits": 0,
+        "misses": 1,
+        "before": 0.6666666666666666,
+        "after": 0.5714285714285714,
+        "reason": "0 of 1 attempts solved. Estimated success -9.5% vs previous estimate."
+      }
+    ]
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-23",
+    "puzzle_id": "round-4",
+    "run_id": "fa986bf6-de1a-4d73-96b6-c96ecc7db3e7",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "before": {
+      "sports_fan/headline/title": [
+        12,
+        1
+      ],
+      "sports_fan/detail/full": [
+        4,
+        1
+      ],
+      "sports_fan/headline/full": [
+        5,
+        1
+      ],
+      "sports_fan/echo/title": [
+        4,
+        2
+      ],
+      "sports_fan/detail/title": [
+        2,
+        6
+      ],
+      "entertainment_fan/headline/title": [
+        13,
+        1
+      ],
+      "entertainment_fan/headline/full": [
+        4,
+        1
+      ],
+      "entertainment_fan/echo/title": [
+        5,
+        2
+      ],
+      "entertainment_fan/detail/title": [
+        2,
+        7
+      ],
+      "current_affairs_fan/detail/full": [
+        5,
+        1
+      ],
+      "current_affairs_fan/headline/full": [
+        9,
+        1
+      ],
+      "current_affairs_fan/headline/title": [
+        8,
+        1
+      ],
+      "current_affairs_fan/echo/full": [
+        3,
+        1
+      ],
+      "current_affairs_fan/detail/title": [
+        4,
+        3
+      ],
+      "current_affairs_fan/echo/title": [
+        3,
+        3
+      ],
+      "sports_fan/echo/full": [
+        3,
+        1
+      ],
+      "entertainment_fan/detail/full": [
+        3,
+        1
+      ]
+    },
+    "after": {
+      "sports_fan/headline/title": [
+        17,
+        1
+      ],
+      "sports_fan/detail/full": [
+        4,
+        1
+      ],
+      "sports_fan/headline/full": [
+        5,
+        1
+      ],
+      "sports_fan/echo/title": [
+        4,
+        2
+      ],
+      "sports_fan/detail/title": [
+        2,
+        8
+      ],
+      "entertainment_fan/headline/title": [
+        18,
+        1
+      ],
+      "entertainment_fan/headline/full": [
+        4,
+        1
+      ],
+      "entertainment_fan/echo/title": [
+        5,
+        3
+      ],
+      "entertainment_fan/detail/title": [
+        2,
+        9
+      ],
+      "current_affairs_fan/detail/full": [
+        5,
+        1
+      ],
+      "current_affairs_fan/headline/full": [
+        14,
+        1
+      ],
+      "current_affairs_fan/headline/title": [
+        8,
+        1
+      ],
+      "current_affairs_fan/echo/full": [
+        3,
+        1
+      ],
+      "current_affairs_fan/detail/title": [
+        5,
+        4
+      ],
+      "current_affairs_fan/echo/title": [
+        3,
+        4
+      ],
+      "sports_fan/echo/full": [
+        4,
+        1
+      ],
+      "entertainment_fan/detail/full": [
+        3,
+        1
+      ]
+    },
+    "initial_choice": 87,
+    "initial_choice_under_current_policy": {
+      "cost": 0.2649225919383539,
+      "expected_distance": {
+        "sports_fan": 0.5682574139560941,
+        "entertainment_fan": 0.32646405296503966,
+        "current_affairs_fan": 0.6772937767699672
+      },
+      "quality": 2.075,
+      "crossings": 10,
+      "topics": 3
+    },
+    "duration_s": 1.998,
+    "selected": 56,
+    "ranking": {
+      "cost": 0.18767907023268404,
+      "expected_distance": {
+        "sports_fan": 0.36533074956974687,
+        "entertainment_fan": 0.32646405296503966,
+        "current_affairs_fan": 0.5675533673469388
+      },
+      "quality": 2.1875,
+      "crossings": 7,
+      "topics": 3
+    },
+    "metrics": {
+      "distance": 0,
+      "worst": 0,
+      "hit_rate": 1.0,
+      "give_up_rate": 0,
+      "attempts": 24,
+      "accuracy": 0.7083333333333334,
+      "spread": 1
+    },
+    "validation": "geometry, provenance and replay passed",
+    "evidence": {
+      "1A": {
+        "url": "https://newsonair.gov.in/lok-sabha-passes-first-batch-of-supplementary-demands-for-grants-for-2026-27/",
+        "published": "2026-12-23T10:19:21+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 58,
+        "quality": 1.8
+      },
+      "1D": {
+        "url": "https://newsonair.gov.in/gujarat-dri-busts-tax-refund-fraud-of-65cr-at-mundra-port/",
+        "published": "2026-12-23T18:58:45+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 0,
+        "quality": 2.8
+      },
+      "2A": {
+        "url": "https://newsonair.gov.in/odisha-9-construction-workers-die-due-to-toxic-fumes-cm-orders-inquiry/",
+        "published": "2026-12-23T20:19:27+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 0,
+        "quality": 2.8
+      },
+      "3D": {
+        "url": "https://newsonair.gov.in/prime-minister-meets-with-secretary-general-of-muslim-world-league-in-new-delhi/",
+        "published": "2026-12-23T14:25:54+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 74,
+        "quality": 2.6
+      },
+      "4A": {
+        "url": "https://newsonair.gov.in/several-trains-affected-due-to-dense-fog-across-northern-india/",
+        "published": "2026-12-23T12:53:19+05:30",
+        "depth": "detail",
+        "line": 2,
+        "offset": 20,
+        "quality": 2.5
+      },
+      "5D": {
+        "url": "https://newsonair.gov.in/75-lakh-rooftop-solar-installations-completed-in-just-2-5-years-pralhad-joshi/",
+        "published": "2026-12-23T13:47:34+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 59,
+        "quality": 2.2
+      },
+      "6A": {
+        "url": "https://newsonair.gov.in/rohit-sharma-reaches-fourth-spot-in-icc-mens-odi-batting-ranking/",
+        "published": "2026-12-23T20:20:36+05:30",
+        "depth": "echo",
+        "line": 4,
+        "offset": 16,
+        "quality": 0.9
+      },
+      "7A": {
+        "url": "https://newsonair.gov.in/bangladesh-gets-378m-funding-from-world-bank-for-health-digital-projects/",
+        "published": "2026-12-23T18:42:39+05:30",
+        "depth": "detail",
+        "line": 2,
+        "offset": 33,
+        "quality": 1.9
+      }
+    },
+    "observations": {
+      "sports_fan": [
+        {
+          "order": 1,
+          "word": "5D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 2,
+          "word": "1A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 3,
+          "word": "6A",
+          "topic": "sports",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "sports_fan/echo/full"
+        },
+        {
+          "order": 4,
+          "word": "3D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 5,
+          "word": "2A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 6,
+          "word": "1D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 7,
+          "word": "7A",
+          "topic": "other",
+          "correct": false,
+          "empty": false,
+          "streak": 1,
+          "support": 1,
+          "feature": "sports_fan/detail/title"
+        },
+        {
+          "order": 8,
+          "word": "4A",
+          "topic": "other",
+          "correct": false,
+          "empty": true,
+          "streak": 2,
+          "support": 3,
+          "feature": "sports_fan/detail/title"
+        }
+      ],
+      "entertainment_fan": [
+        {
+          "order": 1,
+          "word": "5D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 2,
+          "word": "1A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 3,
+          "word": "1D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 4,
+          "word": "3D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 5,
+          "word": "2A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 6,
+          "word": "6A",
+          "topic": "sports",
+          "correct": false,
+          "empty": false,
+          "streak": 1,
+          "support": 1,
+          "feature": "entertainment_fan/echo/title"
+        },
+        {
+          "order": 7,
+          "word": "7A",
+          "topic": "other",
+          "correct": false,
+          "empty": false,
+          "streak": 2,
+          "support": 1,
+          "feature": "entertainment_fan/detail/title"
+        },
+        {
+          "order": 8,
+          "word": "4A",
+          "topic": "other",
+          "correct": false,
+          "empty": true,
+          "streak": 3,
+          "support": 3,
+          "feature": "entertainment_fan/detail/title"
+        }
+      ],
+      "current_affairs_fan": [
+        {
+          "order": 1,
+          "word": "5D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "current_affairs_fan/headline/full"
+        },
+        {
+          "order": 2,
+          "word": "1A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "current_affairs_fan/headline/full"
+        },
+        {
+          "order": 3,
+          "word": "1D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "current_affairs_fan/headline/full"
+        },
+        {
+          "order": 4,
+          "word": "3D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "current_affairs_fan/headline/full"
+        },
+        {
+          "order": 5,
+          "word": "2A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "current_affairs_fan/headline/full"
+        },
+        {
+          "order": 6,
+          "word": "4A",
+          "topic": "other",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 3,
+          "feature": "current_affairs_fan/detail/title"
+        },
+        {
+          "order": 7,
+          "word": "7A",
+          "topic": "other",
+          "correct": false,
+          "empty": false,
+          "streak": 1,
+          "support": 1,
+          "feature": "current_affairs_fan/detail/title"
+        },
+        {
+          "order": 8,
+          "word": "6A",
+          "topic": "sports",
+          "correct": false,
+          "empty": false,
+          "streak": 2,
+          "support": 1,
+          "feature": "current_affairs_fan/echo/title"
+        }
+      ]
+    },
+    "changes": [
+      {
+        "feature": "sports_fan/headline/title",
+        "hits": 5,
+        "misses": 0,
+        "before": 0.9230769230769231,
+        "after": 0.9444444444444444,
+        "reason": "5 of 5 attempts solved. Estimated success +2.1% vs previous estimate."
+      },
+      {
+        "feature": "sports_fan/echo/full",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.75,
+        "after": 0.8,
+        "reason": "1 of 1 attempts solved. Estimated success +5.0% vs previous estimate."
+      },
+      {
+        "feature": "sports_fan/detail/title",
+        "hits": 0,
+        "misses": 2,
+        "before": 0.25,
+        "after": 0.2,
+        "reason": "0 of 2 attempts solved. Estimated success -5.0% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/headline/title",
+        "hits": 5,
+        "misses": 0,
+        "before": 0.9285714285714286,
+        "after": 0.9473684210526315,
+        "reason": "5 of 5 attempts solved. Estimated success +1.9% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/echo/title",
+        "hits": 0,
+        "misses": 1,
+        "before": 0.7142857142857143,
+        "after": 0.625,
+        "reason": "0 of 1 attempts solved. Estimated success -8.9% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/detail/title",
+        "hits": 0,
+        "misses": 2,
+        "before": 0.2222222222222222,
+        "after": 0.18181818181818182,
+        "reason": "0 of 2 attempts solved. Estimated success -4.0% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/headline/full",
+        "hits": 5,
+        "misses": 0,
+        "before": 0.9,
+        "after": 0.9333333333333333,
+        "reason": "5 of 5 attempts solved. Estimated success +3.3% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/detail/title",
+        "hits": 1,
+        "misses": 1,
+        "before": 0.5714285714285714,
+        "after": 0.5555555555555556,
+        "reason": "1 of 2 attempts solved. Estimated success -1.6% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/echo/title",
+        "hits": 0,
+        "misses": 1,
+        "before": 0.5,
+        "after": 0.42857142857142855,
+        "reason": "0 of 1 attempts solved. Estimated success -7.1% vs previous estimate."
+      }
+    ]
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-24",
+    "puzzle_id": "round-5",
+    "run_id": "fa986bf6-de1a-4d73-96b6-c96ecc7db3e7",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "before": {
+      "sports_fan/headline/title": [
+        17,
+        1
+      ],
+      "sports_fan/detail/full": [
+        4,
+        1
+      ],
+      "sports_fan/headline/full": [
+        5,
+        1
+      ],
+      "sports_fan/echo/title": [
+        4,
+        2
+      ],
+      "sports_fan/detail/title": [
+        2,
+        8
+      ],
+      "entertainment_fan/headline/title": [
+        18,
+        1
+      ],
+      "entertainment_fan/headline/full": [
+        4,
+        1
+      ],
+      "entertainment_fan/echo/title": [
+        5,
+        3
+      ],
+      "entertainment_fan/detail/title": [
+        2,
+        9
+      ],
+      "current_affairs_fan/detail/full": [
+        5,
+        1
+      ],
+      "current_affairs_fan/headline/full": [
+        14,
+        1
+      ],
+      "current_affairs_fan/headline/title": [
+        8,
+        1
+      ],
+      "current_affairs_fan/echo/full": [
+        3,
+        1
+      ],
+      "current_affairs_fan/detail/title": [
+        5,
+        4
+      ],
+      "current_affairs_fan/echo/title": [
+        3,
+        4
+      ],
+      "sports_fan/echo/full": [
+        4,
+        1
+      ],
+      "entertainment_fan/detail/full": [
+        3,
+        1
+      ]
+    },
+    "after": {
+      "sports_fan/headline/title": [
+        21,
+        1
+      ],
+      "sports_fan/detail/full": [
+        4,
+        1
+      ],
+      "sports_fan/headline/full": [
+        5,
+        1
+      ],
+      "sports_fan/echo/title": [
+        5,
+        2
+      ],
+      "sports_fan/detail/title": [
+        2,
+        10
+      ],
+      "entertainment_fan/headline/title": [
+        21,
+        1
+      ],
+      "entertainment_fan/headline/full": [
+        5,
+        1
+      ],
+      "entertainment_fan/echo/title": [
+        6,
+        4
+      ],
+      "entertainment_fan/detail/title": [
+        2,
+        11
+      ],
+      "current_affairs_fan/detail/full": [
+        6,
+        1
+      ],
+      "current_affairs_fan/headline/full": [
+        16,
+        1
+      ],
+      "current_affairs_fan/headline/title": [
+        10,
+        1
+      ],
+      "current_affairs_fan/echo/full": [
+        4,
+        1
+      ],
+      "current_affairs_fan/detail/title": [
+        5,
+        5
+      ],
+      "current_affairs_fan/echo/title": [
+        3,
+        5
+      ],
+      "sports_fan/echo/full": [
+        5,
+        1
+      ],
+      "entertainment_fan/detail/full": [
+        3,
+        1
+      ]
+    },
+    "initial_choice": 29,
+    "initial_choice_under_current_policy": {
+      "cost": 0.48788791383019,
+      "expected_distance": {
+        "sports_fan": 0.7605140199006099,
+        "entertainment_fan": 0.5555860283013357,
+        "current_affairs_fan": 0.8574721333130111
+      },
+      "quality": 2.2375,
+      "crossings": 8,
+      "topics": 4
+    },
+    "duration_s": 1.291,
+    "selected": 95,
+    "ranking": {
+      "cost": 0.11786813784244049,
+      "expected_distance": {
+        "sports_fan": 0.32165752171925016,
+        "entertainment_fan": 0.3863327078857603,
+        "current_affairs_fan": 0.5860178108737779
+      },
+      "quality": 2.1,
+      "crossings": 7,
+      "topics": 4
+    },
+    "metrics": {
+      "distance": 0,
+      "worst": 0,
+      "hit_rate": 1.0,
+      "give_up_rate": 0,
+      "attempts": 24,
+      "accuracy": 0.7083333333333334,
+      "spread": 1
+    },
+    "validation": "geometry, provenance and replay passed",
+    "evidence": {
+      "1A": {
+        "url": "https://newsonair.gov.in/banking-corporate-governance-reform-bill-sent-to-the-parliamentary-standing-committee-for-further-scrutiny/",
+        "published": "2026-12-24T14:00:55+05:30",
+        "depth": "echo",
+        "line": 3,
+        "offset": 70,
+        "quality": 2.2
+      },
+      "2D": {
+        "url": "https://newsonair.gov.in/32nd-kolkata-international-film-festival-concludes-with-awards-ceremony/",
+        "published": "2026-12-24T07:00:46+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 5,
+        "quality": 2.8
+      },
+      "3D": {
+        "url": "https://newsonair.gov.in/21948-gurmukhi-manuscripts-reported-under-gyan-bharatam-mission-gajendra-singh-shekhawat-in-rs/",
+        "published": "2026-12-24T21:29:36+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 43,
+        "quality": 1.8
+      },
+      "4A": {
+        "url": "https://newsonair.gov.in/india-win-19-medals-including-10-gold-to-top-medals-tally-at-asian-youth-archery-championships-in-sharjah/",
+        "published": "2026-12-24T10:36:38+05:30",
+        "depth": "echo",
+        "line": 2,
+        "offset": 107,
+        "quality": 2.2
+      },
+      "5A": {
+        "url": "https://newsonair.gov.in/pm-modi-says-countrys-growing-integration-with-global-markets-is-opening-new-opportunities-for-domestic-manufacturers-exporters-and-businesses/",
+        "published": "2026-12-24T14:10:33+05:30",
+        "depth": "detail",
+        "line": 2,
+        "offset": 205,
+        "quality": 1.3
+      },
+      "6D": {
+        "url": "https://newsonair.gov.in/indian-vessel-desh-mahima-rescues-13-crew-members-including-six-indians-after-gulf-of-oman-attack/",
+        "published": "2026-12-24T06:42:54+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 64,
+        "quality": 1.8
+      },
+      "7A": {
+        "url": "https://newsonair.gov.in/imd-warns-of-dense-fog-conditions-over-east-uttar-pradesh-tomorrow/",
+        "published": "2026-12-24T20:10:07+05:30",
+        "depth": "detail",
+        "line": 2,
+        "offset": 102,
+        "quality": 2.2
+      },
+      "8A": {
+        "url": "https://newsonair.gov.in/imd-issues-orange-alert-for-very-dense-fog-in-uttar-pradesh/",
+        "published": "2026-12-24T08:25:07+05:30",
+        "depth": "headline",
+        "line": 0,
+        "offset": 39,
+        "quality": 2.5
+      }
+    },
+    "observations": {
+      "sports_fan": [
+        {
+          "order": 1,
+          "word": "3D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 2,
+          "word": "4A",
+          "topic": "sports",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "sports_fan/echo/full"
+        },
+        {
+          "order": 3,
+          "word": "6D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 4,
+          "word": "8A",
+          "topic": "other",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 5,
+          "word": "2D",
+          "topic": "entertainment",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "sports_fan/headline/title"
+        },
+        {
+          "order": 6,
+          "word": "1A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 2,
+          "feature": "sports_fan/echo/title"
+        },
+        {
+          "order": 7,
+          "word": "5A",
+          "topic": "current_affairs",
+          "correct": false,
+          "empty": false,
+          "streak": 1,
+          "support": 1,
+          "feature": "sports_fan/detail/title"
+        },
+        {
+          "order": 8,
+          "word": "7A",
+          "topic": "other",
+          "correct": false,
+          "empty": true,
+          "streak": 2,
+          "support": 2,
+          "feature": "sports_fan/detail/title"
+        }
+      ],
+      "entertainment_fan": [
+        {
+          "order": 1,
+          "word": "3D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 2,
+          "word": "6D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 3,
+          "word": "8A",
+          "topic": "other",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "entertainment_fan/headline/title"
+        },
+        {
+          "order": 4,
+          "word": "2D",
+          "topic": "entertainment",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "entertainment_fan/headline/full"
+        },
+        {
+          "order": 5,
+          "word": "1A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 2,
+          "feature": "entertainment_fan/echo/title"
+        },
+        {
+          "order": 6,
+          "word": "5A",
+          "topic": "current_affairs",
+          "correct": false,
+          "empty": false,
+          "streak": 1,
+          "support": 1,
+          "feature": "entertainment_fan/detail/title"
+        },
+        {
+          "order": 7,
+          "word": "4A",
+          "topic": "sports",
+          "correct": false,
+          "empty": false,
+          "streak": 2,
+          "support": 1,
+          "feature": "entertainment_fan/echo/title"
+        },
+        {
+          "order": 8,
+          "word": "7A",
+          "topic": "other",
+          "correct": false,
+          "empty": true,
+          "streak": 3,
+          "support": 2,
+          "feature": "entertainment_fan/detail/title"
+        }
+      ],
+      "current_affairs_fan": [
+        {
+          "order": 1,
+          "word": "3D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "current_affairs_fan/headline/full"
+        },
+        {
+          "order": 2,
+          "word": "1A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "current_affairs_fan/echo/full"
+        },
+        {
+          "order": 3,
+          "word": "6D",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "current_affairs_fan/headline/full"
+        },
+        {
+          "order": 4,
+          "word": "8A",
+          "topic": "other",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 1,
+          "feature": "current_affairs_fan/headline/title"
+        },
+        {
+          "order": 5,
+          "word": "5A",
+          "topic": "current_affairs",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 0,
+          "feature": "current_affairs_fan/detail/full"
+        },
+        {
+          "order": 6,
+          "word": "2D",
+          "topic": "entertainment",
+          "correct": true,
+          "empty": false,
+          "streak": 0,
+          "support": 2,
+          "feature": "current_affairs_fan/headline/title"
+        },
+        {
+          "order": 7,
+          "word": "7A",
+          "topic": "other",
+          "correct": false,
+          "empty": false,
+          "streak": 1,
+          "support": 2,
+          "feature": "current_affairs_fan/detail/title"
+        },
+        {
+          "order": 8,
+          "word": "4A",
+          "topic": "sports",
+          "correct": false,
+          "empty": false,
+          "streak": 2,
+          "support": 1,
+          "feature": "current_affairs_fan/echo/title"
+        }
+      ]
+    },
+    "changes": [
+      {
+        "feature": "sports_fan/headline/title",
+        "hits": 4,
+        "misses": 0,
+        "before": 0.9444444444444444,
+        "after": 0.9545454545454546,
+        "reason": "4 of 4 attempts solved. Estimated success +1.0% vs previous estimate."
+      },
+      {
+        "feature": "sports_fan/echo/full",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.8,
+        "after": 0.8333333333333334,
+        "reason": "1 of 1 attempts solved. Estimated success +3.3% vs previous estimate."
+      },
+      {
+        "feature": "sports_fan/echo/title",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.6666666666666666,
+        "after": 0.7142857142857143,
+        "reason": "1 of 1 attempts solved. Estimated success +4.8% vs previous estimate."
+      },
+      {
+        "feature": "sports_fan/detail/title",
+        "hits": 0,
+        "misses": 2,
+        "before": 0.2,
+        "after": 0.16666666666666666,
+        "reason": "0 of 2 attempts solved. Estimated success -3.3% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/headline/title",
+        "hits": 3,
+        "misses": 0,
+        "before": 0.9473684210526315,
+        "after": 0.9545454545454546,
+        "reason": "3 of 3 attempts solved. Estimated success +0.7% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/headline/full",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.8,
+        "after": 0.8333333333333334,
+        "reason": "1 of 1 attempts solved. Estimated success +3.3% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/echo/title",
+        "hits": 1,
+        "misses": 1,
+        "before": 0.625,
+        "after": 0.6,
+        "reason": "1 of 2 attempts solved. Estimated success -2.5% vs previous estimate."
+      },
+      {
+        "feature": "entertainment_fan/detail/title",
+        "hits": 0,
+        "misses": 2,
+        "before": 0.18181818181818182,
+        "after": 0.15384615384615385,
+        "reason": "0 of 2 attempts solved. Estimated success -2.8% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/headline/full",
+        "hits": 2,
+        "misses": 0,
+        "before": 0.9333333333333333,
+        "after": 0.9411764705882353,
+        "reason": "2 of 2 attempts solved. Estimated success +0.8% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/echo/full",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.75,
+        "after": 0.8,
+        "reason": "1 of 1 attempts solved. Estimated success +5.0% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/headline/title",
+        "hits": 2,
+        "misses": 0,
+        "before": 0.8888888888888888,
+        "after": 0.9090909090909091,
+        "reason": "2 of 2 attempts solved. Estimated success +2.0% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/detail/full",
+        "hits": 1,
+        "misses": 0,
+        "before": 0.8333333333333334,
+        "after": 0.8571428571428571,
+        "reason": "1 of 1 attempts solved. Estimated success +2.4% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/detail/title",
+        "hits": 0,
+        "misses": 1,
+        "before": 0.5555555555555556,
+        "after": 0.5,
+        "reason": "0 of 1 attempts solved. Estimated success -5.6% vs previous estimate."
+      },
+      {
+        "feature": "current_affairs_fan/echo/title",
+        "hits": 0,
+        "misses": 1,
+        "before": 0.42857142857142855,
+        "after": 0.375,
+        "reason": "0 of 1 attempts solved. Estimated success -5.4% vs previous estimate."
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "id": "fa986bf6-de1a-4d73-96b6-c96ecc7db3e7",
+  "started": "2026-12-31T12:03:54.362974+05:30",
+  "kind": "training",
+  "dates": [
+    "2026-12-16",
+    "2026-12-18",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
+  ],
+  "revision": "a3024d512fbadc638e5780930ca6212b5638db92",
+  "config": {
+    "implementation": {
+      "__init__.py": "de6cc79b35302c35c2e8fe22e5034827ced842cd110ec0aebd9a8663a1396143",
+      "content.py": "db0fa7860e11fe015d47d666aee27b64887434adb67d804190a6b2df77721c9c",
+      "experiment.py": "f2cc5425be72c1c0af6d43b4ef9de89eea38960ec2a07e2657caeeaf3003ab2a",
+      "grid.py": "22920c3bd3cd6d196c9a68f8c9be53703d1d97f514bb586b9b3a4120670fcf34",
+      "news.py": "b00d558ed7109943234df89a712fac59ea5f4229889e7d42ed3dfc313ba00680",
+      "policy.py": "91acf62a263e88be59d6b300c1e6028aafecb2d1199c0279e001b8950c2d2ec7",
+      "reader.py": "8c63f0ef109c5e2f26608e8c21d2b0b832a2989944563a238336cd3888a9a121",
+      "scoring.py": "63dec454ec020a2d604326738eb2aa88f379b09b7ac121c20f4990a26911d7ad"
+    },
+    "reader": "8c63f0ef109c5e2f26608e8c21d2b0b832a2989944563a238336cd3888a9a121",
+    "prior": [
+      2,
+      1
+    ],
+    "seed": 73,
+    "limit": 100,
+    "model": "beta-attempt-v1",
+    "reader_model": "lexical-window-v1",
+    "timezone": "Asia/Kolkata"
+  },
+  "python": "3.14.5",
+  "frozen": "d24423fd3e30a1f31c6c7c2c1a2d7eb6076b71d00cecd473e49df8d7b3770b0f",
+  "log_digest": "80cc842212127d86f3595a6de6d586f8bb68011c5e51039bc03708082db32218"
+}

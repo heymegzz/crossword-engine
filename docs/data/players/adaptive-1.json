@@ -1,0 +1,347 @@
+[
+  {
+    "record": {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "IMRAN"
+        },
+        {
+          "word": "5A",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "7A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "1A",
+          "guess": "MODI"
+        },
+        {
+          "word": "4A",
+          "guess": "BILL"
+        },
+        {
+          "word": "2D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "6D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "8A",
+          "guess": "ROWING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    "events": [
+      {
+        "order": 1,
+        "word": "3D",
+        "topic": "entertainment",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 2,
+        "word": "5A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 3,
+        "word": "7A",
+        "topic": "sports",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 4,
+        "word": "1A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 5,
+        "word": "4A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 6,
+        "word": "2D",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 3
+      },
+      {
+        "order": 7,
+        "word": "6D",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 2
+      },
+      {
+        "order": 8,
+        "word": "8A",
+        "topic": "current_affairs",
+        "correct": false,
+        "empty": false,
+        "streak": 1,
+        "support": 1
+      }
+    ]
+  },
+  {
+    "record": {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "IMRAN"
+        },
+        {
+          "word": "5A",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "1A",
+          "guess": "MODI"
+        },
+        {
+          "word": "4A",
+          "guess": "BILL"
+        },
+        {
+          "word": "2D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "7A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "6D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "8A",
+          "guess": "RULING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    "events": [
+      {
+        "order": 1,
+        "word": "3D",
+        "topic": "entertainment",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 2,
+        "word": "5A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 3,
+        "word": "1A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 4,
+        "word": "4A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 5,
+        "word": "2D",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 3
+      },
+      {
+        "order": 6,
+        "word": "7A",
+        "topic": "sports",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 7,
+        "word": "6D",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 2
+      },
+      {
+        "order": 8,
+        "word": "8A",
+        "topic": "current_affairs",
+        "correct": false,
+        "empty": false,
+        "streak": 1,
+        "support": 1
+      }
+    ]
+  },
+  {
+    "record": {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "IMRAN"
+        },
+        {
+          "word": "5A",
+          "guess": "ARABIA"
+        },
+        {
+          "word": "8A",
+          "guess": "RUPEES"
+        },
+        {
+          "word": "1A",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "4A",
+          "guess": "BILL"
+        },
+        {
+          "word": "7A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "6D",
+          "guess": "BIHAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    "events": [
+      {
+        "order": 1,
+        "word": "3D",
+        "topic": "entertainment",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 2,
+        "word": "5A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 3,
+        "word": "8A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 4,
+        "word": "1A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 5,
+        "word": "2D",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 2
+      },
+      {
+        "order": 6,
+        "word": "4A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 7,
+        "word": "7A",
+        "topic": "sports",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 8,
+        "word": "6D",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 3
+      }
+    ]
+  }
+]

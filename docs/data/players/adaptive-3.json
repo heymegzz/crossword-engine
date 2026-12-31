@@ -1,0 +1,347 @@
+[
+  {
+    "record": {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SARDAR"
+        },
+        {
+          "word": "1D",
+          "guess": "STRAIT"
+        },
+        {
+          "word": "3D",
+          "guess": "ISLAM"
+        },
+        {
+          "word": "2A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "5A",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "6D",
+          "guess": "ASIA"
+        },
+        {
+          "word": "4D",
+          "guess": "LARGE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    "events": [
+      {
+        "order": 1,
+        "word": "8A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 2,
+        "word": "1D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 3,
+        "word": "3D",
+        "topic": "entertainment",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 4,
+        "word": "2A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 5,
+        "word": "5A",
+        "topic": "sports",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 2
+      },
+      {
+        "order": 6,
+        "word": "6D",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 7,
+        "word": "4D",
+        "topic": "current_affairs",
+        "correct": false,
+        "empty": false,
+        "streak": 1,
+        "support": 1
+      },
+      {
+        "order": 8,
+        "word": "7A",
+        "topic": "current_affairs",
+        "correct": false,
+        "empty": true,
+        "streak": 2,
+        "support": 3
+      }
+    ]
+  },
+  {
+    "record": {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SARDAR"
+        },
+        {
+          "word": "1D",
+          "guess": "STRAIT"
+        },
+        {
+          "word": "3D",
+          "guess": "ISLAM"
+        },
+        {
+          "word": "2A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "6D",
+          "guess": "ASIA"
+        },
+        {
+          "word": "5A",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "4D",
+          "guess": "LARGE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    "events": [
+      {
+        "order": 1,
+        "word": "8A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 2,
+        "word": "1D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 3,
+        "word": "3D",
+        "topic": "entertainment",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 4,
+        "word": "2A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 5,
+        "word": "6D",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 6,
+        "word": "5A",
+        "topic": "sports",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 2
+      },
+      {
+        "order": 7,
+        "word": "4D",
+        "topic": "current_affairs",
+        "correct": false,
+        "empty": false,
+        "streak": 1,
+        "support": 1
+      },
+      {
+        "order": 8,
+        "word": "7A",
+        "topic": "current_affairs",
+        "correct": false,
+        "empty": true,
+        "streak": 2,
+        "support": 3
+      }
+    ]
+  },
+  {
+    "record": {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SUMMIT"
+        },
+        {
+          "word": "8A",
+          "guess": "SARDAR"
+        },
+        {
+          "word": "1D",
+          "guess": "STRAIT"
+        },
+        {
+          "word": "3D",
+          "guess": "ISLAM"
+        },
+        {
+          "word": "2A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "6D",
+          "guess": "ASIA"
+        },
+        {
+          "word": "4D",
+          "guess": "JAMMU"
+        },
+        {
+          "word": "5A",
+          "guess": "KOLKATA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    "events": [
+      {
+        "order": 1,
+        "word": "7A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 2,
+        "word": "8A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 3,
+        "word": "1D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 4,
+        "word": "3D",
+        "topic": "entertainment",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 5,
+        "word": "2A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 6,
+        "word": "6D",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 2
+      },
+      {
+        "order": 7,
+        "word": "4D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 8,
+        "word": "5A",
+        "topic": "sports",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 3
+      }
+    ]
+  }
+]

@@ -1,0 +1,672 @@
+{
+  "sources": [
+    {
+      "title": "Cabinet approves PM-DevINE 2.0 with initial outlay of Rs 20,000 crore for Northeast Development",
+      "url": "https://newsonair.gov.in/cabinet-approves-continuation-of-central-sector-schemes-of-ministry-of-doner-during-16th-finance-commission-cycle/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T22:25:40+05:30",
+      "topic": "current_affairs",
+      "sha256": "12a66b302a999133c0559039fd9082e3fe3e69024b57d1098c85dd4792ae0d76"
+    },
+    {
+      "title": "Union Cabinet approves Sagarmala 2.0 with outlay of Rs 8,872 crore to boost Port-led development",
+      "url": "https://newsonair.gov.in/union-cabinet-approves-sagarmala-2-0-with-outlay-of-rs-8872-crore-for-10-years/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T22:24:43+05:30",
+      "topic": "current_affairs",
+      "sha256": "18008f53c54a713497662c27da922a09d5fd6af4aaae855ee85de8939b022361"
+    },
+    {
+      "title": "PM Modi to undertake 4-nation visit to Czech Republic, Canada, US & Belgium from Dec 10",
+      "url": "https://newsonair.gov.in/pm-modi-to-undertake-4-nation-visit-to-czech-republic-canada-us-belgium-from-dec-10/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T22:22:47+05:30",
+      "topic": "current_affairs",
+      "sha256": "ca79e88d615c5686656d42fd630ebdd1d50cfa704e7e0a45a1a4448f8d2ecdb1"
+    },
+    {
+      "title": "Mizoram, Meghalaya & Arunachal Pradesh ratify Constitution (132nd Amendment) Bill, 2026",
+      "url": "https://newsonair.gov.in/mizoram-meghalaya-arunachal-pradesh-ratify-constitution-132nd-amendment-bill-2026/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T22:20:13+05:30",
+      "topic": "current_affairs",
+      "sha256": "c4a77bdeeb9bff86acb4d2ba000f54d166c7a357df9bd52ac2f84af4a6253c2c"
+    },
+    {
+      "title": "Defence Ministry signs contract with HAL to procure advanced Electro Optical Infra-Red system for 32 Indian Coast Guard Dornier aircraft",
+      "url": "https://newsonair.gov.in/defence-ministry-signs-contract-with-hal-for-procurement-installation-integration-of-upgraded-eo-ir-system-on-32-indian-coast-guard-dornier-aircraft/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T22:18:47+05:30",
+      "topic": "current_affairs",
+      "sha256": "ed29c01c8d5f6ef6cbb922c61ec94e549940bb424c2e25e28d3968e7ba9131bd"
+    },
+    {
+      "title": "Rooftop solar systems installed at 72 lakh households under PM Surya Ghar Muft Bijli Yojana: Union Minister Pralhad Joshi",
+      "url": "https://newsonair.gov.in/rooftop-solar-systems-installed-at-72-lakh-households-under-pm-surya-ghar-muft-bijli-yojana-union-minister-pralhad-joshi/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T22:15:38+05:30",
+      "topic": "current_affairs",
+      "sha256": "565604d9471eb554492d9724dbdd7d5b8cda30bfb7145d0e55158e216fda2871"
+    },
+    {
+      "title": "13 injured in latest Houthi attack on Riyadh Skyscraper",
+      "url": "https://newsonair.gov.in/13-injured-in-latest-houthi-attack-on-riyadh-skyscraper/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T22:14:06+05:30",
+      "topic": "current_affairs",
+      "sha256": "9411066f58d94f9f53a2ee278a5d9d23728cb35f38936ac7c75796994206b755"
+    },
+    {
+      "title": "BWF World Tour Finals: Indian shuttler Lakshya Sen defeats world No. 1 Kunlavut Vitidsarn of Thailand",
+      "url": "https://newsonair.gov.in/bwf-world-tour-finals-indian-shuttler-lakshya-sen-defeats-world-no-1-kunlavut-vitidsarn-of-thailand/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T22:08:49+05:30",
+      "topic": "sports",
+      "sha256": "22572f620a34dd2b0f38a822e20042d8192c37050b4475c9b3e75e0bc7819a58"
+    },
+    {
+      "title": "Sports Minister Dr. Mansukh Mandaviya virtually inaugurates 87 new MY Bharat district offices across 18 states & UTs",
+      "url": "https://newsonair.gov.in/sports-minister-dr-mansukh-mandaviya-virtually-inaugurates-87-new-my-bharat-district-offices-across-18-states-uts/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T22:06:25+05:30",
+      "topic": "sports",
+      "sha256": "04eb502a88183e09e803b880c99b3c1580b883f22d140029b77c782040a79cb7"
+    },
+    {
+      "title": "DoT to organise programme on role of telecommunications in poverty alleviation & inclusive socio-economic development",
+      "url": "https://newsonair.gov.in/dot-to-organise-programme-on-role-of-telecommunications-in-poverty-alleviation-inclusive-socio-economic-development/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T22:01:24+05:30",
+      "topic": "current_affairs",
+      "sha256": "cc4804a751204c31b690449aaea068522f82829d271ee2293e6dd45d4054bf5c"
+    },
+    {
+      "title": "Union Minister Piyush Goyal holds meeting with delegation of Australian business leaders in New Delhi",
+      "url": "https://newsonair.gov.in/union-minister-piyush-goyal-holds-meeting-with-delegation-of-australian-business-leaders-in-new-delhi/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T21:58:00+05:30",
+      "topic": "current_affairs",
+      "sha256": "10135c5640194cf1788bfa228c17823cb3b2efec8afff59d8ad940e2af929e75"
+    },
+    {
+      "title": "Union Minister Shivraj Singh Chouhan holds meeting with delegation of arecanut farmers from Karnataka in New Delhi",
+      "url": "https://newsonair.gov.in/union-minister-shivraj-singh-chouhan-holds-meeting-with-delegation-of-arecanut-farmers-from-karnataka-in-new-delhi/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T21:41:27+05:30",
+      "topic": "current_affairs",
+      "sha256": "b540db357b86602064cf02f5293ec0baad1cf40aab79f416ec002596669eac98"
+    },
+    {
+      "title": "Health Ministry issues public notice on registration of patients who received Stem Cell Therapy for Autism Spectrum Disorder prior to Jan 30 2026",
+      "url": "https://newsonair.gov.in/health-ministry-issues-public-notice-on-registration-of-patients-who-received-stem-cell-therapy-for-autism-spectrum-disorder-prior-to-jan-30-2026/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T21:21:44+05:30",
+      "topic": "other",
+      "sha256": "124dc8bf0b630f6cc76df1ecdaf667a8563cca6fa9a891922d6223cf8c3e44f0"
+    },
+    {
+      "title": "Second meeting of RBI’s Payments Regulatory Board takes place in Mumbai",
+      "url": "https://newsonair.gov.in/second-meeting-of-rbis-payments-regulatory-board-takes-place-in-mumbai/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T21:18:55+05:30",
+      "topic": "current_affairs",
+      "sha256": "1da4cc36296d73ea0c19eb47a64eed652d1d2c4b341ebbf071d4e05a5d845490"
+    },
+    {
+      "title": "Inaugural of World Girmitiya Games to take place in Kolkata from January 3 to 5",
+      "url": "https://newsonair.gov.in/inaugural-of-world-girmitiya-games-to-take-place-in-kolkata-from-january-3-to-5/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T21:16:50+05:30",
+      "topic": "current_affairs",
+      "sha256": "d80fa81da13ceeef1816ee9c15d0fa3feada2100dc1a4715c4f107c374c7f2e1"
+    },
+    {
+      "title": "Union Minister Dr Jitendra Singh inaugurates Kendriya Bhandar Cafe & Mega Store at Pushpa Bhawan, New Delhi",
+      "url": "https://newsonair.gov.in/union-minister-dr-jitendra-singh-inaugurates-kendriya-bhandar-cafe-mega-store-at-pushpa-bhawan-new-delhi/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T21:02:59+05:30",
+      "topic": "current_affairs",
+      "sha256": "303754c94332d3965cab9e0d2dfb15fca8f0ecf71795d99a20a7f4875aa4b8ce"
+    },
+    {
+      "title": "Awami League Supporters Stage 67-km Human Chain in Bangladesh’s Gopalganj",
+      "url": "https://newsonair.gov.in/awami-league-supporters-stage-67-km-human-chain-in-bangladeshs-gopalganj/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T20:54:51+05:30",
+      "topic": "current_affairs",
+      "sha256": "e506059b1cf6d8799bd4d7c0b47dfc4550c4876a6c970c0649952dfed9667534"
+    },
+    {
+      "title": "Telangana CM Revanth Reddy reviews Nipah situation in Jagtial and Karimnagar",
+      "url": "https://newsonair.gov.in/telangana-cm-revanth-reddy-reviews-nipah-situation-in-jagtial-and-karimnagar/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T20:52:57+05:30",
+      "topic": "current_affairs",
+      "sha256": "8a18f613700fd0bf8f28ba25b514f7738511731f0f35fe43f47da25c7242a5bf"
+    },
+    {
+      "title": "I&B Ministry to set up 2 new Regional Offices of CBFC in Chandigarh & Ahmedabad",
+      "url": "https://newsonair.gov.in/ib-ministry-to-set-up-2-new-regional-offices-of-cbfc-in-chandigarh-ahmedabad/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T20:36:46+05:30",
+      "topic": "current_affairs",
+      "sha256": "56ab50f5075c345230c4a343c9bc8b295afb994605819cb06548cb5efbdee634"
+    },
+    {
+      "title": "Akashvani’s 71st National Symposium of Poets takes place in Keralam",
+      "url": "https://newsonair.gov.in/akashvanis-71st-national-symposium-of-poets-takes-place-in-keralam/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T20:34:16+05:30",
+      "topic": "current_affairs",
+      "sha256": "866bb92efce762c62e7fce820488609a49437e384325752250b077a237cf9182"
+    },
+    {
+      "title": "Govt working to connect traditional art forms with economic development: Union Minister Giriraj Singh",
+      "url": "https://newsonair.gov.in/govt-working-to-connect-traditional-art-forms-with-economic-development-union-minister-giriraj-singh/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T20:31:31+05:30",
+      "topic": "current_affairs",
+      "sha256": "8f40e2e29edcadb901817b85e1953bf44a7e30eab2df8a0d49300d2d3626ec35"
+    },
+    {
+      "title": "Global crude oil prices witness mixed trend in international markets",
+      "url": "https://newsonair.gov.in/global-crude-oil-prices-witness-mixed-trend-in-international-markets/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T20:29:28+05:30",
+      "topic": "current_affairs",
+      "sha256": "f6d9604adf2de841e6f02ae81fd86c9ede81f7d79ee1dcaa474cd74b2f3d2028"
+    },
+    {
+      "title": "DRI & Delhi Police bust international narco-network in Delhi, seize contraband worth Rs 1,500 crore",
+      "url": "https://newsonair.gov.in/dri-delhi-police-bust-international-narco-network-in-delhi-seize-contraband-worth-rs-1500-crore/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T20:26:49+05:30",
+      "topic": "current_affairs",
+      "sha256": "6ee27c453e5e393621fff5b700883003ff70a0a106af222d1adef7b94f7425d0"
+    },
+    {
+      "title": "NHRC takes suo motu cognizance of reported deaths of 42 students during last 3 years in Karnataka govt welfare institutions",
+      "url": "https://newsonair.gov.in/nhrc-takes-suo-motu-cognizance-of-reported-deaths-of-42-students-during-last-3-years-in-karnataka-govt-welfare-institutions/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T20:21:34+05:30",
+      "topic": "current_affairs",
+      "sha256": "6243a1df820332fdf0a19a068502ef0c6ad210e94590dcd1972163dd2611f772"
+    },
+    {
+      "title": "SC upholds MP High Court’s decision in Vijaypur bypoll case; BJP’s Ramniwas Rawat to be MLA",
+      "url": "https://newsonair.gov.in/sc-upholds-mp-high-courts-decision-in-vijaypur-bypoll-case-bjps-ramniwas-rawat-to-be-mla/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T20:14:02+05:30",
+      "topic": "current_affairs",
+      "sha256": "504553becc86d32a47f87dcb9173d36b2f119a28bf83d36e28a0d8e9807633e4"
+    },
+    {
+      "title": "Two cyclonic systems develop on either side of Equator in Indian Ocean",
+      "url": "https://newsonair.gov.in/two-cyclonic-systems-develop-on-either-side-of-equator-in-indian-ocean/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T20:07:08+05:30",
+      "topic": "current_affairs",
+      "sha256": "3e02fc4d4353f53938eac5e904107a17cc4be8f1ea274e72d52c0d69e1b25849"
+    },
+    {
+      "title": "India, Romania discuss ways to strengthen parliamentary cooperation",
+      "url": "https://newsonair.gov.in/india-romania-discuss-ways-to-strengthen-parliamentary-cooperation/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T20:00:36+05:30",
+      "topic": "current_affairs",
+      "sha256": "7ae10854c60e10a0b044784ef4f8375707332fea615ba672111786406dae6f89"
+    },
+    {
+      "title": "Law Minister Arjun Ram Meghwal calls for enhanced cooperation among notarial authorities of SCO member nations",
+      "url": "https://newsonair.gov.in/law-minister-arjun-ram-meghwal-calls-enhanced-cooperation-among-notarial-authorities-of-sco-member-nations/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T19:56:34+05:30",
+      "topic": "current_affairs",
+      "sha256": "be78b94135b87407bca1341981f618137bc07f10f96ca2d613b8c89cbc38b800"
+    },
+    {
+      "title": "Australia hands over 3 antiquities repatriated to India",
+      "url": "https://newsonair.gov.in/australia-hands-over-3-antiquities-repatriated-to-india/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T18:37:28+05:30",
+      "topic": "current_affairs",
+      "sha256": "e1e425204d32f0290833689769b2399836b768fb4645a9eb1ec2672bd3815f79"
+    },
+    {
+      "title": "EAM Jaishankar addresses Second Aravalli Summit organised by JNU in New Delhi",
+      "url": "https://newsonair.gov.in/eam-jaishankar-addresses-second-aravalli-summit-organised-by-jnu-in-new-delhi/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T17:32:01+05:30",
+      "topic": "current_affairs",
+      "sha256": "8ef2ce5309a7a1918c2be31c106ed0d5064bc8b912adfb875adb909c5a145ea7"
+    },
+    {
+      "title": "Union Minister Nitin Gadkari calls on Nepal’s Prime Minister Balendra Shah in Kathmandu",
+      "url": "https://newsonair.gov.in/union-minister-nitin-gadkari-calls-on-nepals-prime-minister-balendra-shah-in-kathmandu/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T17:29:33+05:30",
+      "topic": "current_affairs",
+      "sha256": "e3eff4bf29aa41154d74ef66c35a847dcf154228485b27bc89bfaaef8cb7948e"
+    },
+    {
+      "title": "15th edition of International Admiral’s Cup Sailing Championship underway in Keralam",
+      "url": "https://newsonair.gov.in/15th-edition-of-international-admirals-cup-sailing-championship-underway-in-keralam/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T17:28:15+05:30",
+      "topic": "sports",
+      "sha256": "8ef29db0f3d2ee06a489d5917ccb496ce295d8f9164ea24c6df1010461e6b570"
+    },
+    {
+      "title": "Gujarat Legislative Assembly to hold one-day special session on December 10",
+      "url": "https://newsonair.gov.in/gujarat-legislative-assembly-to-hold-one-day-special-session-on-december-10/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T17:21:24+05:30",
+      "topic": "current_affairs",
+      "sha256": "b99f8cf074606ceb402d0f143391e4d9cd6349f3d013d563796c221a038714c4"
+    },
+    {
+      "title": "Tripura: Dept of Social Welfare & Social Education organises training programme on “Women-Related Legislations & Initiatives” in Kailashahar",
+      "url": "https://newsonair.gov.in/tripura-dept-of-social-welfare-social-education-organises-training-programme-on-women-related-legislations-initiatives-in-kailashahar/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T17:19:11+05:30",
+      "topic": "current_affairs",
+      "sha256": "bf1b8919d6eef9fd5f6888ea9a26ed4acab20c6298e01386375f19c0965e5f59"
+    },
+    {
+      "title": "Meghalaya Legislative Assembly passes resolution to ratify Constitution (132nd Amendment) Bill, 2026",
+      "url": "https://newsonair.gov.in/meghalaya-legislative-assembly-passes-resolution-to-ratify-constitution-132nd-amendment-bill-2026/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T17:10:04+05:30",
+      "topic": "current_affairs",
+      "sha256": "80382a553321fb3bca966597d2a65948842bb0189bf7cbfd103da6cb7a9d34f3"
+    },
+    {
+      "title": "Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India’s heritage landscape",
+      "url": "https://newsonair.gov.in/cabinet-approves-national-policy-for-heritage-public-private-partnerships-to-transform-indias-heritage-landscape/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T17:02:06+05:30",
+      "topic": "other",
+      "sha256": "6cc8dd6774bfa0770299760fd21fb466e54d80da758f662ca37899bf71d59ccd"
+    },
+    {
+      "title": "Cabinet approves MSP for copra for 2027 Season",
+      "url": "https://newsonair.gov.in/cabinet-approves-msp-for-copra-for-2027-season/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T16:55:31+05:30",
+      "topic": "current_affairs",
+      "sha256": "f0557ca0a1f7e37e09801c194dea40414470ecddc26dd24e5eab302f0599abea"
+    },
+    {
+      "title": "Sports Minister & Telangana CM to inaugurate 8th edition of Khelo India Youth Games on Dec 11",
+      "url": "https://newsonair.gov.in/sports-minister-telangana-cm-to-inaugurate-8th-edition-of-khelo-india-youth-games-on-dec-11/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T16:49:47+05:30",
+      "topic": "sports",
+      "sha256": "55cc263bf63433520fc317b8f9a330cc6af92bf0de876d0e5e9e03609c46730e"
+    },
+    {
+      "title": "Cabinet Committee on Economic Affairs approves one multitracking project covering 3 districts across West Bengal & Jharkhand",
+      "url": "https://newsonair.gov.in/cabinet-committee-on-economic-affairs-approves-one-multitracking-project-covering-3-districts-across-west-bengal-jharkhand/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T16:46:25+05:30",
+      "topic": "current_affairs",
+      "sha256": "ea9dffe21204dadc41d41dfc4d21e8c9037676602df5f400d0bd92f4cc8caaa9"
+    },
+    {
+      "title": "BJP accuses opposition parties of being involved in appeasement politics",
+      "url": "https://newsonair.gov.in/bjp-accuses-opposition-parties-of-being-involved-in-appeasement-politics/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T16:01:33+05:30",
+      "topic": "current_affairs",
+      "sha256": "b4b7ff6df3e7053f1989b2990ceca3c5e040363738c9eee996a853c7e939748d"
+    },
+    {
+      "title": "27th Hornbill Festival draws over 1.84 lakh visitors in first eight days in Nagaland",
+      "url": "https://newsonair.gov.in/27th-hornbill-festival-draws-over-1-84-lakh-visitors-in-first-eight-days-in-nagaland/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T14:26:02+05:30",
+      "topic": "other",
+      "sha256": "a1882fde2a1fba689e7624c8ec4391dd41262765762ae4e768a56a86fcf8f774"
+    },
+    {
+      "title": "India and Oman hold 7th Coast Guard high-level meeting in New Delhi to strengthen maritime cooperation",
+      "url": "https://newsonair.gov.in/india-and-oman-hold-7th-coast-guard-high-level-meeting-in-new-delhi-to-strengthen-maritime-cooperation/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T14:23:44+05:30",
+      "topic": "current_affairs",
+      "sha256": "914c0511e20dd2fc85e1232f890b9ee9ae15bda7eef4ae4c21933e4f5b04f951"
+    },
+    {
+      "title": "FM Nirmala Sitharaman highlights reforms in public financial management",
+      "url": "https://newsonair.gov.in/fm-nirmala-sitharaman-highlights-reforms-in-public-financial-management/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T14:21:47+05:30",
+      "topic": "current_affairs",
+      "sha256": "c4c320bd044b444c84e56a48491f76f5a80a9f812f3a85420024c64952117cb4"
+    },
+    {
+      "title": "Union Minister Kiren Rijiju represents India at High-Level Conference on Humanity in War in Jordan",
+      "url": "https://newsonair.gov.in/union-minister-kiren-rijiju-represents-india-at-high-level-conference-on-humanity-in-war-in-jordan/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T14:21:09+05:30",
+      "topic": "current_affairs",
+      "sha256": "499352f7fc4d0a172479d844c6fdb86ea8a0686148a868345cd4965eb31fbc8b"
+    },
+    {
+      "title": "India and Romania explore cooperation in AI, emerging technologies, renewable energy and defence co-production",
+      "url": "https://newsonair.gov.in/india-and-romania-explore-cooperation-in-ai-emerging-technologies-renewable-energy-and-defence-co-production/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T14:19:14+05:30",
+      "topic": "current_affairs",
+      "sha256": "1a101094f5521264f7d3cc2cba9b87a9c5cdffe5cfc4cd36ffacbcc7370af14f"
+    },
+    {
+      "title": "IMD forecasts severe cold day conditions at isolated places over Himachal Pradesh till tomorrow",
+      "url": "https://newsonair.gov.in/imd-forecasts-severe-cold-day-conditions-at-isolated-places-over-himachal-pradesh-till-tomorrow/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T14:18:59+05:30",
+      "topic": "other",
+      "sha256": "9a6464389a4b7ada570868afb41147579e1eb7de1765c8de34688e44dce3aca5"
+    },
+    {
+      "title": "PM Narendra Modi to make first-ever visit by an Indian Prime Minister to the Czech Republic",
+      "url": "https://newsonair.gov.in/pm-narendra-modi-to-make-first-ever-visit-by-an-indian-prime-minister-to-the-czech-republic/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T14:15:20+05:30",
+      "topic": "current_affairs",
+      "sha256": "2afb5bfbf7c9fe9d1d2dece88331a490143b9fa9d884c196ab6f118db8ab676b"
+    },
+    {
+      "title": "Arunachal Pradesh Assembly ratifies Constitution (132nd Amendment) Bill and proposed Delimitation and Women’s Reservation Bills",
+      "url": "https://newsonair.gov.in/arunachal-pradesh-assembly-ratifies-constitution-132nd-amendment-bill-and-proposed-delimitation-and-womens-reservation-bills/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T14:04:27+05:30",
+      "topic": "current_affairs",
+      "sha256": "c35d20c671291c3f7a115563dea72fb304c67027dbc7883cae324debf6f2567c"
+    },
+    {
+      "title": "ADB raises India’s FY27 growth forecast to 7.1%, retains 7.1% projection for FY28",
+      "url": "https://newsonair.gov.in/adb-raises-indias-fy26-growth-forecast-to-7-1-citing-strong-consumption-and-infrastructure-investment/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T14:03:25+05:30",
+      "topic": "current_affairs",
+      "sha256": "7a2753351c1552298eac78a8ea0741aba682ea894cce90750d3960b4e123685c"
+    },
+    {
+      "title": "Police arrest three members of banned Maoist outfit TSPC in Jharkhand’s Latehar district",
+      "url": "https://newsonair.gov.in/police-arrest-three-members-of-banned-maoist-outfit-tspc-in-jharkhands-latehar-district/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T14:02:35+05:30",
+      "topic": "current_affairs",
+      "sha256": "57627f5b3bc6804e4a033c8c712cc8c76b9e12aa8dd1c579ab024c9993855313"
+    },
+    {
+      "title": "Lakshya Sen and PV Sindhu to begin India’s campaign at BWF World Tour Finals in China today",
+      "url": "https://newsonair.gov.in/lakshya-sen-and-pv-sindhu-to-begin-indias-campaign-at-bwf-world-tour-finals-in-china-today/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T14:01:12+05:30",
+      "topic": "sports",
+      "sha256": "dbba24d105941a361292b1e268224501806734ee86f9d6ab8fcadfd15ed55a87"
+    },
+    {
+      "title": "Electronics Minister Ashwini Vaishnaw meets senior executives of Mitsubishi, Fujifilm and Sumitomo Chemical in Tokyo",
+      "url": "https://newsonair.gov.in/electronics-minister-ashwini-vaishnaw-meets-senior-executives-of-mitsubishi-fujifilm-and-sumitomo-chemical-in-tokyo/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T13:51:20+05:30",
+      "topic": "current_affairs",
+      "sha256": "66742a8441a50f529df3fbfa4e3da7136c43f14d4c8686d7824ba1913af84c02"
+    },
+    {
+      "title": "Nepal PM inaugurates Nepal Infrastructure Summit 2026 in Kathmandu; Union Minister Nitin Gadkari attends as Guest of Honour",
+      "url": "https://newsonair.gov.in/nepal-pm-inaugurates-nepal-infrastructure-summit-2026-in-kathmandu-union-minister-nitin-gadkari-attends-as-guest-of-honour/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T13:49:52+05:30",
+      "topic": "current_affairs",
+      "sha256": "3cf59989fa1732309f410c06b885e9d3446458eedc092292cf07be3d4db5af31"
+    },
+    {
+      "title": "Education Minister Pralhad Joshi says nearly 50 crore people have been lifted out of poverty in India",
+      "url": "https://newsonair.gov.in/education-minister-pralhad-joshi-says-nearly-50-crore-people-have-been-lifted-out-of-poverty-in-india/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T13:49:37+05:30",
+      "topic": "current_affairs",
+      "sha256": "85e758dad3e045b4114b16626bb99a61313ad0a170c67f7ccd4893f562c87f20"
+    },
+    {
+      "title": "MoS Dr Jitendra Singh says indigenous technologies are vital for India’s defence preparedness",
+      "url": "https://newsonair.gov.in/mos-dr-jitendra-singh-says-indigenous-technologies-are-vital-for-indias-defence-preparedness/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T13:24:10+05:30",
+      "topic": "current_affairs",
+      "sha256": "c30b49bcd6a9aa81612f1b3e6dbcc5e713bd8a8826c70b60b0d4cfc34730f234"
+    },
+    {
+      "title": "CBI secures return of visa fraud accused Priyankbhai Barot from Thailand to India",
+      "url": "https://newsonair.gov.in/cbi-secures-return-of-visa-fraud-accused-priyankbhai-barot-from-thailand-to-india/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T13:22:43+05:30",
+      "topic": "current_affairs",
+      "sha256": "c40ff2492410574106de97966739f105e1590338cda47937226db01ccfedfc63"
+    },
+    {
+      "title": "Government approves Rs 11,000-crore scheme to boost domestic construction and infrastructure equipment manufacturing",
+      "url": "https://newsonair.gov.in/govt-approves-11000-crore-rupee-scheme-to-boost-domestic-construction-and-infrastructure-equipment-manufacturing-ecosystem/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T13:05:01+05:30",
+      "topic": "current_affairs",
+      "sha256": "651fff730c7cfa5255e0b2360b97086e9792452cfeb0e89d109b8d17df3cf6d9"
+    },
+    {
+      "title": "India is emerging as a global electronics manufacturing hub, says Electronics Minister Ashwini Vaishnaw",
+      "url": "https://newsonair.gov.in/india-is-emerging-as-a-global-electronics-manufacturing-hub-says-electronics-minister-ashwini-vaishnaw/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T12:45:16+05:30",
+      "topic": "current_affairs",
+      "sha256": "eee9d1e2707044c4754c0931d87d8f70a3aeb8287b86b5bd255cd47d6d762b42"
+    },
+    {
+      "title": "India and Canada set to conclude CEPA negotiations during PM Modi’s visit to Ottawa",
+      "url": "https://newsonair.gov.in/india-and-canada-set-to-conclude-cepa-negotiations-during-pm-modis-visit-to-ottawa/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T12:41:52+05:30",
+      "topic": "current_affairs",
+      "sha256": "bc8a18407e1c97ce0ccde4091be7f5a02405a6b78448884abcd3f604ac9f44fc"
+    },
+    {
+      "title": "US intelligence chief says world does not need Iranian oil amid fresh sanctions on Tehran",
+      "url": "https://newsonair.gov.in/us-intelligence-chief-says-world-does-not-need-iranian-oil-amid-fresh-sanctions-on-tehran/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T12:29:25+05:30",
+      "topic": "current_affairs",
+      "sha256": "0833808dcc9702694eab21f44e0dca9424abe24957238571554710b70db9f6de"
+    },
+    {
+      "title": "Chief Labour Commissioner (Central) holds talks with FCI to strengthen implementation of four Labour Codes",
+      "url": "https://newsonair.gov.in/chief-labour-commissioner-central-holds-talks-with-fci-to-strengthen-implementation-of-four-labour-codes/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T11:35:23+05:30",
+      "topic": "current_affairs",
+      "sha256": "97ea1b091509185c35547334dfaf4777de54e022eeaf69f2a3e833a5c543a839"
+    },
+    {
+      "title": "Indian High Commission urges nationals in Maldives to remain alert amid forecast of severe weather",
+      "url": "https://newsonair.gov.in/indian-high-commission-urges-nationals-in-maldives-to-remain-alert-amid-forecast-of-severe-weather/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T11:33:39+05:30",
+      "topic": "other",
+      "sha256": "395fab96045db439264e992c6e80be84fb0549904713e7575e98ba4b5c589b77"
+    },
+    {
+      "title": "EAM Dr S Jaishankar discusses India-EU FTA and bilateral cooperation with German Foreign Minister Johann Wadephul",
+      "url": "https://newsonair.gov.in/eam-dr-s-jaishankar-discusses-india-eu-fta-and-bilateral-cooperation-with-german-foreign-minister-johann-wadephul/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T10:55:22+05:30",
+      "topic": "current_affairs",
+      "sha256": "45a0914e698aacfed12850af14ef3e1e3f65a2642c56bd23e2bbd80d0bce442c"
+    },
+    {
+      "title": "Akashvani to organise 71st National Symposium of Poets in Kerala for the first time",
+      "url": "https://newsonair.gov.in/akashvani-to-host-71st-sarvabhasha-kavi-sammelan-in-thiruvananthapuram-on-december-9/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T10:49:40+05:30",
+      "topic": "current_affairs",
+      "sha256": "f40bd51add0b545b5b6acc887c67959031a4452a4c1d14f8735d5db064d41c83"
+    },
+    {
+      "title": "MoS Pabitra Margherita to visit Egypt for launch of Global Parliamentary Initiative in Support of Palestine",
+      "url": "https://newsonair.gov.in/mos-pabitra-margherita-to-visit-egypt-for-launch-of-global-parliamentary-initiative-in-support-of-palestine/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T10:41:09+05:30",
+      "topic": "current_affairs",
+      "sha256": "66292df19e97c31a33b2212e2374f760722907b5a5226d2db53b18dd3ed7539f"
+    },
+    {
+      "title": "Culture Minister announces annual Delhi Biennale, with Art and Architecture editions to alternate",
+      "url": "https://newsonair.gov.in/culture-minister-gajendra-singh-shekhawat-announces-annual-delhi-biennale-with-art-and-architecture-editions-to-alternate/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T10:38:20+05:30",
+      "topic": "other",
+      "sha256": "1aeb01a116351b69e25bd08df6a765f76947da3b14b5c4eab8ec34762e63e411"
+    },
+    {
+      "title": "MoS Kirti Vardhan Singh criticises SP chief Akhilesh Yadav’s Ayodhya temple visit, calls it a political move",
+      "url": "https://newsonair.gov.in/mos-kirti-vardhan-singh-criticises-sp-chief-akhilesh-yadavs-ayodhya-temple-visit-calls-it-a-political-move/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T10:36:28+05:30",
+      "topic": "other",
+      "sha256": "7372f9a1929641fa911bd70bd4442c636095c7ce3d3f7364d79264ddcd5aa3a8"
+    },
+    {
+      "title": "NADA bans junior Commonwealth weightlifting champion Sairaj Pardeshi for four years over failed dope test",
+      "url": "https://newsonair.gov.in/nada-bans-junior-commonwealth-weightlifting-champion-sairaj-pardeshi-for-four-years-over-failed-dope-test/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T10:33:22+05:30",
+      "topic": "sports",
+      "sha256": "5aa671b8d36ea1c57ddbbf074b0dd866eedad0409e7dd34fd146ed9f46cc968a"
+    },
+    {
+      "title": "MoS Durgadas Uikey urges tribal students to become leaders and contribute to nation-building",
+      "url": "https://newsonair.gov.in/mos-durgadas-uikey-urges-tribal-students-to-become-leaders-and-contribute-to-nation-building/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T10:30:40+05:30",
+      "topic": "current_affairs",
+      "sha256": "766c6030a8ea4787761adc1104cb454a33da69e9bb66fa5c9306b035c0b562a9"
+    },
+    {
+      "title": "Afghanistan targets Pakistan’s ISI facility in retaliatory air strike",
+      "url": "https://newsonair.gov.in/afghanistan-targets-pakistans-isi-facility-in-retaliatory/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T10:27:21+05:30",
+      "topic": "current_affairs",
+      "sha256": "c406480774242fa4bf8b90cba9f45cab2243a05cc73ebd3ea7ce804523a75de6"
+    },
+    {
+      "title": "LS Speaker Om Birla calls Constitution a living document embodying India’s unity, dignity and collective aspirations",
+      "url": "https://newsonair.gov.in/ls-speaker-om-birla-calls-constitution-a-living-document-embodying-indias-unity-dignity-and-collective-aspirations/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T09:45:34+05:30",
+      "topic": "current_affairs",
+      "sha256": "04b2051ffc46502bdfe6d74fd1a5ff515619d984a0d07ca290de72f668e52cca"
+    },
+    {
+      "title": "Cyclonic Storm Kaani likely to intensify into severe cyclonic storm, move towards Maldives",
+      "url": "https://newsonair.gov.in/cyclonic-storm-kaani-likely-to-intensify-into-severe-cyclonic-storm-move-towards-maldives/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T08:20:15+05:30",
+      "topic": "current_affairs",
+      "sha256": "d2768eea4494f949f8ed1b41531b241c2da23b8ef5e905e8b1f3a50b91d6fd91"
+    },
+    {
+      "title": "Forest Department deploys drones, CCTV cameras and trained elephants to capture escaped tiger in Tamil Nadu",
+      "url": "https://newsonair.gov.in/forest-department-deploys-drones-cctv-cameras-and-trained-elephants-to-capture-scaped-tiger-at-vandalur-rescue-centre-in-tamil-nadu/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T08:18:31+05:30",
+      "topic": "other",
+      "sha256": "fcadcbeb78a88be4f448c9e9a7e928b631c3c73b3236e37881e0a6d11efc956a"
+    },
+    {
+      "title": "India reaffirms commitment to equitable access to next-generation TB vaccines at global summit",
+      "url": "https://newsonair.gov.in/india-reaffirms-commitment-to-equitable-access-to-next-generation-tb-vaccines-at-global-summit/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T08:06:24+05:30",
+      "topic": "current_affairs",
+      "sha256": "a3371eb1c547d5d66df937d9e58d535361cf4d4088590318ea1e4dd8366cac9d"
+    },
+    {
+      "title": "NIA court declares LeT chief Hafiz Saeed and commander Zaki-ur-Rehman Lakhvi proclaimed offenders in 26/11 Mumbai terror attacks",
+      "url": "https://newsonair.gov.in/nia-court-declares-let-chief-hafiz-saeed-and-commander-zaki-ur-rehman-lakhvi-proclaimed-offenders-in-26-11-mumbai-terror-attacks/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T08:05:46+05:30",
+      "topic": "current_affairs",
+      "sha256": "de5578e3119d9e17134d87734a3e9a02a9a8a93aaeab48cffd9ca6fb7ce93780"
+    },
+    {
+      "title": "India rejects Pakistan’s baseless allegations regarding attack in Balochistan: MEA",
+      "url": "https://newsonair.gov.in/india-rejects-pakistans-baseless-allegations-regarding-attack-in-balochistan-mea/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T08:03:42+05:30",
+      "topic": "current_affairs",
+      "sha256": "ab02bf1fa17852b4705495bb485b204784d0a9037718bb7cd5aae0b4311c7c2e"
+    },
+    {
+      "title": "India stresses need for greater global cooperation in urban river management at UN Water Conference",
+      "url": "https://newsonair.gov.in/india-stresses-need-for-greater-global-cooperation-in-urban-river-management-at-un-water-conference/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T08:02:49+05:30",
+      "topic": "current_affairs",
+      "sha256": "950f94d68f28c925fa01f6b6bdb1a62de323a0270ed03a4ee090e20393d470ce"
+    },
+    {
+      "title": "New coral species zooxanthellate scleractinian discovered in Lakshadweep",
+      "url": "https://newsonair.gov.in/new-coral-species-zooxanthellate-scleractinian-discovered-in-lakshadweep/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T08:00:49+05:30",
+      "topic": "current_affairs",
+      "sha256": "a0d6e0f96ae24017c0f5dcefccff7bf2a7716b3dea6c92ae95f0664696bb79fc"
+    },
+    {
+      "title": "BJP president Nitin Nabin chairs meeting to review preparations for upcoming polls in three states",
+      "url": "https://newsonair.gov.in/bjp-president-nitin-nabin-chairs-meeting-to-review-preparations-for-upcoming-polls-in-three-states/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T07:12:17+05:30",
+      "topic": "current_affairs",
+      "sha256": "844981a0aac1a706bfe8ff08ccb2bd2e8ed9cc0a385d597743724c086d5ab7de"
+    },
+    {
+      "title": "India and Belgium review cooperation in defence, semiconductors, AI, critical minerals and counter-terrorism",
+      "url": "https://newsonair.gov.in/india-and-belgium-review-cooperation-in-defence-semiconductors-ai-critical-minerals-and-counter-terrorism/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T07:10:48+05:30",
+      "topic": "current_affairs",
+      "sha256": "15ff1f73e69143a663b524e3a84feea09cb694a109a3c08a51247d17fe90ab0a"
+    },
+    {
+      "title": "Gyaneshwari Yadav sets three national records in women’s 53kg weightlifting category at Olympic qualifier in Doha",
+      "url": "https://newsonair.gov.in/gyaneshwari-yadav-sets-three-national-records-in-womens-53kg-weightlifting-category-at-olympic-qualifier-in-doha/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T07:03:36+05:30",
+      "topic": "sports",
+      "sha256": "b4b13adb3c2d995d7a12ab1113eb44b2712be29d7d18496247b7c8dd947cbd49"
+    },
+    {
+      "title": "Dialogue and diplomacy only ways to achieve lasting peace, says Union Minister Kiren Rijiju",
+      "url": "https://newsonair.gov.in/dialogue-and-diplomacy-only-ways-to-achieve-lasting-peace-says-union-minister-kiren-rijiju/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T06:49:47+05:30",
+      "topic": "current_affairs",
+      "sha256": "6ecefe58c35e230da847e131c0303fb4cfc8503b9ab8258e6e572d691bac7abc"
+    },
+    {
+      "title": "India and US sign MoU to promote Ayurveda and Yoga globally",
+      "url": "https://newsonair.gov.in/india-and-us-sign-mou-to-promote-ayurveda-and-yoga-globally/",
+      "published_date": "2026-12-09",
+      "published": "2026-12-09T06:10:02+05:30",
+      "topic": "other",
+      "sha256": "4f313c6ada977bb56f1313dc56c45b02aee0e4830410bdf33bff8c9652bdbdbd"
+    }
+  ],
+  "corpus": "62d5f3d5daae48acf56c02186f1c0a92ab74e0b4b486e425324a5c95bc8288cd",
+  "candidates": 729,
+  "boards": 100,
+  "portfolio": "bf3594f6564485c5d42148ab022012fbfc646d53170369b4587e0dbee6def558"
+}

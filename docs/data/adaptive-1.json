@@ -1,0 +1,89 @@
+{
+  "id": "adaptive-1",
+  "date": "2026-12-07",
+  "mask": [
+    "##....###",
+    ".###.####",
+    ".#....###",
+    ".###.####",
+    "......###",
+    ".##.#####",
+    "##.....##",
+    "###.#####",
+    "###......"
+  ],
+  "entries": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 3,
+      "clue": "PM ___ says, India’s soft power making global impact",
+      "direction": "across",
+      "topic": "current_affairs",
+      "size": 4
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 5,
+      "clue": "City · … the Swasthya Sangam digital system in New ___ on Monday",
+      "direction": "down",
+      "topic": "other",
+      "size": 5
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 1,
+      "clue": "… HC extends interim relief to actor ___ Khan in ‘Leave India’ notice case",
+      "direction": "down",
+      "topic": "entertainment",
+      "size": 5
+    },
+    {
+      "id": "4A",
+      "row": 3,
+      "col": 3,
+      "clue": "Manipur Assembly ratifies 132nd Constitutional Amendment ___",
+      "direction": "across",
+      "topic": "current_affairs",
+      "size": 4
+    },
+    {
+      "id": "5A",
+      "row": 5,
+      "col": 1,
+      "clue": "Saudi ___ reports drone attack on Riyadh skyscraper, power plant on Farasan island",
+      "direction": "across",
+      "topic": "current_affairs",
+      "size": 6
+    },
+    {
+      "id": "6D",
+      "row": 5,
+      "col": 4,
+      "clue": "State · … Food Technology Entrepreneurship and Management at Vaishali district in ___",
+      "direction": "down",
+      "topic": "other",
+      "size": 5
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 3,
+      "clue": "Sport · In the World ___ Championship, Indian Grandmaster D",
+      "direction": "across",
+      "topic": "sports",
+      "size": 5
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 4,
+      "clue": "Currency · Cash in Sri Lankan ___ and US dollars was also …",
+      "direction": "across",
+      "topic": "current_affairs",
+      "size": 6
+    }
+  ]
+}

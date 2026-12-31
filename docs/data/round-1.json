@@ -1,0 +1,89 @@
+{
+  "id": "round-1",
+  "date": "2026-12-16",
+  "mask": [
+    "##.....##",
+    "##.######",
+    "##.#....#",
+    "##.#.#.##",
+    "#.......#",
+    "#.##.#.##",
+    "#.##.#.##",
+    "........#",
+    "#.##.#.##"
+  ],
+  "entries": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 3,
+      "clue": "Industry · … energy as a weapon by targeting Ukraine’s ___ infrastructure",
+      "direction": "across",
+      "topic": "current_affairs",
+      "size": 5
+    },
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 3,
+      "clue": "The Prime Minister also met Mexican President Claudia Sheinbaum ___",
+      "direction": "down",
+      "topic": "current_affairs",
+      "size": 5
+    },
+    {
+      "id": "2A",
+      "row": 3,
+      "col": 5,
+      "clue": "Harmanpreet ___ top scored with 110 runs, while Jemimah Rodrigues contributed …",
+      "direction": "across",
+      "topic": "sports",
+      "size": 4
+    },
+    {
+      "id": "2D",
+      "row": 3,
+      "col": 5,
+      "clue": "City · 32nd ___ International Film Festival to be inaugurated at iconic Victoria Memorial",
+      "direction": "down",
+      "topic": "entertainment",
+      "size": 7
+    },
+    {
+      "id": "3D",
+      "row": 3,
+      "col": 7,
+      "clue": "Country · Russia and ___ exchange 500 prisoners of war each in first phase of major …",
+      "direction": "down",
+      "topic": "current_affairs",
+      "size": 7
+    },
+    {
+      "id": "4A",
+      "row": 5,
+      "col": 2,
+      "clue": "Currency · India has pledged 1.5 million ___ for the project, which draws …",
+      "direction": "across",
+      "topic": "current_affairs",
+      "size": 7
+    },
+    {
+      "id": "4D",
+      "row": 5,
+      "col": 2,
+      "clue": "City · ___ CM Rekha Gupta launches six health initiatives to strengthen preventive healthcare",
+      "direction": "down",
+      "topic": "other",
+      "size": 5
+    },
+    {
+      "id": "5A",
+      "row": 8,
+      "col": 1,
+      "clue": "Sport · ___, Archery, Badminton, Squash and Wrestling to return to Commonwealth Games 2030 in Ahmedabad",
+      "direction": "across",
+      "topic": "sports",
+      "size": 8
+    }
+  ]
+}

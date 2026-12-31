@@ -1,0 +1,89 @@
+{
+  "id": "adaptive-2",
+  "date": "2026-12-09",
+  "mask": [
+    "###.....#",
+    "######.#.",
+    "##.....#.",
+    "##.#.#.#.",
+    "##.......",
+    "##.#.#.#.",
+    "#....###.",
+    "#########",
+    "#########"
+  ],
+  "entries": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 4,
+      "clue": "… before moving away from Sri ___ in a southwesterly direction",
+      "direction": "across",
+      "topic": "current_affairs",
+      "size": 5
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 7,
+      "clue": "State · Akashvani to organise 71st National Symposium of Poets in ___ for the first time",
+      "direction": "down",
+      "topic": "current_affairs",
+      "size": 6
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 9,
+      "clue": "Event · India reaffirms commitment to equitable access to next-generation TB vaccines at global ___",
+      "direction": "down",
+      "topic": "current_affairs",
+      "size": 6
+    },
+    {
+      "id": "4A",
+      "row": 3,
+      "col": 3,
+      "clue": "Environment · … as bait have been placed to capture the ___ alive",
+      "direction": "across",
+      "topic": "other",
+      "size": 5
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 3,
+      "clue": "City · … Ashwini Vaishnaw meets senior executives of Mitsubishi, Fujifilm and Sumitomo Chemical in ___",
+      "direction": "down",
+      "topic": "current_affairs",
+      "size": 5
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 5,
+      "clue": "The couple also offered prayers at the Hanuman ___ temple",
+      "direction": "down",
+      "topic": "other",
+      "size": 5
+    },
+    {
+      "id": "6A",
+      "row": 5,
+      "col": 3,
+      "clue": "State · 15th edition of International Admiral’s Cup Sailing Championship underway in ___",
+      "direction": "across",
+      "topic": "sports",
+      "size": 7
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 2,
+      "clue": "PM ___ to undertake 4-nation visit to Czech Republic, Canada, US & Belgium from Dec 10",
+      "direction": "across",
+      "topic": "current_affairs",
+      "size": 4
+    }
+  ]
+}

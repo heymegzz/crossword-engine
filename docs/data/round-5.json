@@ -1,0 +1,89 @@
+{
+  "id": "round-5",
+  "date": "2026-12-24",
+  "mask": [
+    "##.......",
+    "#####.##.",
+    "###....#.",
+    "#####.##.",
+    "###.....#",
+    "##.##.###",
+    "#......##",
+    "##.######",
+    "##...####"
+  ],
+  "entries": [
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 3,
+      "clue": "Industry · … opposed the introduction of the ___ Corporate Governance Reform Bill",
+      "direction": "across",
+      "topic": "current_affairs",
+      "size": 7
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 6,
+      "clue": "City · 32nd ___ International Film Festival concludes at Rabindra Sadan",
+      "direction": "down",
+      "topic": "entertainment",
+      "size": 7
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 9,
+      "clue": "21,948 Gurmukhi manuscripts reported under ___ Bharatam Mission: Gajendra Singh Shekhawat in RS",
+      "direction": "down",
+      "topic": "current_affairs",
+      "size": 4
+    },
+    {
+      "id": "4A",
+      "row": 3,
+      "col": 4,
+      "clue": "Metal · … surpassing its previous best of seven ___ medals achieved in 2024",
+      "direction": "across",
+      "topic": "sports",
+      "size": 4
+    },
+    {
+      "id": "5A",
+      "row": 5,
+      "col": 4,
+      "clue": "Industry · … the country’s recent ___ agreements can expand export markets …",
+      "direction": "across",
+      "topic": "current_affairs",
+      "size": 5
+    },
+    {
+      "id": "6D",
+      "row": 6,
+      "col": 3,
+      "clue": "Indian vessel Desh Mahima carries out swift rescue operation in ___ of Oman",
+      "direction": "down",
+      "topic": "current_affairs",
+      "size": 4
+    },
+    {
+      "id": "7A",
+      "row": 7,
+      "col": 2,
+      "clue": "State · … Jammu and Kashmir, Himachal Pradesh, ___ and Uttarakhand from 25th to 27th",
+      "direction": "across",
+      "topic": "other",
+      "size": 6
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 3,
+      "clue": "Weather · IMD issues orange alert for very dense ___ in Uttar Pradesh",
+      "direction": "across",
+      "topic": "other",
+      "size": 3
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+[
+  {
+    "record": {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "ROAD"
+        },
+        {
+          "word": "1A",
+          "guess": "ANKUR"
+        },
+        {
+          "word": "8A",
+          "guess": "GAMES"
+        },
+        {
+          "word": "2D",
+          "guess": "KERALAM"
+        },
+        {
+          "word": "5A",
+          "guess": "RAJKOT"
+        },
+        {
+          "word": "4D",
+          "guess": "BOARD"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    "events": [
+      {
+        "order": 1,
+        "word": "7D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 2,
+        "word": "1A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 3,
+        "word": "8A",
+        "topic": "sports",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 4,
+        "word": "2D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 5,
+        "word": "5A",
+        "topic": "sports",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 6,
+        "word": "4D",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 7,
+        "word": "3D",
+        "topic": "current_affairs",
+        "correct": false,
+        "empty": true,
+        "streak": 1,
+        "support": 2
+      },
+      {
+        "order": 8,
+        "word": "6A",
+        "topic": "entertainment",
+        "correct": false,
+        "empty": true,
+        "streak": 2,
+        "support": 3
+      }
+    ]
+  },
+  {
+    "record": {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "ROAD"
+        },
+        {
+          "word": "6A",
+          "guess": "MADRID"
+        },
+        {
+          "word": "1A",
+          "guess": "ANKUR"
+        },
+        {
+          "word": "2D",
+          "guess": "KERALAM"
+        },
+        {
+          "word": "5A",
+          "guess": "RAJKOT"
+        },
+        {
+          "word": "4D",
+          "guess": "BOARD"
+        },
+        {
+          "word": "8A",
+          "guess": "GAMES"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    "events": [
+      {
+        "order": 1,
+        "word": "7D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 2,
+        "word": "6A",
+        "topic": "entertainment",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 3,
+        "word": "1A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 4,
+        "word": "2D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 2
+      },
+      {
+        "order": 5,
+        "word": "5A",
+        "topic": "sports",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 6,
+        "word": "4D",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 2
+      },
+      {
+        "order": 7,
+        "word": "8A",
+        "topic": "sports",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 8,
+        "word": "3D",
+        "topic": "current_affairs",
+        "correct": false,
+        "empty": true,
+        "streak": 1,
+        "support": 2
+      }
+    ]
+  },
+  {
+    "record": {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "ROAD"
+        },
+        {
+          "word": "1A",
+          "guess": "ANKUR"
+        },
+        {
+          "word": "3D",
+          "guess": "RAJA"
+        },
+        {
+          "word": "5A",
+          "guess": "RAJKOT"
+        },
+        {
+          "word": "2D",
+          "guess": "KERALAM"
+        },
+        {
+          "word": "4D",
+          "guess": "BOARD"
+        },
+        {
+          "word": "8A",
+          "guess": "RAJYA"
+        },
+        {
+          "word": "6A",
+          "guess": "HATRED"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    "events": [
+      {
+        "order": 1,
+        "word": "7D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 2,
+        "word": "1A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0
+      },
+      {
+        "order": 3,
+        "word": "3D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 4,
+        "word": "5A",
+        "topic": "sports",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 5,
+        "word": "2D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 2
+      },
+      {
+        "order": 6,
+        "word": "4D",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1
+      },
+      {
+        "order": 7,
+        "word": "8A",
+        "topic": "sports",
+        "correct": false,
+        "empty": false,
+        "streak": 1,
+        "support": 1
+      },
+      {
+        "order": 8,
+        "word": "6A",
+        "topic": "entertainment",
+        "correct": false,
+        "empty": false,
+        "streak": 2,
+        "support": 3
+      }
+    ]
+  }
+]
