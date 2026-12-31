@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#fbfaf6" />
+    <meta
+      name="description"
+      content="Play a news crossword and trace how a creator learns from three fixed readers."
+    />
+    <title>Crosspress · News crosswords</title>
+    <link rel="stylesheet" href="paper.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <header>
+      <div class="mast">
+        <a class="brand" href="#play"><i aria-hidden="true"></i>Crosspress</a>
+        <nav aria-label="Main">
+          <a href="#play">Play</a><a href="#players">Players</a
+          ><a href="#learning">Learning</a><a href="#method">Method</a>
+        </nav>
+        <a class="repo" hidden>GitHub ↗</a>
+      </div>
+    </header>
+    <main>
+      <div class="edition">
+        <div>
+          <p class="kicker"></p>
+          <h1></h1>
+        </div>
+        <label class="archive"
+          ><span>News date</span
+          ><select aria-label="News date"></select
+        ></label>
+      </div>
+      <section id="screen" aria-live="polite">Loading the archive…</section>
+    </main>
+    <footer>
+      Independent news crossword experiment
+      <span>Sources · Akashvani News</span>
+    </footer>
+    <dialog>
+      <h2></h2>
+      <p></p>
+      <div>
+        <button id="cancel">Cancel</button
+        ><button class="solid" id="proceed"></button>
+      </div>
+    </dialog>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

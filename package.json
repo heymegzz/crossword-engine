@@ -1,0 +1,14 @@
+{
+  "name": "crosspress",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p frontend",
+    "test": "node tests/smoke.cjs",
+    "format": "prettier --check frontend/*.ts docs/*.css docs/index.html tests/*.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1",
+    "prettier": "3.10.3",
+    "typescript": "5.9.3"
+  }
+}
