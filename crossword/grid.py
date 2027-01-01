@@ -170,7 +170,11 @@ class Layout:
 
 
 def portfolio(
-    pool: list[Pair], seed: int = 73, limit: int = 100, stats: dict | None = None
+    pool: list[Pair],
+    seed: int = 73,
+    limit: int = 100,
+    stats: dict | None = None,
+    diversity: bool = True,
 ) -> list[Layout]:
     if stats is not None:
         stats.update(
@@ -239,7 +243,7 @@ def portfolio(
                     extra = len(pair.answer) + len(board) - len(trial) - 1
                     score = (
                         pair.quality
-                        + 1.7 * (pair.article.topic not in topics)
+                        + 1.7 * (pair.article.topic not in topics and diversity)
                         + 1.1 * (pair.style not in styles)
                         + 0.55 * (pair.style != "blank")
                         + extra
@@ -258,7 +262,7 @@ def portfolio(
                 return True
         return False
 
-    for _ in range(limit * 4):
+    for _ in range(max(40, limit * 4)):
         root = rng.choice(pool[: min(240, len(pool))])
         start = place(
             {},
@@ -276,6 +280,6 @@ def portfolio(
         )
     if not layouts:
         raise ValueError(
-            f"Search exhausted after {limit * 4} roots, {len(pool)} clues, {len({v.answer for v in pool})} answers and {len({v.article.url for v in pool})} sources. {dict(reasons)} Check dated corpus size and intersections."
+            f"Search exhausted after {max(40, limit * 4)} roots, {len(pool)} clues, {len({v.answer for v in pool})} answers and {len({v.article.url for v in pool})} sources. {dict(reasons)} Check dated corpus size and intersections."
         )
     return layouts
