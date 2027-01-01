@@ -55,6 +55,9 @@ class Editorial(TestCase):
             proposals("Example" + tail, "State", "", tail),
         )
 
+    def test_no_missing_transition(self):
+        self.assertFalse(complete("Next, she will open a village project on Friday"))
+
     def test_initials(self):
         t = "Dr. D. Rao and K. M. Roy beat U.S. opponents by 3.5 points at 9 a.m. in London. Japan won the title."
         self.assertEqual(

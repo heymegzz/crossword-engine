@@ -6,6 +6,30 @@ from tests import test_news
 
 
 class Beats(TestCase):
+    def test_secondary_activities_cannot_open_a_story(self):
+        self.assertEqual(
+            classify(
+                "Local regiment marks the anniversary with a parade",
+                [37],
+                "The programme included music and screenings of films.",
+            ),
+            "other",
+        )
+        self.assertEqual(
+            classify(
+                "New cinema opens with premieres", [37], "Local leaders attended."
+            ),
+            ART,
+        )
+        self.assertEqual(
+            classify(
+                "Regional museum reopens this week",
+                [37],
+                "A dance troupe and an actress performed nearby.",
+            ),
+            "other",
+        )
+
     def test_categories(self):
         self.assertEqual(SECTIONS[43], "health")
         for idx, expect in [

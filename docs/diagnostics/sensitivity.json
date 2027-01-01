@@ -8,68 +8,68 @@
       "sessions": 18,
       "joint": 0,
       "joint_rate": 0.0,
-      "hits": 0,
-      "abandoned": 4,
-      "correct": 120,
-      "abstentions": 22,
+      "hits": 12,
+      "abandoned": 2,
+      "correct": 112,
+      "abstentions": 32,
       "per_persona": {
         "sports_fan": {
           "scores": [
-            8,
             7,
-            8,
-            4,
+            6,
             7,
-            4
+            5,
+            6,
+            5
           ],
-          "distance": 1.3333333333333333,
-          "hits": 0,
+          "distance": 0.3333333333333333,
+          "hits": 4,
           "sessions": 6
         },
         "entertainment_fan": {
           "scores": [
-            7,
-            7,
-            7,
-            4,
-            7,
-            4
+            5,
+            6,
+            5,
+            5,
+            6,
+            5
           ],
-          "distance": 1,
-          "hits": 0,
+          "distance": 0,
+          "hits": 6,
           "sessions": 6
         },
         "current_affairs_fan": {
           "scores": [
-            7,
+            6,
             8,
-            7,
+            6,
             8,
             8,
             8
           ],
-          "distance": 1.6666666666666667,
-          "hits": 0,
+          "distance": 1.3333333333333333,
+          "hits": 2,
           "sessions": 6
         }
       },
       "per_puzzle_spread": [
-        1,
-        1,
-        1,
-        4,
-        1,
-        4
+        2,
+        2,
+        2,
+        3,
+        2,
+        3
       ],
-      "mean_spread": 2,
-      "max_spread": 4,
-      "distance": 1.3333333333333333,
+      "mean_spread": 2.3333333333333335,
+      "max_spread": 3,
+      "distance": 0.5555555555555556,
       "worst": 2,
-      "hit_rate": 0.0,
-      "give_up_rate": 0.2222222222222222,
-      "attempts": 142,
-      "accuracy": 0.8450704225352113,
-      "spread": 2
+      "hit_rate": 0.6666666666666666,
+      "give_up_rate": 0.1111111111111111,
+      "attempts": 144,
+      "accuracy": 0.7777777777777778,
+      "spread": 2.3333333333333335
     },
     "topics": 2.3333333333333335,
     "history": [
@@ -79,13 +79,13 @@
           "2026-12-14",
           "2026-12-15"
         ],
-        "board": 96,
-        "portfolio": "2808781108497cd2f8611c1f5984ec4ca7e0ad8f1a0a8bbc4b65f8e67d5617c6",
+        "board": 92,
+        "portfolio": "79a2a49a7f6ab865fa044827d70be01e7b377afb8825bb70663c7c9724a9c76f",
         "beats": 3,
         "scores": [
-          8,
           7,
-          7
+          5,
+          6
         ]
       },
       {
@@ -94,12 +94,12 @@
           "2026-12-15",
           "2026-12-14"
         ],
-        "board": 5,
-        "portfolio": "81f8a810e0dd7cb2a914f18734ac94498f95dc674e80680f1aee7f143516e6f9",
+        "board": 67,
+        "portfolio": "647709a5a5ebc4f3ede9439dd80fd5a40e499b4c22d73c90f963a923a01fbbbe",
         "beats": 2,
         "scores": [
-          7,
-          7,
+          6,
+          6,
           8
         ]
       },
@@ -109,13 +109,13 @@
           "2026-12-12",
           "2026-12-15"
         ],
-        "board": 96,
-        "portfolio": "2808781108497cd2f8611c1f5984ec4ca7e0ad8f1a0a8bbc4b65f8e67d5617c6",
+        "board": 92,
+        "portfolio": "79a2a49a7f6ab865fa044827d70be01e7b377afb8825bb70663c7c9724a9c76f",
         "beats": 3,
         "scores": [
-          8,
           7,
-          7
+          5,
+          6
         ]
       },
       {
@@ -124,12 +124,12 @@
           "2026-12-15",
           "2026-12-12"
         ],
-        "board": 66,
+        "board": 46,
         "portfolio": "5d78338fbeed6d7f52e0e019f5c07588bd6ac301c8bfbd9e7d84049f3cde54c1",
         "beats": 2,
         "scores": [
-          4,
-          4,
+          5,
+          5,
           8
         ]
       },
@@ -139,12 +139,12 @@
           "2026-12-12",
           "2026-12-14"
         ],
-        "board": 5,
-        "portfolio": "81f8a810e0dd7cb2a914f18734ac94498f95dc674e80680f1aee7f143516e6f9",
+        "board": 67,
+        "portfolio": "647709a5a5ebc4f3ede9439dd80fd5a40e499b4c22d73c90f963a923a01fbbbe",
         "beats": 2,
         "scores": [
-          7,
-          7,
+          6,
+          6,
           8
         ]
       },
@@ -154,12 +154,12 @@
           "2026-12-14",
           "2026-12-12"
         ],
-        "board": 66,
+        "board": 25,
         "portfolio": "5d78338fbeed6d7f52e0e019f5c07588bd6ac301c8bfbd9e7d84049f3cde54c1",
         "beats": 2,
         "scores": [
-          4,
-          4,
+          5,
+          5,
           8
         ]
       }
@@ -174,68 +174,68 @@
       "sessions": 18,
       "joint": 0,
       "joint_rate": 0.0,
-      "hits": 0,
-      "abandoned": 4,
-      "correct": 120,
-      "abstentions": 22,
+      "hits": 12,
+      "abandoned": 2,
+      "correct": 112,
+      "abstentions": 32,
       "per_persona": {
         "sports_fan": {
           "scores": [
-            8,
             7,
-            8,
-            4,
+            6,
             7,
-            4
+            5,
+            6,
+            5
           ],
-          "distance": 1.3333333333333333,
-          "hits": 0,
+          "distance": 0.3333333333333333,
+          "hits": 4,
           "sessions": 6
         },
         "entertainment_fan": {
           "scores": [
-            7,
-            7,
-            7,
-            4,
-            7,
-            4
+            5,
+            6,
+            5,
+            5,
+            6,
+            5
           ],
-          "distance": 1,
-          "hits": 0,
+          "distance": 0,
+          "hits": 6,
           "sessions": 6
         },
         "current_affairs_fan": {
           "scores": [
-            7,
+            6,
             8,
-            7,
+            6,
             8,
             8,
             8
           ],
-          "distance": 1.6666666666666667,
-          "hits": 0,
+          "distance": 1.3333333333333333,
+          "hits": 2,
           "sessions": 6
         }
       },
       "per_puzzle_spread": [
-        1,
-        1,
-        1,
-        4,
-        1,
-        4
+        2,
+        2,
+        2,
+        3,
+        2,
+        3
       ],
-      "mean_spread": 2,
-      "max_spread": 4,
-      "distance": 1.3333333333333333,
+      "mean_spread": 2.3333333333333335,
+      "max_spread": 3,
+      "distance": 0.5555555555555556,
       "worst": 2,
-      "hit_rate": 0.0,
-      "give_up_rate": 0.2222222222222222,
-      "attempts": 142,
-      "accuracy": 0.8450704225352113,
-      "spread": 2
+      "hit_rate": 0.6666666666666666,
+      "give_up_rate": 0.1111111111111111,
+      "attempts": 144,
+      "accuracy": 0.7777777777777778,
+      "spread": 2.3333333333333335
     },
     "topics": 2.3333333333333335,
     "history": [
@@ -245,13 +245,13 @@
           "2026-12-14",
           "2026-12-15"
         ],
-        "board": 96,
-        "portfolio": "2808781108497cd2f8611c1f5984ec4ca7e0ad8f1a0a8bbc4b65f8e67d5617c6",
+        "board": 92,
+        "portfolio": "79a2a49a7f6ab865fa044827d70be01e7b377afb8825bb70663c7c9724a9c76f",
         "beats": 3,
         "scores": [
-          8,
           7,
-          7
+          5,
+          6
         ]
       },
       {
@@ -260,12 +260,12 @@
           "2026-12-15",
           "2026-12-14"
         ],
-        "board": 5,
-        "portfolio": "81f8a810e0dd7cb2a914f18734ac94498f95dc674e80680f1aee7f143516e6f9",
+        "board": 67,
+        "portfolio": "647709a5a5ebc4f3ede9439dd80fd5a40e499b4c22d73c90f963a923a01fbbbe",
         "beats": 2,
         "scores": [
-          7,
-          7,
+          6,
+          6,
           8
         ]
       },
@@ -275,13 +275,13 @@
           "2026-12-12",
           "2026-12-15"
         ],
-        "board": 96,
-        "portfolio": "2808781108497cd2f8611c1f5984ec4ca7e0ad8f1a0a8bbc4b65f8e67d5617c6",
+        "board": 92,
+        "portfolio": "79a2a49a7f6ab865fa044827d70be01e7b377afb8825bb70663c7c9724a9c76f",
         "beats": 3,
         "scores": [
-          8,
           7,
-          7
+          5,
+          6
         ]
       },
       {
@@ -290,12 +290,12 @@
           "2026-12-15",
           "2026-12-12"
         ],
-        "board": 66,
+        "board": 46,
         "portfolio": "5d78338fbeed6d7f52e0e019f5c07588bd6ac301c8bfbd9e7d84049f3cde54c1",
         "beats": 2,
         "scores": [
-          4,
-          4,
+          5,
+          5,
           8
         ]
       },
@@ -305,12 +305,12 @@
           "2026-12-12",
           "2026-12-14"
         ],
-        "board": 5,
-        "portfolio": "81f8a810e0dd7cb2a914f18734ac94498f95dc674e80680f1aee7f143516e6f9",
+        "board": 67,
+        "portfolio": "647709a5a5ebc4f3ede9439dd80fd5a40e499b4c22d73c90f963a923a01fbbbe",
         "beats": 2,
         "scores": [
-          7,
-          7,
+          6,
+          6,
           8
         ]
       },
@@ -320,12 +320,12 @@
           "2026-12-14",
           "2026-12-12"
         ],
-        "board": 66,
+        "board": 25,
         "portfolio": "5d78338fbeed6d7f52e0e019f5c07588bd6ac301c8bfbd9e7d84049f3cde54c1",
         "beats": 2,
         "scores": [
-          4,
-          4,
+          5,
+          5,
           8
         ]
       }
@@ -338,68 +338,68 @@
       "sessions": 18,
       "joint": 0,
       "joint_rate": 0.0,
-      "hits": 0,
-      "abandoned": 4,
-      "correct": 120,
-      "abstentions": 22,
+      "hits": 12,
+      "abandoned": 2,
+      "correct": 112,
+      "abstentions": 32,
       "per_persona": {
         "sports_fan": {
           "scores": [
-            8,
             7,
-            8,
-            4,
+            6,
             7,
-            4
+            5,
+            6,
+            5
           ],
-          "distance": 1.3333333333333333,
-          "hits": 0,
+          "distance": 0.3333333333333333,
+          "hits": 4,
           "sessions": 6
         },
         "entertainment_fan": {
           "scores": [
-            7,
-            7,
-            7,
-            4,
-            7,
-            4
+            5,
+            6,
+            5,
+            5,
+            6,
+            5
           ],
-          "distance": 1,
-          "hits": 0,
+          "distance": 0,
+          "hits": 6,
           "sessions": 6
         },
         "current_affairs_fan": {
           "scores": [
-            7,
+            6,
             8,
-            7,
+            6,
             8,
             8,
             8
           ],
-          "distance": 1.6666666666666667,
-          "hits": 0,
+          "distance": 1.3333333333333333,
+          "hits": 2,
           "sessions": 6
         }
       },
       "per_puzzle_spread": [
-        1,
-        1,
-        1,
-        4,
-        1,
-        4
+        2,
+        2,
+        2,
+        3,
+        2,
+        3
       ],
-      "mean_spread": 2,
-      "max_spread": 4,
-      "distance": 1.3333333333333333,
+      "mean_spread": 2.3333333333333335,
+      "max_spread": 3,
+      "distance": 0.5555555555555556,
       "worst": 2,
-      "hit_rate": 0.0,
-      "give_up_rate": 0.2222222222222222,
-      "attempts": 142,
-      "accuracy": 0.8450704225352113,
-      "spread": 2
+      "hit_rate": 0.6666666666666666,
+      "give_up_rate": 0.1111111111111111,
+      "attempts": 144,
+      "accuracy": 0.7777777777777778,
+      "spread": 2.3333333333333335
     },
     "topics": 2.3333333333333335,
     "history": [
@@ -409,13 +409,13 @@
           "2026-12-14",
           "2026-12-15"
         ],
-        "board": 96,
-        "portfolio": "2808781108497cd2f8611c1f5984ec4ca7e0ad8f1a0a8bbc4b65f8e67d5617c6",
+        "board": 92,
+        "portfolio": "79a2a49a7f6ab865fa044827d70be01e7b377afb8825bb70663c7c9724a9c76f",
         "beats": 3,
         "scores": [
-          8,
           7,
-          7
+          5,
+          6
         ]
       },
       {
@@ -424,12 +424,12 @@
           "2026-12-15",
           "2026-12-14"
         ],
-        "board": 5,
-        "portfolio": "81f8a810e0dd7cb2a914f18734ac94498f95dc674e80680f1aee7f143516e6f9",
+        "board": 67,
+        "portfolio": "647709a5a5ebc4f3ede9439dd80fd5a40e499b4c22d73c90f963a923a01fbbbe",
         "beats": 2,
         "scores": [
-          7,
-          7,
+          6,
+          6,
           8
         ]
       },
@@ -439,13 +439,13 @@
           "2026-12-12",
           "2026-12-15"
         ],
-        "board": 96,
-        "portfolio": "2808781108497cd2f8611c1f5984ec4ca7e0ad8f1a0a8bbc4b65f8e67d5617c6",
+        "board": 92,
+        "portfolio": "79a2a49a7f6ab865fa044827d70be01e7b377afb8825bb70663c7c9724a9c76f",
         "beats": 3,
         "scores": [
-          8,
           7,
-          7
+          5,
+          6
         ]
       },
       {
@@ -454,12 +454,12 @@
           "2026-12-15",
           "2026-12-12"
         ],
-        "board": 66,
+        "board": 25,
         "portfolio": "5d78338fbeed6d7f52e0e019f5c07588bd6ac301c8bfbd9e7d84049f3cde54c1",
         "beats": 2,
         "scores": [
-          4,
-          4,
+          5,
+          5,
           8
         ]
       },
@@ -469,12 +469,12 @@
           "2026-12-12",
           "2026-12-14"
         ],
-        "board": 5,
-        "portfolio": "81f8a810e0dd7cb2a914f18734ac94498f95dc674e80680f1aee7f143516e6f9",
+        "board": 67,
+        "portfolio": "647709a5a5ebc4f3ede9439dd80fd5a40e499b4c22d73c90f963a923a01fbbbe",
         "beats": 2,
         "scores": [
-          7,
-          7,
+          6,
+          6,
           8
         ]
       },
@@ -484,12 +484,12 @@
           "2026-12-14",
           "2026-12-12"
         ],
-        "board": 66,
+        "board": 25,
         "portfolio": "5d78338fbeed6d7f52e0e019f5c07588bd6ac301c8bfbd9e7d84049f3cde54c1",
         "beats": 2,
         "scores": [
-          4,
-          4,
+          5,
+          5,
           8
         ]
       }
@@ -504,68 +504,68 @@
       "sessions": 18,
       "joint": 0,
       "joint_rate": 0.0,
-      "hits": 1,
-      "abandoned": 4,
-      "correct": 118,
-      "abstentions": 24,
+      "hits": 12,
+      "abandoned": 2,
+      "correct": 112,
+      "abstentions": 32,
       "per_persona": {
         "sports_fan": {
           "scores": [
             7,
+            6,
             7,
-            8,
-            4,
-            7,
-            4
+            5,
+            6,
+            5
           ],
-          "distance": 1.1666666666666667,
-          "hits": 0,
+          "distance": 0.3333333333333333,
+          "hits": 4,
           "sessions": 6
         },
         "entertainment_fan": {
           "scores": [
+            5,
             6,
-            7,
-            7,
-            4,
-            7,
-            4
+            5,
+            5,
+            6,
+            5
           ],
-          "distance": 0.8333333333333334,
-          "hits": 1,
+          "distance": 0,
+          "hits": 6,
           "sessions": 6
         },
         "current_affairs_fan": {
           "scores": [
-            7,
+            6,
             8,
-            7,
+            6,
             8,
             8,
             8
           ],
-          "distance": 1.6666666666666667,
-          "hits": 0,
+          "distance": 1.3333333333333333,
+          "hits": 2,
           "sessions": 6
         }
       },
       "per_puzzle_spread": [
-        1,
-        1,
-        1,
-        4,
-        1,
-        4
+        2,
+        2,
+        2,
+        3,
+        2,
+        3
       ],
-      "mean_spread": 2,
-      "max_spread": 4,
-      "distance": 1.2222222222222223,
+      "mean_spread": 2.3333333333333335,
+      "max_spread": 3,
+      "distance": 0.5555555555555556,
       "worst": 2,
-      "hit_rate": 0.05555555555555555,
-      "give_up_rate": 0.2222222222222222,
-      "attempts": 142,
-      "accuracy": 0.8309859154929577,
-      "spread": 2
+      "hit_rate": 0.6666666666666666,
+      "give_up_rate": 0.1111111111111111,
+      "attempts": 144,
+      "accuracy": 0.7777777777777778,
+      "spread": 2.3333333333333335
     },
     "topics": 2.3333333333333335,
     "history": [
@@ -575,13 +575,13 @@
           "2026-12-14",
           "2026-12-15"
         ],
-        "board": 94,
-        "portfolio": "2808781108497cd2f8611c1f5984ec4ca7e0ad8f1a0a8bbc4b65f8e67d5617c6",
+        "board": 92,
+        "portfolio": "79a2a49a7f6ab865fa044827d70be01e7b377afb8825bb70663c7c9724a9c76f",
         "beats": 3,
         "scores": [
           7,
-          6,
-          7
+          5,
+          6
         ]
       },
       {
@@ -590,12 +590,12 @@
           "2026-12-15",
           "2026-12-14"
         ],
-        "board": 5,
-        "portfolio": "81f8a810e0dd7cb2a914f18734ac94498f95dc674e80680f1aee7f143516e6f9",
+        "board": 67,
+        "portfolio": "647709a5a5ebc4f3ede9439dd80fd5a40e499b4c22d73c90f963a923a01fbbbe",
         "beats": 2,
         "scores": [
-          7,
-          7,
+          6,
+          6,
           8
         ]
       },
@@ -605,13 +605,13 @@
           "2026-12-12",
           "2026-12-15"
         ],
-        "board": 96,
-        "portfolio": "2808781108497cd2f8611c1f5984ec4ca7e0ad8f1a0a8bbc4b65f8e67d5617c6",
+        "board": 92,
+        "portfolio": "79a2a49a7f6ab865fa044827d70be01e7b377afb8825bb70663c7c9724a9c76f",
         "beats": 3,
         "scores": [
-          8,
           7,
-          7
+          5,
+          6
         ]
       },
       {
@@ -620,12 +620,12 @@
           "2026-12-15",
           "2026-12-12"
         ],
-        "board": 66,
+        "board": 25,
         "portfolio": "5d78338fbeed6d7f52e0e019f5c07588bd6ac301c8bfbd9e7d84049f3cde54c1",
         "beats": 2,
         "scores": [
-          4,
-          4,
+          5,
+          5,
           8
         ]
       },
@@ -635,12 +635,12 @@
           "2026-12-12",
           "2026-12-14"
         ],
-        "board": 5,
-        "portfolio": "81f8a810e0dd7cb2a914f18734ac94498f95dc674e80680f1aee7f143516e6f9",
+        "board": 67,
+        "portfolio": "647709a5a5ebc4f3ede9439dd80fd5a40e499b4c22d73c90f963a923a01fbbbe",
         "beats": 2,
         "scores": [
-          7,
-          7,
+          6,
+          6,
           8
         ]
       },
@@ -650,12 +650,12 @@
           "2026-12-14",
           "2026-12-12"
         ],
-        "board": 66,
+        "board": 25,
         "portfolio": "5d78338fbeed6d7f52e0e019f5c07588bd6ac301c8bfbd9e7d84049f3cde54c1",
         "beats": 2,
         "scores": [
-          4,
-          4,
+          5,
+          5,
           8
         ]
       }
@@ -670,70 +670,70 @@
       "sessions": 18,
       "joint": 0,
       "joint_rate": 0.0,
-      "hits": 2,
+      "hits": 12,
       "abandoned": 2,
-      "correct": 124,
-      "abstentions": 19,
+      "correct": 112,
+      "abstentions": 32,
       "per_persona": {
         "sports_fan": {
           "scores": [
-            8,
             7,
-            8,
             6,
             7,
-            4
+            5,
+            6,
+            5
           ],
-          "distance": 1.1666666666666667,
-          "hits": 1,
+          "distance": 0.3333333333333333,
+          "hits": 4,
           "sessions": 6
         },
         "entertainment_fan": {
           "scores": [
-            7,
-            7,
-            7,
+            5,
             6,
-            7,
-            4
+            5,
+            5,
+            6,
+            5
           ],
-          "distance": 0.8333333333333334,
-          "hits": 1,
+          "distance": 0,
+          "hits": 6,
           "sessions": 6
         },
         "current_affairs_fan": {
           "scores": [
-            7,
+            6,
             8,
-            7,
+            6,
             8,
             8,
             8
           ],
-          "distance": 1.6666666666666667,
-          "hits": 0,
+          "distance": 1.3333333333333333,
+          "hits": 2,
           "sessions": 6
         }
       },
       "per_puzzle_spread": [
-        1,
-        1,
-        1,
         2,
-        1,
-        4
+        2,
+        2,
+        3,
+        2,
+        3
       ],
-      "mean_spread": 1.6666666666666667,
-      "max_spread": 4,
-      "distance": 1.2222222222222223,
+      "mean_spread": 2.3333333333333335,
+      "max_spread": 3,
+      "distance": 0.5555555555555556,
       "worst": 2,
-      "hit_rate": 0.1111111111111111,
+      "hit_rate": 0.6666666666666666,
       "give_up_rate": 0.1111111111111111,
-      "attempts": 143,
-      "accuracy": 0.8671328671328671,
-      "spread": 1.6666666666666667
+      "attempts": 144,
+      "accuracy": 0.7777777777777778,
+      "spread": 2.3333333333333335
     },
-    "topics": 2.5,
+    "topics": 2.3333333333333335,
     "history": [
       {
         "order": [
@@ -741,13 +741,13 @@
           "2026-12-14",
           "2026-12-15"
         ],
-        "board": 96,
-        "portfolio": "2808781108497cd2f8611c1f5984ec4ca7e0ad8f1a0a8bbc4b65f8e67d5617c6",
+        "board": 92,
+        "portfolio": "79a2a49a7f6ab865fa044827d70be01e7b377afb8825bb70663c7c9724a9c76f",
         "beats": 3,
         "scores": [
-          8,
           7,
-          7
+          5,
+          6
         ]
       },
       {
@@ -756,12 +756,12 @@
           "2026-12-15",
           "2026-12-14"
         ],
-        "board": 5,
-        "portfolio": "81f8a810e0dd7cb2a914f18734ac94498f95dc674e80680f1aee7f143516e6f9",
+        "board": 67,
+        "portfolio": "647709a5a5ebc4f3ede9439dd80fd5a40e499b4c22d73c90f963a923a01fbbbe",
         "beats": 2,
         "scores": [
-          7,
-          7,
+          6,
+          6,
           8
         ]
       },
@@ -771,13 +771,13 @@
           "2026-12-12",
           "2026-12-15"
         ],
-        "board": 96,
-        "portfolio": "2808781108497cd2f8611c1f5984ec4ca7e0ad8f1a0a8bbc4b65f8e67d5617c6",
+        "board": 92,
+        "portfolio": "79a2a49a7f6ab865fa044827d70be01e7b377afb8825bb70663c7c9724a9c76f",
         "beats": 3,
         "scores": [
-          8,
           7,
-          7
+          5,
+          6
         ]
       },
       {
@@ -786,12 +786,12 @@
           "2026-12-15",
           "2026-12-12"
         ],
-        "board": 5,
+        "board": 25,
         "portfolio": "5d78338fbeed6d7f52e0e019f5c07588bd6ac301c8bfbd9e7d84049f3cde54c1",
-        "beats": 3,
+        "beats": 2,
         "scores": [
-          6,
-          6,
+          5,
+          5,
           8
         ]
       },
@@ -801,12 +801,12 @@
           "2026-12-12",
           "2026-12-14"
         ],
-        "board": 5,
-        "portfolio": "81f8a810e0dd7cb2a914f18734ac94498f95dc674e80680f1aee7f143516e6f9",
+        "board": 67,
+        "portfolio": "647709a5a5ebc4f3ede9439dd80fd5a40e499b4c22d73c90f963a923a01fbbbe",
         "beats": 2,
         "scores": [
-          7,
-          7,
+          6,
+          6,
           8
         ]
       },
@@ -816,12 +816,12 @@
           "2026-12-14",
           "2026-12-12"
         ],
-        "board": 66,
+        "board": 25,
         "portfolio": "5d78338fbeed6d7f52e0e019f5c07588bd6ac301c8bfbd9e7d84049f3cde54c1",
         "beats": 2,
         "scores": [
-          4,
-          4,
+          5,
+          5,
           8
         ]
       }
@@ -836,68 +836,68 @@
       "sessions": 18,
       "joint": 0,
       "joint_rate": 0.0,
-      "hits": 2,
-      "abandoned": 4,
-      "correct": 118,
-      "abstentions": 24,
+      "hits": 12,
+      "abandoned": 2,
+      "correct": 112,
+      "abstentions": 32,
       "per_persona": {
         "sports_fan": {
           "scores": [
-            8,
             7,
-            8,
-            4,
+            6,
             7,
-            4
+            5,
+            6,
+            5
           ],
-          "distance": 1.3333333333333333,
-          "hits": 0,
+          "distance": 0.3333333333333333,
+          "hits": 4,
           "sessions": 6
         },
         "entertainment_fan": {
           "scores": [
+            5,
             6,
-            7,
-            7,
-            4,
-            7,
-            4
+            5,
+            5,
+            6,
+            5
           ],
-          "distance": 0.8333333333333334,
-          "hits": 1,
+          "distance": 0,
+          "hits": 6,
           "sessions": 6
         },
         "current_affairs_fan": {
           "scores": [
             6,
             8,
-            7,
+            6,
             8,
             8,
             8
           ],
-          "distance": 1.5,
-          "hits": 1,
+          "distance": 1.3333333333333333,
+          "hits": 2,
           "sessions": 6
         }
       },
       "per_puzzle_spread": [
         2,
-        1,
-        1,
-        4,
-        1,
-        4
+        2,
+        2,
+        3,
+        2,
+        3
       ],
-      "mean_spread": 2.1666666666666665,
-      "max_spread": 4,
-      "distance": 1.2222222222222223,
+      "mean_spread": 2.3333333333333335,
+      "max_spread": 3,
+      "distance": 0.5555555555555556,
       "worst": 2,
-      "hit_rate": 0.1111111111111111,
-      "give_up_rate": 0.2222222222222222,
-      "attempts": 142,
-      "accuracy": 0.8309859154929577,
-      "spread": 2.1666666666666665
+      "hit_rate": 0.6666666666666666,
+      "give_up_rate": 0.1111111111111111,
+      "attempts": 144,
+      "accuracy": 0.7777777777777778,
+      "spread": 2.3333333333333335
     },
     "topics": 2.3333333333333335,
     "history": [
@@ -907,12 +907,12 @@
           "2026-12-14",
           "2026-12-15"
         ],
-        "board": 2,
-        "portfolio": "2808781108497cd2f8611c1f5984ec4ca7e0ad8f1a0a8bbc4b65f8e67d5617c6",
+        "board": 92,
+        "portfolio": "79a2a49a7f6ab865fa044827d70be01e7b377afb8825bb70663c7c9724a9c76f",
         "beats": 3,
         "scores": [
-          8,
-          6,
+          7,
+          5,
           6
         ]
       },
@@ -922,12 +922,12 @@
           "2026-12-15",
           "2026-12-14"
         ],
-        "board": 5,
-        "portfolio": "81f8a810e0dd7cb2a914f18734ac94498f95dc674e80680f1aee7f143516e6f9",
+        "board": 67,
+        "portfolio": "647709a5a5ebc4f3ede9439dd80fd5a40e499b4c22d73c90f963a923a01fbbbe",
         "beats": 2,
         "scores": [
-          7,
-          7,
+          6,
+          6,
           8
         ]
       },
@@ -937,13 +937,13 @@
           "2026-12-12",
           "2026-12-15"
         ],
-        "board": 96,
-        "portfolio": "2808781108497cd2f8611c1f5984ec4ca7e0ad8f1a0a8bbc4b65f8e67d5617c6",
+        "board": 92,
+        "portfolio": "79a2a49a7f6ab865fa044827d70be01e7b377afb8825bb70663c7c9724a9c76f",
         "beats": 3,
         "scores": [
-          8,
           7,
-          7
+          5,
+          6
         ]
       },
       {
@@ -952,12 +952,12 @@
           "2026-12-15",
           "2026-12-12"
         ],
-        "board": 66,
+        "board": 46,
         "portfolio": "5d78338fbeed6d7f52e0e019f5c07588bd6ac301c8bfbd9e7d84049f3cde54c1",
         "beats": 2,
         "scores": [
-          4,
-          4,
+          5,
+          5,
           8
         ]
       },
@@ -967,12 +967,12 @@
           "2026-12-12",
           "2026-12-14"
         ],
-        "board": 5,
-        "portfolio": "81f8a810e0dd7cb2a914f18734ac94498f95dc674e80680f1aee7f143516e6f9",
+        "board": 67,
+        "portfolio": "647709a5a5ebc4f3ede9439dd80fd5a40e499b4c22d73c90f963a923a01fbbbe",
         "beats": 2,
         "scores": [
-          7,
-          7,
+          6,
+          6,
           8
         ]
       },
@@ -982,12 +982,12 @@
           "2026-12-14",
           "2026-12-12"
         ],
-        "board": 66,
+        "board": 25,
         "portfolio": "5d78338fbeed6d7f52e0e019f5c07588bd6ac301c8bfbd9e7d84049f3cde54c1",
         "beats": 2,
         "scores": [
-          4,
-          4,
+          5,
+          5,
           8
         ]
       }

@@ -83,7 +83,10 @@ def classify(title: str, sections: list[int], body: str = "") -> str:
     for beat, pattern in RULES.items():
         count = len(set(pattern.findall(lead.lower())))
         context = len(set(pattern.findall(body[:500].lower())))
-        scores[beat] += (5 + min(2, count - 1) if count else 0) + min(2, context)
+        # A secondary activity in the body cannot by itself grant full access.
+        # A title or publisher beat must first establish the story's main subject.
+        if count or scores[beat]:
+            scores[beat] += (5 + min(2, count - 1) if count else 0) + min(2, context)
     if (
         scores[OTHER] >= 5
         and scores[NEWS] >= 5

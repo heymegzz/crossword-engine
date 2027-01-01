@@ -236,6 +236,12 @@ ROME SHARJAH SHIMLA THANE TORONTO VADODARA VARANASI VIENNA""".split()
 
 def complete(s: str) -> bool:
     if re.search(
+        r"^(?:Next|Subsequently|Thereafter|Later|Meanwhile|Secondly|Finally|Then|Previously|There|Earlier|In response|In this regard|Speaking on the occasion)\b",
+        s,
+        re.IGNORECASE,
+    ):
+        return False
+    if re.search(
         r"(?:^|\s)[A-Z]\.?$|^(?:The (?:couple|duo|pair|two|official|group)|They|He|She|It|Both|These|Those|This|His|Her|Their)\b|\b(?:Inaugural|Opening|Final) of .+ (?:are|were)\b|\bwhose (?:Assembly|Government|Governor|President|Minister|Parliament|Council|team) to\b|\b(?:Minister|PM|CM|President|VP) ___ (?:says|said|tells|asks)\b|\b(?:BJP|Congress|INC)- ___|\b(?:in|at) ___ and (?:Kashmir|Herzegovina|Tobago)\b",
         s,
     ):
