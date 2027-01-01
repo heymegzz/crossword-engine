@@ -25,7 +25,7 @@ Primary comparison is mean distance over nine reader sessions per arm. Report su
 
 ## Development evidence and design choice
 
-All six orderings of the same three days trained on the first two and scored the third. This yields 18 plays, six evaluations but just three distinct news samples per condition. Each comparison used the same three corpora, portfolio, player and seed. Only the named factor changed. The topic ablation removes the ranking term, leaving search diversity intact. [Exact decisions, inputs and scores](diagnostics/sensitivity.json).
+For the original freeze, all six orderings of the same three days trained on the first two and scored the third. This yields 18 plays, six evaluations but just three distinct news samples per condition. Each comparison used the same three corpora, portfolio, player and seed. Only the named factor changed. The topic ablation removes the ranking term, leaving search diversity intact. [Original comparison](https://github.com/heymegzz/crossword-engine/blob/571e1237ce08f5ed5643e93e1d57de23633380a0/docs/diagnostics/sensitivity.json) · [Corrected comparison](diagnostics/sensitivity.json) · [Revision record](revisions.md).
 
 |Variant|Mean distance|In band /18|Shared /6|Mean topics|
 |---|---:|---:|---:|---:|

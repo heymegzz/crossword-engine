@@ -2,7 +2,16 @@ from collections import Counter
 from dataclasses import replace
 from unittest import TestCase
 
-from crossword.content import extract, hint, leak, proposals, prove, safe, split_story
+from crossword.content import (
+    complete,
+    extract,
+    hint,
+    leak,
+    proposals,
+    prove,
+    safe,
+    split_story,
+)
 from crossword.news import BASE, NEWS, Article
 
 
@@ -24,6 +33,24 @@ class Editorial(TestCase):
                 "administration",
                 "relationship",
                 "State whose CM Jane Smith reviewed transport policy",
+            ),
+            proposals("Example" + tail, "State", "", tail),
+        )
+
+    def test_context_and_tense(self):
+        self.assertNotEqual(
+            hint("SERIES", "The team swept the ODI series in June"), "On screen"
+        )
+        self.assertFalse(complete("The couple also attended the ceremony"))
+        self.assertFalse(
+            complete("City where Inaugural of Winter Games are set to take place")
+        )
+        tail = " Assembly to hold an emergency session in March"
+        self.assertIn(
+            (
+                "agenda",
+                "relationship",
+                "State whose Assembly is due to hold an emergency session in March",
             ),
             proposals("Example" + tail, "State", "", tail),
         )

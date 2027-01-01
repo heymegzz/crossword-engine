@@ -223,10 +223,23 @@ LONDON LUCKNOW LUDHIANA MARGAO MELBOURNE MIAMI NAGPUR NASHIK PANAJI PATNA PRAGUE
 ROME SHARJAH SHIMLA THANE TORONTO VADODARA VARANASI VIENNA""".split()
     ):
         return "City"
-    return HINT.get(word, "")
+    # Polysemous categories need affirmative context for this reading.
+    label = HINT.get(word, "")
+    if label == "On screen" and not re.search(
+        r"\b(?:films?|screenings?|television|streaming|movies?|cinema|director|actors?|actress|episodes?|Netflix|series premiere)\b",
+        line,
+        re.IGNORECASE,
+    ):
+        return ""
+    return label
 
 
 def complete(s: str) -> bool:
+    if re.search(
+        r"(?:^|\s)[A-Z]\.?$|^(?:The (?:couple|duo|pair|two|official|group)|They|He|She|It|Both|These|Those|This|His|Her|Their)\b|\b(?:Inaugural|Opening|Final) of .+ (?:are|were)\b|\bwhose (?:Assembly|Government|Governor|President|Minister|Parliament|Council|team) to\b|\b(?:Minister|PM|CM|President|VP) ___ (?:says|said|tells|asks)\b|\b(?:BJP|Congress|INC)- ___|\b(?:in|at) ___ and (?:Kashmir|Herzegovina|Tobago)\b",
+        s,
+    ):
+        return False
     if re.search(
         r"\b(?:will|would|to) (?:take|set|be|lead|carry|host|go|launch|begin|hold|start|announce|finalise|provide|seek|face|discuss|mark|inaugurate|attend|give|join|receive)$|(?:^|\s)(?:___|Mr|Dr|PM|CM)? (?:says|said|saying) (?:he|she|they|there|it)|(?:^| )\d+\s+department$|(?:is|are|was|were) going to$|\b(?:likely to|to address|is set to)$",
         s,
@@ -802,6 +815,25 @@ def proposals(
         )
     ):
         ideas.append(("planned", "event", entity + " set" + after))
+    # Preserve headline modality for a planned action. Require a named
+    # role as the grammatical subject, and retain the entire predicate.
+    if (
+        entity in {"Country", "State", "City"}
+        and not before
+        and (
+            plan := re.fullmatch(
+                r" (Assembly|Government|Governor|President|Parliament|Council|Cabinet) to (hold|host|attend|open|review|meet|visit|chair|launch|present|consider|introduce) (.{4,62})",
+                after,
+            )
+        )
+    ):
+        ideas = [
+            (
+                "agenda",
+                "relationship",
+                f"{entity} whose {plan[1]} is due to {plan[2]} {plan[3]}",
+            )
+        ]
     if ideas:
         return ideas[:1]
     if not after and len(before.split()) < 3:

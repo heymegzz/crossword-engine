@@ -28,7 +28,7 @@ def metadata(url: str) -> dict:
         BASE
         + "wp-json/wp/v2/posts?slug="
         + slug
-        + "&_fields=date,date_gmt,modified,modified_gmt,title,link,categories,content"
+        + "&_fields=id,date,date_gmt,modified,modified_gmt,title,link,categories,content"
     )
     for n in range(3):
         time.sleep(0.85 + 2 * n)
