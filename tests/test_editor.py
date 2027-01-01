@@ -2,7 +2,7 @@ from collections import Counter
 from dataclasses import replace
 from unittest import TestCase
 
-from crossword.content import extract, hint, leak, prove, safe, split_story
+from crossword.content import extract, hint, leak, proposals, prove, safe, split_story
 from crossword.news import BASE, NEWS, Article
 
 
@@ -17,6 +17,17 @@ def item(title, detail="", n=0):
 
 
 class Editorial(TestCase):
+    def test_administration_review(self):
+        tail = " CM Jane Smith reviews transport policy"
+        self.assertIn(
+            (
+                "administration",
+                "relationship",
+                "State whose CM Jane Smith reviewed transport policy",
+            ),
+            proposals("Example" + tail, "State", "", tail),
+        )
+
     def test_initials(self):
         t = "Dr. D. Rao and K. M. Roy beat U.S. opponents by 3.5 points at 9 a.m. in London. Japan won the title."
         self.assertEqual(

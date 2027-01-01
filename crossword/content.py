@@ -321,7 +321,7 @@ WILDLIFE WIN WINNER WINNERS WINTER WOMAN WOMEN WORK WORLD YATRA YEAR YOUNG YOUTH
 )
 PAST = dict(
     s.split(":")
-    for s in """host:hosted hosts:hosted hosted:hosted inaugurates:inaugurated opens:opened
+    for s in """host:hosted hosts:hosted hosted:hosted inaugurates:inaugurated reviews:reviewed opens:opened
 opened:opened chairs:chaired wins:won won:won launches:launched launched:launched
 concludes:concluded begins:began visits:visited visited:visited signs:signed
 holds:held defeats:defeated defeated:defeated beats:beat issues:issued
@@ -671,6 +671,7 @@ def proposals(
                 after,
             )
         )
+        and m[2] in PAST
         and not re.search(r"[,;:]|\b(?:and|or|at|in|from|by|the)\b", m[1])
     ):
         role = after[1:].split(m[1])[0].strip()
@@ -706,7 +707,7 @@ def proposals(
             clue = re.sub("\\b(Games|Championships) is\\b", "\\1 are", clue)
         if clue.startswith(("Country whose", "State whose", "City whose")) and (
             not re.search(
-                "\\b(?:is|are|has|have|was|were|had|will|won|rose|fell|begins?|ends?|wins?|sends?|hosts?|lands?|rises?|falls?|leads?|falls?|gets?|receives?|extends?|starts?|surpass\\w*|adds?|gains?|reaches|climb\\w*|cross\\w*|signs?|inaugurates?|visits?|attends?|conducts?|exports?|records?|captur\\w*|retains?|qualif\\w+|dominate\\w*|defeat\\w*|secure\\w*|launch\\w*|backs?|becomes?|opens?|faces?|meets?|dips?|goes|saw|drop\\w*|reduce\\w*|approves?|clears?|propose\\w*|observes?|hit|played|reclaim\\w*|boost\\w*|clinches|decides?|returns?|grew|grew|lifts?|reached|played|clinched|expands?)\\b",
+                "\\b(?:reviewed|is|are|has|have|was|were|had|will|won|rose|fell|begins?|ends?|wins?|sends?|hosts?|lands?|rises?|falls?|leads?|falls?|gets?|receives?|extends?|starts?|surpass\\w*|adds?|gains?|reaches|climb\\w*|cross\\w*|signs?|inaugurates?|visits?|attends?|conducts?|exports?|records?|captur\\w*|retains?|qualif\\w+|dominate\\w*|defeat\\w*|secure\\w*|launch\\w*|backs?|becomes?|opens?|faces?|meets?|dips?|goes|saw|drop\\w*|reduce\\w*|approves?|clears?|propose\\w*|observes?|hit|played|reclaim\\w*|boost\\w*|clinches|decides?|returns?|grew|grew|lifts?|reached|played|clinched|expands?)\\b",
                 clue,
                 re.IGNORECASE,
             )
