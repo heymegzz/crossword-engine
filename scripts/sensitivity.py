@@ -12,7 +12,7 @@ from crossword.policy import metrics, select, update
 
 def compare() -> dict:
     editions = {day: prepare(day) for day in DEV}
-    scenarios: dict[str,dict] = {
+    scenarios: dict[str, dict] = {
         "no_max": {"WORST_WEIGHT": 0.0},
         "moderate": {"WORST_WEIGHT": 0.2},
         "reference": {},

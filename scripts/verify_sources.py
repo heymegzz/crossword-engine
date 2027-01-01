@@ -5,14 +5,17 @@ import re
 import ssl
 import time
 from argparse import ArgumentParser
+from collections import Counter
 from datetime import UTC, datetime
+from datetime import datetime as Clock
 from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.request import urlopen
 
 import certifi
 
-from crossword.experiment import dump
+from crossword.content import candidates, prove
+from crossword.experiment import dump, signature
 from crossword.news import BASE, IST, parse
 from crossword.publish import load
 
@@ -27,20 +30,43 @@ def metadata(url: str) -> dict:
         + slug
         + "&_fields=date,date_gmt,modified,modified_gmt,title,link,categories,content"
     )
-    time.sleep(0.85)
-    with urlopen(
-        path, context=ssl.create_default_context(cafile=certifi.where()), timeout=18
-    ) as reply:
-        posts = json.loads(reply.read(2_000_000))
-        posts = [post for post in posts if post.get("link") == url]
-        if len(posts) != 1:
-            raise ValueError("Article no longer resolves uniquely")
-        return posts[0]
+    for n in range(3):
+        time.sleep(0.85 + 2 * n)
+        try:
+            with urlopen(
+                path,
+                context=ssl.create_default_context(cafile=certifi.where()),
+                timeout=16,
+            ) as response:
+                if not response.geturl().startswith(BASE):
+                    raise ValueError("Non-publisher redirect")
+                data = response.read(2_000_001)
+                if len(data) > 2_000_000:
+                    raise ValueError("Metadata exceeds size limit")
+                posts = [a for a in json.loads(data) if a.get("link") == url]
+                if len(posts) != 1:
+                    raise ValueError("Missing or ambiguous dispatch")
+                return posts[0]
+        except OSError as err:
+            if n == 2 or getattr(err, "code", 500) < 500:
+                raise
+    raise RuntimeError("Publisher unavailable")
 
 
 def audit_sources(files: list[Path], dest: Path) -> None:
     records = []
     seen = {}
+    if dest.exists():
+        prev = load(dest)
+        if prev and all(row["verified"] for row in prev):
+            raise FileExistsError(
+                "Preserve the verified audit. Pick a new destination."
+            )
+        from uuid import uuid4
+
+        dest.rename(dest.with_name(f"partial-{uuid4()}.json"))
+    if not files:
+        raise ValueError("Expected puzzles")
     for file in files:
         p = load(file)
         for w in p["words"]:
@@ -55,18 +81,49 @@ def audit_sources(files: list[Path], dest: Path) -> None:
                     .replace(tzinfo=UTC)
                     .astimezone(IST)
                 )
-                if item.source() != w["source"]:
-                    raise ValueError("Source changed")
-                if w["answer"] not in re.findall(
-                    "[A-Z]+", (item.title + " " + item.body).upper()
+                if item.source() != w["source"] or item.topic != w["topic"]:
+                    raise ValueError("Source or access changed")
+                matches = [
+                    c
+                    for c in candidates(item, Counter())
+                    if c.answer == w["answer"] and c.clue == w["clue"]
+                ]
+                if not matches or not all(prove(c) for c in matches):
+                    raise ValueError("Evidence relation no longer reproducible")
+                index = int(p["puzzle_id"].rsplit("-", 1)[1])
+                manifest = file.parent / f"manifest-{index}.json"
+                if not manifest.exists():
+                    prefix = (
+                        "training"
+                        if p["puzzle_id"].startswith("round")
+                        else "final"
+                        if p["puzzle_id"].startswith("final")
+                        else "demo"
+                    )
+                    manifest = Path("docs/data/provenance") / prefix / manifest.name
+                record_in_corpus = next(
+                    (r for r in load(manifest)["sources"] if r["url"] == url), None
+                )
+                expected = signature([item.title, item.body])
+                if (
+                    not record_in_corpus
+                    or record_in_corpus.get("content_hash") != expected
+                    or record_in_corpus["published"] != item.posted
+                    or record_in_corpus["modified"] != item.modified
+                    or item.identity != record_in_corpus["publisher_id"]
                 ):
-                    raise ValueError("Evidence changed")
+                    raise ValueError("Archived evidence changed since receipt")
                 record = {
                     "url": url,
                     "published": item.posted,
                     "modified": change.isoformat(),
                     "later_day_edit": change.date().isoformat() != item.day,
+                    "checked": Clock.now(IST).isoformat(),
                     "verified": True,
+                    "source_id": item.identity,
+                    "content_hash": expected,
+                    "matched_spans": [c.evidence()["span_hash"] for c in matches],
+                    "relationship_verified": True,
                 }
             except (OSError, ValueError, KeyError) as err:
                 record = {"url": url, "error": str(err), "verified": False}

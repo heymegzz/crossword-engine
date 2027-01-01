@@ -34,7 +34,11 @@ def replay(
     events = []
     known: set[tuple[int, int]] = set()
     cells = {c.key: c.cells for c in public_clues(p)}
+    if not isinstance(attempts, list):
+        raise TypeError("Attempts must be ordered")
     for index, a in enumerate(attempts):
+        if not isinstance(a.get("guess"), str) or set(a) != {"word", "guess"}:
+            raise ValueError("Missing attempt fields")
         key = a["word"]
         if streak >= LIMIT[persona] or key in done or key not in words:
             raise ValueError("Illegal attempt")

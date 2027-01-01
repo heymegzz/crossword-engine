@@ -101,6 +101,8 @@ def request(day: str, page: int = 1, *, official: bool = False) -> tuple[bytes, 
                 timeout=16,
                 context=ssl.create_default_context(cafile=certifi.where()),
             ) as response:
+                if not response.geturl().startswith(BASE):
+                    raise ValueError("Unexpected redirect")
                 raw = response.read(4_000_001)
                 if len(raw) > 4_000_000:
                     raise ValueError("Oversized response")
