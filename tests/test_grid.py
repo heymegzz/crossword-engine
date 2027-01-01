@@ -6,13 +6,15 @@ from crossword.news import TOPICS, Article
 
 
 def fixture():
-    return [
+    # Repeated identical masked headlines now fail the ambiguity check. A distinct,
+    # public event number gives each synthetic dispatch its own retrieval cue.
+    batch = [
         Article(
             f"https://example.org/{i}",
-            f"{name} reports tourism boom as trade expands",
+            f"{name} reports tourism boom as trade expands by {i + 3}%",
             "2026-03-10T09:00:00+05:30",
             TOPICS[i % 4],
-            f"Flights to {name} attract visitors in London. Local officials presented findings in Paris.",
+            f"Flights to {name} attract visitors on route {i + 20}. Local officials presented findings in Paris.",
         )
         for i, name in enumerate(
             [
@@ -39,6 +41,18 @@ def fixture():
                 "London",
                 "Tokyo",
             ]
+        )
+    ]
+
+    from dataclasses import replace
+
+    return [
+        replace(
+            item,
+            body=f"The tourism board of {neighbour.title.split()[0]} approved an expansion in {item.title.split()[0]} with {i + 10} hotels.",
+        )
+        for i, (item, neighbour) in enumerate(
+            zip(batch, batch[5:] + batch[:5], strict=True)
         )
     ]
 

@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import Any
 from uuid import uuid4
 
-from .content import extract
+from .content import extract, prove
 from .grid import Layout, Puzzle, portfolio, validate
 from .news import IST, Article, edition
 from .policy import PRIOR, State, metrics, rank, select, update
@@ -104,7 +104,8 @@ def verify(p: Puzzle, items: list[Article], layout: Layout) -> None:
         pair = layout.pairs[w["id"]]
         article = records[w["source"]["url"]]
         if (
-            pair.article != article
+            not prove(pair)
+            or pair.article != article
             or w["source"] != article.source()
             or pair.answer != w["answer"]
             or pair.clue != w["clue"]

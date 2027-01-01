@@ -16,3 +16,6 @@ packages = ["crossword","scripts"]
 
 [tool.mypy]
 check_untyped_defs = true
+
+[tool.ruff.lint]
+ignore = ["SIM905"]  # Readable multiline vocabularies

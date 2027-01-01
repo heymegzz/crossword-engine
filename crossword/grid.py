@@ -29,6 +29,8 @@ class Slot:
 
 
 def place(board: Board, slot: Slot) -> Board | None:
+    if slot.direction not in STEPS or not re.fullmatch("[A-Z]{3,9}", slot.answer):
+        return None
     dr, dc = STEPS[slot.direction]
     cells = slot.cells()
     if (slot.row - dr, slot.col - dc) in board or (
@@ -103,10 +105,18 @@ def scan(grid: list[str]) -> dict[str, Slot]:
 
 def validate(p: Puzzle) -> None:
     day = date.fromisoformat(p["news_date"]).isoformat()
+    if (
+        not p["puzzle_id"]
+        or day != p["news_date"]
+        or len({w["source"]["url"] for w in p["words"]}) != 8
+    ):
+        raise ValueError("Invalid puzzle identity or repeated source")
     runs = scan(p["grid"])
     if len(p["words"]) != 8 or set(runs) != {w["id"] for w in p["words"]}:
         raise ValueError("Invalid IDs")
     for w in p["words"]:
+        if any(type(w[k]) is not int or not 1 <= w[k] <= 9 for k in ("row", "col")):
+            raise ValueError("Invalid coordinates")
         src = w["source"]
         if runs[w["id"]] != Slot(
             w["row"] - 1, w["col"] - 1, w["direction"], w["answer"]
@@ -159,7 +169,17 @@ class Layout:
         return p
 
 
-def portfolio(pool: list[Pair], seed: int = 73, limit: int = 100) -> list[Layout]:
+def portfolio(
+    pool: list[Pair], seed: int = 73, limit: int = 100, stats: dict | None = None
+) -> list[Layout]:
+    if stats is not None:
+        stats.update(
+            candidate_pairs=len(pool),
+            sources=len({p.article.url for p in pool}),
+            answers=len({p.answer for p in pool}),
+        )
+    if not 1 <= limit <= 500:
+        raise ValueError("Board budget out of bounds")
     by_letter: dict[str, list[tuple[Pair, int]]] = defaultdict(list)
     for pair in pool:
         for i, l in enumerate(pair.answer):
@@ -170,10 +190,14 @@ def portfolio(pool: list[Pair], seed: int = 73, limit: int = 100) -> list[Layout
     layouts: list[Layout] = []
     seen: set[tuple[str, ...]] = set()
 
+    reasons: dict[str, int] = defaultdict(int)
+    visible = {pair.clue: folded(pair.clue) for pair in pool}
+
     def extend(board: Board, chosen: list[Pair], budget: list[int]) -> bool:
         if len(chosen) == 8:
             grid = ["".join(board.get((r, c), "#") for c in range(9)) for r in range(9)]
             if tuple(grid) in seen:
+                reasons["duplicate grid"] += 1
                 return False
             slots = scan(grid)
             lookup = {p.answer: p for p in chosen}
@@ -185,6 +209,8 @@ def portfolio(pool: list[Pair], seed: int = 73, limit: int = 100) -> list[Layout
         answers = {p.answer for p in chosen}
         sources = {p.article.url for p in chosen}
         topics = {p.article.topic for p in chosen}
+        styles = {p.style for p in chosen}
+        cues = [visible[p.clue] for p in chosen]
         pivots = list(board)
         rng.shuffle(pivots)
         options: list[tuple[float, Pair, Board]] = []
@@ -199,14 +225,23 @@ def portfolio(pool: list[Pair], seed: int = 73, limit: int = 100) -> list[Layout
             for pair, i in rng.sample(candidates, min(70, len(candidates))):
                 if pair.answer in answers or pair.article.url in sources:
                     continue
+                if any(pair.answer in c for c in cues) or any(
+                    ans in visible[pair.clue] for ans in answers
+                ):
+                    reasons["clue reveals another entry"] += 1
+                    continue
                 trial = place(
                     board, Slot(r - i * dr, c - i * dc, direction, pair.answer)
                 )
+                if trial is None:
+                    reasons["illegal geometry"] += 1
                 if trial is not None:
                     extra = len(pair.answer) + len(board) - len(trial) - 1
                     score = (
                         pair.quality
-                        + 1.6 * (pair.article.topic not in topics)
+                        + 1.7 * (pair.article.topic not in topics)
+                        + 1.1 * (pair.style not in styles)
+                        + 0.55 * (pair.style != "blank")
                         + extra
                         + 2.3 * rng.random()
                     )
@@ -223,7 +258,7 @@ def portfolio(pool: list[Pair], seed: int = 73, limit: int = 100) -> list[Layout
                 return True
         return False
 
-    for _ in range(limit * 3):
+    for _ in range(limit * 4):
         root = rng.choice(pool[: min(240, len(pool))])
         start = place(
             {},
@@ -232,11 +267,15 @@ def portfolio(pool: list[Pair], seed: int = 73, limit: int = 100) -> list[Layout
             ),
         )
         if start:
-            extend(start, [root], [48])
+            extend(start, [root], [65])
         if len(layouts) >= limit:
             break
+    if stats is not None:
+        stats.update(
+            accepted_boards=len(layouts), rejects=dict(reasons), requested=limit
+        )
     if not layouts:
         raise ValueError(
-            "Search exhausted. Check dated corpus size and intersecting vocabulary."
+            f"Search exhausted after {limit * 4} roots, {len(pool)} clues, {len({v.answer for v in pool})} answers and {len({v.article.url for v in pool})} sources. {dict(reasons)} Check dated corpus size and intersections."
         )
     return layouts
