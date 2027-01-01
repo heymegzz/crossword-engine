@@ -1,0 +1,41 @@
+name: Offline review
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.14'
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '22'
+      - name: Install reviewer environment
+        run: |
+          python -m pip install '.[dev]'
+          python -m pip check
+          npm ci --no-audit --no-fund
+      - name: Check offline model and recorded evidence
+        run: |
+          ruff check crossword tests scripts
+          ruff format --check crossword tests scripts
+          mypy crossword scripts
+          python -m unittest -q
+      - name: Type-check and verify generated modules
+        run: |
+          npm run format
+          npm run build
+          git diff --exit-code -- docs
+      - name: Exercise the static site on loopback
+        run: |
+          python -m http.server 8764 --bind 127.0.0.1 --directory docs &
+          pid=$!
+          trap 'kill "$pid"' EXIT
+          curl --retry 5 --retry-connrefused -fsS http://127.0.0.1:8764/data/health.json
+          npm test
