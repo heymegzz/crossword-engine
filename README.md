@@ -1,97 +1,83 @@
 # Crosspress
 
-An adaptive news crossword creator learns how to keep three fixed readers at five or six correct answers out of eight. [Play the archive](https://heymegzz.github.io/crossword-engine/) · [Inspect the log](https://heymegzz.github.io/crossword-engine/#learning) · [Recorded experiment](docs/data/evaluation.json)
+[Play a news crossword](https://heymegzz.github.io/crossword-engine/) · [Follow five updates](https://heymegzz.github.io/crossword-engine/#learning) · [Replay actual attempts](https://heymegzz.github.io/crossword-engine/#players) · [Read the experiment](docs/protocol.md)
 
-Each edition has eight connected answers in a 9×9 grid. Each blank points to a different Akashvani dispatch. The player code and news access stay fixed while the creator updates its estimates after each puzzle.
+One 9×9 grid serves three readers. Can all three solve five or six of the eight clues? A sports reader might recognise a striker by surname. Someone who only saw the headline may need crossings. The creator learns which evidence each reader can use and chooses the next grid accordingly.
 
-## Run it
-
-Python 3.11+ with a timezone database and Git work locally. The recorded runs used Python 3.14.5. The browser archive works offline over localhost with the committed files. Start from the repository root.
+**Historical rehearsal, December 2026.** The learned creator put 8/9 sessions in range compared with 5/9 initially. All three readers landed in range on 2/3 grids versus 1/3. Mean distance fell from 0.56 to 0.22. Accuracy also fell, one reader stopped and the largest miss stayed at two. The scheduled evaluation remains separate. [Raw comparison](docs/data/evaluation.json) · [Independent counts](docs/diagnostics/tally.json)
 
 ```sh
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -e '.[dev]'
-python -m http.server 8764 --bind 127.0.0.1 --directory docs
+python -m crossword demo
 ```
 
-Open [localhost](http://127.0.0.1:8764/). Click a clue or tap a square to type. Select a crossing twice to switch direction. Check marks incorrect letters. Solve or reveal for article links. Players contains spoilers.
+The demo runs five rounds and a paired comparison in a new private directory. It uses the historical dates, requires no keys and refuses an occupied output. Use Python 3.11+ with time-zone data. Tested locally with 3.14. Use `python -m crossword demo --offline` if all eight v2 snapshots already exist. A fresh checkout needs the publisher for the first generation. Serve the recorded product entirely offline with `python -m http.server 8764 --bind 127.0.0.1 --directory docs`, then open [the local site](http://127.0.0.1:8764/).
 
-In a second activated shell, these commands run a **fresh** five-round experiment, a historical paired evaluation and the offline tests.
+![Playable historical grid, clue strip and edition selector](images/play.png)
+
+## How feedback reaches the next grid
+
+```mermaid
+flowchart LR
+ A[Akashvani day] --> B[Answers and evidence] --> C[Grounded clues] --> D[Legal layouts]
+ D --> E[Creator chooses one grid]
+ E --> F[Restricted views] --> G[Three fresh readers]
+ G --> H[Independent scorer]
+ H --> I[Observed hits and misses]
+ I --> J[Creator counts]
+ J -->|Next date| E
+ J -->|After update five| K[Freeze for paired scoring]
+```
+
+1. [News](crossword/news.py) samples up to two English pages of 100 reports from the [Akashvani post archive](https://newsonair.gov.in/). Validate local and UTC clocks, exclude later-day edits and save first-write receipts privately. The second lookup checks selected URLs, IDs, modification timestamps, content hashes and spans. This cannot prove the first version of a report.
+2. [Beat classification](crossword/beats.py) uses publisher sections, subject terms and context. A regional label alone grants no access. [Editorial rules](crossword/content.py) extract a literal answer and evidence span. They reject sensitive text, fragments, misleading hints and leaks, then derive a typed relationship, location, person, event or contextual blank. Reconstruct each transformation before acceptance. [Compare examples and labels](docs/results.md).
+3. [Grid search](crossword/grid.py) uses bounded backtracking, deterministic seed and crossing indexes. The final grid is rescanned independently to reject stray runs and disconnection. Short supply can return fewer than 100 boards. An empty portfolio stops the experiment.
+4. [Readers](crossword/reader.py) get public clues and permitted documents. Lexical ranking, term rarity, contextual matching and verified letters supply guesses. Low confidence produces an empty miss. The [scorer](crossword/scoring.py) checks guesses against the key, clears a streak on a hit, stops at 3/4/6 consecutive misses and logs abandoned turns separately. Only the creator learns.
+5. [Creator](crossword/policy.py) begins each reader × access × depth group at Beta(2,1). Two solved and one missed pseudo-attempts put the prior near the target and leave room for rapid correction. Add successes and misses on attempted clues only. A dynamic program carries probability over score and miss streak, retaining stopped outcomes. For score s, distance is max(0, 5−s, s−6). Rank by mean expected distance plus 0.4 times the highest expected distance, then account for editorial quality, variety, crossings and recent repeats in the same cost. The highest risk term discourages sacrificing one reader. With at most 120 training attempts, a learned neural policy would have very little signal.
+
+## Rehearsal evidence
+
+| December day | Initial scores | Learned scores | Initial distance | Learned distance |
+|---|---|---|---:|---:|
+|7|7 / 5 / 6|6 / 5 / 6|0.33|0.00|
+|9|7 / 7 / 8|5 / 5 / 8|1.33|0.67|
+|26|6 / 6 / 6|6 / 6 / 6|0.00|0.00|
+
+Sports, entertainment, current affairs in that order. Both policies rank the identical portfolio for each date using the same recent-answer history. Only the learned policy receives training counts. The reader code, feed and candidate hashes match. The learned policy selected different grids twice. Checkpoint four and five ranked the same three rehearsal boards first. Training feedback changed four selections relative to the prior, with one direct change against the immediately preceding state. [Decisions](docs/data/learning.json) · [Checkpoint test](docs/diagnostics/fifth.json)
+
+The evidence comes from three reused practice dates. V1 dates and the revised design have historical exposure. The reader solves all learned headline-depth clues here. Detail clues supply most difficulty. Current-affairs coverage outweighs entertainment, many clues still use blanks, and confirmed letters are always correct. Human enjoyment and broad generalisation need external measurement. [Predeclared split](docs/protocol.md) · [Defect history](docs/revisions.md) · [Paired sources](docs/data/paired-sources.json)
+
+## Reproduce and inspect
 
 ```sh
 python -m crossword train
 python -m crossword rehearse
 python -m unittest -q
+ruff check crossword tests scripts
+ruff format --check crossword tests scripts
+mypy crossword scripts
 ```
 
-No API keys or model downloads. A new run fetches up to one page of reports per day from the publisher’s [posts endpoint](https://newsonair.gov.in/wp-json/wp/v2/posts?per_page=1&_fields=date,link). The private `.cache` folder holds responses for offline replay. Inputs may change after publication. If a date fails, inspect coverage, then retry with a fresh output folder. To repeat without replacing an existing run use `python -m crossword train --out runs/replay`, then `python -m crossword rehearse --training runs/replay --out runs/paired`. For exact replay compare the dated corpus and portfolio digests. Timers and UUIDs vary. Public manifests store hashes, timestamps, links and titles. Full bodies stay on the machine.
+These first two commands expect unused runs/training and runs/demo paths. For repeat experiments choose a new directory with `demo`. For a specific directory use `python -m crossword train --out runs/repeat/training`, then `python -m crossword rehearse --training runs/repeat/training --out runs/repeat/demo`. For an independent local count after an exact replay run `python -m scripts.independent --repeat runs/repeat` against the archived run in runs. Match edition and board hashes before comparing scores. The private feed cache avoids redistributing article bodies. Public [manifests](docs/data/provenance/training/manifest-1.json), [checkpoint configuration](docs/data/training.json) and [historical original-checker output](docs/data/training-check.txt) support inspection.
 
-The original checker is separately supplied. Copy the unmodified file to `private/starter/check_puzzle.py`. Check a five-day run with `python -m crossword check runs/training`, or all six comparison files with `python -m crossword check runs/demo`. You can also run the checker directly inside the folder holding the JSON files. The tests skip the private checker when it is unavailable. The independent validation always runs.
+The starter checker stays private. Place the unmodified assignment file at `private/starter/check_puzzle.py` to run `python -m crossword check runs/training` and `python -m crossword check runs/demo`. Hash verification precedes execution. For a networked second check, run `python -m scripts.verify_sources docs/data/answers/*.json --out runs/review.json`. Publisher edits can break exact comparison. Use the local dated locks for repeatable results. [Independent measurement details](docs/results.md)
 
-## Training
+## Fresh-machine expectations
 
-|December 2026|Sports|Entertainment|Current affairs|Mean distance|Board index, prior → updated policy at start|
-|---|---:|---:|---:|---:|---:|
-|16|6|5|7|0.33|71 → 71|
-|18|6|5|7|0.33|77 → 45|
-|22|6|7|6|0.33|92 → 64|
-|23|6|5|6|0.00|87 → 56|
-|24|6|5|6|0.00|29 → 95|
+The server needs only Python for the archive. The experiment needs the dependencies in pyproject.toml. A local cache is required for exact replay with the recorded reports. Independent checks under CI use committed evidence and never acquire news. A public checkout omits the starter checker and the private packaging fixture. This leaves two local-only tests. The project has no application server or metered model endpoint. No daily job runs on Pages.
 
-**12 of 15** scores fell in range. Three scored seven. No reader gave up. With unchanged candidate pools and tie-breaking, feedback changed the selected board on four of five dates. The first selection necessarily uses the prior. State after round five is saved and used for evaluation.
+## Interface and hosting
 
-For example, the sports reader missed all nine attempted detail-only clues outside its beat. A Beta(2,1) prior became Beta(2,10). The creator now assigns about 17% success there. It can add these clues to cool an easy edition. [Changes and every attempted clue](docs/data/learning.json) · [Training validation](docs/data/training-check.txt)
+GitHub Pages serves the committed docs directory at zero incremental cost. The browser supports local solving, recorded trace replay, round inspection and a local prior calculator. The browser holds personal grid progress. Links to answers and sources open after solving or revealing. The static archive includes downloadable evidence, so it provides spoiler controls and makes no secrecy guarantee. Python performs generation, training and evaluation locally.
 
-## Paired historical rehearsal
+Use Node 22+, Chrome and `npm ci`, `npm run build`, `npm run format` then `npm test` against the loopback server. Pass a site root ending in / after `npm test --` for a deployed check. Source is in frontend. TypeScript outputs go to docs. The catalog, playable masks, opt-in solutions, recorded plays, learning log and comparison are static JSON under docs/data. GitHub Actions runs offline tests and checks the generated files.
 
-Both policies rank the identical 100 candidate boards on each date. The initial creator retains its prior. The adaptive creator reads the fifth checkpoint without writing an update. Each arm uses the same reader with fresh memory. A cell below shows initial → learned.
+## Dated release
 
-|December 2026|Sports|Entertainment|Current affairs|
-|---|---:|---:|---:|
-|7|8 → 7|8 → 7|8 → 8|
-|9|6 → 6|6 → 6|6 → 6|
-|26|8 → 6|8 → 6|7 → 8|
+The owner’s local `python -m crossword evaluate --submit 2027-01-03` builds the paired evaluation. `python -m crossword finalize --submit 2027-01-03` also checks or creates it, verifies the publisher and original checker, generates a private sealed package and stages the new public data. Run the second command alone for release. The gate uses the actual Indian calendar. Training, development, rehearsal and reserved dates are disjoint in v2. Results on the reserved dates must be reported regardless of direction. The website switches from rehearsal to final when the verified output is published. The final email is a private draft for the applicant.
 
-|Policy|In range|Mean distance|Worst distance|Gave up|Correct attempts|
-|---|---:|---:|---:|---:|---:|
-|Initial|3/9|1.22|2|0/9|65/72|
-|Learned|5/9|0.67|2|0/9|60/72|
 
-On 26 December both specialist readers reached six while current affairs moved farther from target. Lower overall accuracy helped calibration. Two dates also served in development. These three historical dates cannot establish generalization. [Rehearsal validation](docs/data/demo-check.txt) · [Precommitted protocol](docs/protocol.md)
 
-## Design and trade-offs
-
-1. **News and evidence.** `news.py` queries a fixed, category-filtered English sample, capped at 100 dispatches, validates local and GMT publication times, normalises text and deduplicates. A bounded retry handles transient errors. The day follows publication in Asia/Kolkata. The publisher can revise text later. One of 64 archived entries had a next-day edit. [Publisher record audit](docs/data/source-audit.json) · [WordPress field definitions](https://developer.wordpress.org/rest-api/reference/posts/)
-2. **Creation.** `content.py` chooses named tokens and dictionary terms with reproducible offsets, masks one token and filters for context and normalized answer leakage. The creator labels an entry as headline, echo (body clue with answer also in title), or detail (answer outside title). `grid.py` indexes possible crossings by letter and searches with bounded backtracking. It forbids parallel overlaps, accidental neighbours, extended ends and repeated stories. A fresh scan recovers every maximal run and number with one-based coordinates. This approach prioritises traceable evidence. Some excerpts are abrupt or depend on reading the dispatch.
-3. **Reader.** `reader.py` receives only clue positions, lengths, text and permitted documents. No word-to-story link enters retrieval. The headline of each story is visible to every reader. Each beat unlocks full text for that reader. Categories use deterministic rules and can misclassify mixed stories. A local term index scores context overlap and contiguous words near the blank. Confirmed letters filter candidates and break ties. `scoring.py` checks guesses in order, confirms correct crossings and resets the miss streak after a hit. Wrong and blank entries cost one miss. Limits are 3, 4 and 6. Each reader gets one attempt per clue.
-4. **Learning.** `policy.py` uses independent success and miss counts per persona, clue depth and full-text access. An attempt changes exactly one pair of counts. The posterior mean is (2 + hits) / (3 + attempts). Skipped clues contribute nothing. The state deliberately shares evidence across related clues. A model with many interactions would have only 120 attempts at most. Confirmed crossing count and guess order go into the trace for inspection.
-5. **Choice.** For score s use d(s) = max(0, 5 − s, s − 6). A dynamic program moves probability mass between (score, consecutive misses) states, absorbing plays at the miss threshold. Ranking approximates the reader’s order by descending success probability. The objective adds 0.4 times the worst reader’s expected distance to the mean, then accounts for quality, topic balance, evidence variety and crossings. See `policy.rank` for all constants. The simulator can exploit repeated phrases. It lacks a person's outside knowledge and uncertainty about earlier guesses. Feature pooling, independent trials and a small number of news days limit the conclusions.
-6. **Persistence.** `experiment.py` saves each board, manifest, before and after state, trace, seed, code hashes, reader fingerprint and run ID. `release.py` checks dates and evidence and packages verified files. `report.py` writes a one-page PDF and Markdown. The release compares the original and learned creators on the same days and never feeds those attempts back.
-
-## Evaluation and release
-
-The local command `python -m crossword evaluate --submit 2027-01-03` only runs on that actual submission day in India. It takes the preceding three complete days, rejects development or training overlap and requires an unchanged checkpoint and engine. The expected dates are 31 December, 1 January and 2 January. A frozen comparison is reported even if it gets worse. The date guard keeps this comparison distinct from the historical demonstration.
-
-For the submission owner, `python -m crossword finalize --submit 2027-01-03` runs the comparison or uses the completed result, audits both arms, verifies the original checker, builds the log, report, archive, private email draft and site resources. It expects `private/candidate.json` with fields `name`, `recipient`, `subject` and `outputs` (an absolute private destination). The candidate file is ignored. Run `python -m crossword check runs/final` for both arms. To check the three files separately in the submission folder, invoke `python check_puzzle.py final-1.json final-2.json final-3.json` with the supplied checker or its absolute path.
-
-## Frontend and recorded API
-
-GitHub Pages serves `docs/` from main. There is no public write endpoint. Checking and revealing load the solution on demand. Public static files are inspectable, so a human can look up an answer. The simulated readers operate on their own Python views. Machine generation runs locally. The browser consumes these relative GET resources on one origin.
-
-|Path under data/|Payload|
-|---|---|
-|health.json, index.json|Availability, run type and dated archive|
-|{id}.json|Clues, mask and coordinates without answers|
-|answers/{id}.json|Full scored puzzle for checking and sources|
-|players/{id}.json|Actual guesses, misses, crossing counts and streaks|
-|learning.json, evaluation.json|Training updates and paired scores|
-|provenance/|Daily publication and content fingerprints|
-
-The TypeScript source lives in `frontend/`. The compiled modules are committed, so serving needs only Python. To edit, use Node 22+ and an installed Google Chrome. Run `npm ci`, `npm run build`, `npm run format` and `npm test` with the local server running. For a deployed smoke test pass the URL after `npm test --`. The tests cover 320 to 1440 px, touch, typing, retry, replay and downloads. Python checks use `ruff check crossword tests scripts`, `ruff format --check crossword tests scripts` and `mypy crossword scripts`. An optional independent publication check runs with `python -m scripts.verify_sources docs/data/answers/*.json --out runs/audit.json`. This re-reads current publisher metadata, so subsequent edits can cause a discrepancy.
-
-## Hosting and source scope
-
-The public, static project uses [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) under the public-repository allowance. The published tree is under 1 MB in rehearsal. Pages has a 1 GB site ceiling, a soft 100 GB monthly bandwidth limit, a 10 minute deploy timeout and a soft limit of ten builds an hour. Serving static files requires no application runtime, writable database, persistent process or external inference account. All inputs for play are on the same origin. Only local generation and optional rechecking contact the publisher. [News archive](https://newsonair.gov.in/) · [WordPress REST posts](https://developer.wordpress.org/rest-api/reference/posts/)
-
-This independent project credits Akashvani for the news headlines and short cloze excerpts. Article rights belong to the publisher. Raw daily feeds, authentication material and third-party starter files are excluded.
+**Build environment** Public CI uses 3.14 and the exact Python and npm dependency lists. The original coursework checker and local practice-package test are private. A clean clone runs the recorded checks without credentials. The [published archive](https://heymegzz.github.io/crossword-engine/) and [technical background](docs/results.md) are available for reviewers without a development environment.

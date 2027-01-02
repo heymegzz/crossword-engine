@@ -13,3 +13,8 @@ Development-only sensitivity was repeated on all six orders. The original compar
 The complete run at ccab557 passed all 11 checks and all 88 publisher checks. An article about an anniversary parade included a documentary screening several paragraphs into the story. Body context alone granted entertainment access. Require an independent headline or publisher beat before adding a short context bonus. Reject unsupported discourse transitions in standalone clues. Preserve the full run and its verification in the private superseded archive. Its historical hit counts were 7/15 training and 0/9 → 6/9 paired with zero joint successes. Those results are excluded wholesale.
 
 The change touches reader access, so restart from the original prior. On development rerun, all six ablation arms now give 0.556 distance, 12/18 sessions in range and 0/6 joint. Some board choices differ. Coverage is too small to identify a winning parameter. Keep the original settings and treat every reused date as historical practice. The labelled headline set still agrees on all 42 rows.
+
+
+## Accepted rehearsal
+
+Revision 2f5ea2882000fbfd39cf23430f1f28c75e413e22 backed the full restart from identical initial counts. All three prior attempts were retained privately. Only this full run supplies the live metrics. The suite passed all eleven original checks. An isolated offline replay reproduced 11 identical puzzle objects and candidate portfolios. Independent recounting and the complete secondary publisher queries are linked from [results](results.md). Apply this release to unseen dates without further adjustment.
