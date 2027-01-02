@@ -1,0 +1,746 @@
+[
+  {
+    "puzzle_id": "baseline-1",
+    "news_date": "2026-12-07",
+    "grid": [
+      "###MUMBAI",
+      "#####U###",
+      "#M###R#J#",
+      "#ASSAM#A#",
+      "#N#U#U#L#",
+      "#I#J###I#",
+      "SPEECHES#",
+      "#U#E###C#",
+      "PRATAP#O#"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 4,
+        "answer": "MUMBAI",
+        "clue": "City · Indian Navy will commission indigenously designed & constructed DSC A21 in ___ on Dec 8",
+        "topic": "other",
+        "source": {
+          "title": "Indian Navy will commission indigenously designed & constructed DSC A21 in Mumbai on Dec 8",
+          "url": "https://newsonair.gov.in/indian-navy-will-commission-indigenously-designed-constructed-dsc-a21-in-mumbai-on-dec-8/",
+          "published_date": "2026-12-07"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 6,
+        "answer": "MURMU",
+        "clue": "President Droupadi ___ to confer Shilp Guru and National Handicrafts Awards 2025 on December 11",
+        "topic": "other",
+        "source": {
+          "title": "President Droupadi Murmu to confer Shilp Guru and National Handicrafts Awards 2025 on December 11",
+          "url": "https://newsonair.gov.in/president-droupadi-murmu-to-confer-shilp-guru-and-national-handicrafts-awards-2025-on-december-11/",
+          "published_date": "2026-12-07"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 3,
+        "col": 2,
+        "answer": "MANIPUR",
+        "clue": "State · ___ Assembly ratifies 132nd Constitutional Amendment Bill",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Manipur Assembly ratifies 132nd Constitutional Amendment Bill",
+          "url": "https://newsonair.gov.in/manipur-assembly-ratifies-132nd-constitutional-amendment-bill/",
+          "published_date": "2026-12-07"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 8,
+        "answer": "JALISCO",
+        "clue": "Similar demonstrations were held in states including ___, Queretaro and Yucatan",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Thousands protest in Mexico, other cities over election rules accused of favouring ruling party",
+          "url": "https://newsonair.gov.in/thousands-protest-in-mexico-other-cities-over-election-rules-accused-of-favouring-ruling-party/",
+          "published_date": "2026-12-07"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 4,
+        "col": 2,
+        "answer": "ASSAM",
+        "clue": "State · ___ Legislative Assembly passes 132nd Constitutional Amendment Bill",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Assam Legislative Assembly passes 132nd Constitutional Amendment Bill",
+          "url": "https://newsonair.gov.in/winter-session-of-assam-legislative-assembly-to-begin-today/",
+          "published_date": "2026-12-07"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 4,
+        "col": 4,
+        "answer": "SUJEET",
+        "clue": "Asian Games champions Aman Sehrawat and ___ Kalkal were among the gold medallists",
+        "topic": "sports",
+        "source": {
+          "title": "India win all 30 Senior Gold medals at 2026 Commonwealth Wrestling Championships in South Africa",
+          "url": "https://newsonair.gov.in/india-win-all-30-senior-gold-medals-at-2026-commonwealth-wrestling-championships-in-south-africa/",
+          "published_date": "2026-12-07"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 1,
+        "answer": "SPEECHES",
+        "clue": "The book is the compilation of Parliamentary ___ of BJP MP Jagdambika Pal",
+        "topic": "other",
+        "source": {
+          "title": "Vice President releases book compiling BJP MP Jagdambika Pal’s parliamentary speeches",
+          "url": "https://newsonair.gov.in/vice-president-releases-book-compiling-bjp-mp-jagdambika-pals-parliamentary-speeches/",
+          "published_date": "2026-12-07"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "PRATAP",
+        "clue": "Harsh ___ Singh and Nitin won silver in the men’s pair event",
+        "topic": "sports",
+        "source": {
+          "title": "Indian rowers win 5 silver, 2 bronze medals on concluding day of Asian Championship",
+          "url": "https://newsonair.gov.in/india-clinch-five-silver-and-two-bronze-medals-on-final-day-of-asian-rowing-championship/",
+          "published_date": "2026-12-07"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6D",
+            "guess": "SUJEET"
+          },
+          {
+            "word": "8A",
+            "guess": "PRATAP"
+          },
+          {
+            "word": "5A",
+            "guess": "ASSAM"
+          },
+          {
+            "word": "2D",
+            "guess": "MURMU"
+          },
+          {
+            "word": "3D",
+            "guess": "MANIPUR"
+          },
+          {
+            "word": "1A",
+            "guess": "MUMBAI"
+          },
+          {
+            "word": "7A",
+            "guess": "SPEECHES"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "MURMU"
+          },
+          {
+            "word": "5A",
+            "guess": "ASSAM"
+          },
+          {
+            "word": "1A",
+            "guess": "MUMBAI"
+          },
+          {
+            "word": "3D",
+            "guess": "MANIPUR"
+          },
+          {
+            "word": "7A",
+            "guess": "SPEECHES"
+          },
+          {
+            "word": "8A",
+            "guess": "BRONZE"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "MURMU"
+          },
+          {
+            "word": "5A",
+            "guess": "ASSAM"
+          },
+          {
+            "word": "1A",
+            "guess": "MUMBAI"
+          },
+          {
+            "word": "3D",
+            "guess": "MANIPUR"
+          },
+          {
+            "word": "4D",
+            "guess": "JALISCO"
+          },
+          {
+            "word": "7A",
+            "guess": "SPEECHES"
+          },
+          {
+            "word": "8A",
+            "guess": "BRONZE"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  {
+    "puzzle_id": "baseline-2",
+    "news_date": "2026-12-09",
+    "grid": [
+      "######N##",
+      "GADKARI#N",
+      "###E##R#A",
+      "#W#R##M#G",
+      "SAGARMALA",
+      "#T#L##L#L",
+      "TELANGANA",
+      "#R#M#O##N",
+      "#####A##D"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "NIRMALA",
+        "clue": "FM ___ Sitharaman highlights reforms in public financial management",
+        "topic": "other",
+        "source": {
+          "title": "FM Nirmala Sitharaman highlights reforms in public financial management",
+          "url": "https://newsonair.gov.in/fm-nirmala-sitharaman-highlights-reforms-in-public-financial-management/",
+          "published_date": "2026-12-09"
+        }
+      },
+      {
+        "id": "2A",
+        "direction": "across",
+        "row": 2,
+        "col": 1,
+        "answer": "GADKARI",
+        "clue": "Union Minister Nitin ___ calls on Nepal’s Prime Minister Balendra Shah in Kathmandu",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Union Minister Nitin Gadkari calls on Nepal’s Prime Minister Balendra Shah in Kathmandu",
+          "url": "https://newsonair.gov.in/union-minister-nitin-gadkari-calls-on-nepals-prime-minister-balendra-shah-in-kathmandu/",
+          "published_date": "2026-12-09"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 4,
+        "answer": "KERALAM",
+        "clue": "State where 15th edition of International Admiral’s Cup Sailing Championship is underway",
+        "topic": "sports",
+        "source": {
+          "title": "15th edition of International Admiral’s Cup Sailing Championship underway in Keralam",
+          "url": "https://newsonair.gov.in/15th-edition-of-international-admirals-cup-sailing-championship-underway-in-keralam/",
+          "published_date": "2026-12-09"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 9,
+        "answer": "NAGALAND",
+        "clue": "State · 27th Hornbill Festival draws over 1.84 lakh visitors in first eight days in ___",
+        "topic": "entertainment",
+        "source": {
+          "title": "27th Hornbill Festival draws over 1.84 lakh visitors in first eight days in Nagaland",
+          "url": "https://newsonair.gov.in/27th-hornbill-festival-draws-over-1-84-lakh-visitors-in-first-eight-days-in-nagaland/",
+          "published_date": "2026-12-09"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 2,
+        "answer": "WATER",
+        "clue": "India stresses need for greater global cooperation in urban river management at UN ___ Conference",
+        "topic": "other",
+        "source": {
+          "title": "India stresses need for greater global cooperation in urban river management at UN Water Conference",
+          "url": "https://newsonair.gov.in/india-stresses-need-for-greater-global-cooperation-in-urban-river-management-at-un-water-conference/",
+          "published_date": "2026-12-09"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 1,
+        "answer": "SAGARMALA",
+        "clue": "Union Cabinet approves ___ 2.0 with outlay of Rs 8,872 crore to boost Port-led development",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Union Cabinet approves Sagarmala 2.0 with outlay of Rs 8,872 crore to boost Port-led development",
+          "url": "https://newsonair.gov.in/union-cabinet-approves-sagarmala-2-0-with-outlay-of-rs-8872-crore-for-10-years/",
+          "published_date": "2026-12-09"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 1,
+        "answer": "TELANGANA",
+        "clue": "State whose CM Revanth Reddy reviewed Nipah situation in Jagtial and Karimnagar",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Telangana CM Revanth Reddy reviews Nipah situation in Jagtial and Karimnagar",
+          "url": "https://newsonair.gov.in/telangana-cm-revanth-reddy-reviews-nipah-situation-in-jagtial-and-karimnagar/",
+          "published_date": "2026-12-09"
+        }
+      },
+      {
+        "id": "8D",
+        "direction": "down",
+        "row": 7,
+        "col": 6,
+        "answer": "GOA",
+        "clue": "State · BJP-ruled UP, Uttarakhand and ___ are due to go to polls early next year",
+        "topic": "current_affairs",
+        "source": {
+          "title": "BJP president Nitin Nabin chairs meeting to review preparations for upcoming polls in three states",
+          "url": "https://newsonair.gov.in/bjp-president-nitin-nabin-chairs-meeting-to-review-preparations-for-upcoming-polls-in-three-states/",
+          "published_date": "2026-12-09"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "SAGARMALA"
+          },
+          {
+            "word": "1D",
+            "guess": "NIRMALA"
+          },
+          {
+            "word": "2A",
+            "guess": "GADKARI"
+          },
+          {
+            "word": "5D",
+            "guess": "WATER"
+          },
+          {
+            "word": "7A",
+            "guess": "TELANGANA"
+          },
+          {
+            "word": "4D",
+            "guess": "NAGALAND"
+          },
+          {
+            "word": "3D",
+            "guess": "KERALAM"
+          },
+          {
+            "word": "8D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "SAGARMALA"
+          },
+          {
+            "word": "1D",
+            "guess": "NIRMALA"
+          },
+          {
+            "word": "2A",
+            "guess": "GADKARI"
+          },
+          {
+            "word": "5D",
+            "guess": "WATER"
+          },
+          {
+            "word": "7A",
+            "guess": "TELANGANA"
+          },
+          {
+            "word": "4D",
+            "guess": "NAGALAND"
+          },
+          {
+            "word": "3D",
+            "guess": "KERALAM"
+          },
+          {
+            "word": "8D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "SAGARMALA"
+          },
+          {
+            "word": "1D",
+            "guess": "NIRMALA"
+          },
+          {
+            "word": "2A",
+            "guess": "GADKARI"
+          },
+          {
+            "word": "5D",
+            "guess": "WATER"
+          },
+          {
+            "word": "8D",
+            "guess": "GOA"
+          },
+          {
+            "word": "7A",
+            "guess": "TELANGANA"
+          },
+          {
+            "word": "4D",
+            "guess": "NAGALAND"
+          },
+          {
+            "word": "3D",
+            "guess": "KERALAM"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ]
+  },
+  {
+    "puzzle_id": "baseline-3",
+    "news_date": "2026-12-26",
+    "grid": [
+      "SHIVAR##G",
+      "###E####U",
+      "I##E####J",
+      "N#TRIPURA",
+      "D#######R",
+      "INDONESIA",
+      "A##M####T",
+      "##NACALA#",
+      "###R#####"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+        "answer": "SHIVAR",
+        "clue": "Under Jalyukt ___ Abhiyan 3, nearly 5,000 water conservation ponds are proposed to be constructed",
+        "topic": "other",
+        "source": {
+          "title": "Fadnavis says Maharashtra committed to Nandurbar’s development",
+          "url": "https://newsonair.gov.in/fadnavis-says-maharashtra-committed-to-nandurbars-development/",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 4,
+        "answer": "VEER",
+        "clue": "VP, PM and other leaders pay tribute to brave Sahibzades on ___ Baal Diwas",
+        "topic": "other",
+        "source": {
+          "title": "VP, PM and other leaders pay tribute to brave Sahibzades on Veer Baal Diwas",
+          "url": "https://newsonair.gov.in/vp-pm-and-other-leaders-pay-tribute-to-brave-sahibzades-on-veer-baal-diwas/",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "answer": "GUJARAT",
+        "clue": "State where HM Amit Shah launched ceremony of Chaturved texts at NFSU",
+        "topic": "other",
+        "source": {
+          "title": "HM Amit Shah launches ceremony of Chaturved texts at NFSU in Gujarat",
+          "url": "https://newsonair.gov.in/hm-amit-shah-launches-ceremony-of-chaturved-texts-at-nfsu-in-gujarat/",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 1,
+        "answer": "INDIA",
+        "clue": "Country · ___’s capital goods output surges 22.5% in October 2026",
+        "topic": "other",
+        "source": {
+          "title": "India’s capital goods output surges 22.5% in October 2026",
+          "url": "https://newsonair.gov.in/indias-capital-goods-output-surges-22-5-in-october-2026/",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 4,
+        "col": 3,
+        "answer": "TRIPURA",
+        "clue": "State whose Governor attends Platinum Jubilee celebration of Suryamaninagar Higher Secondary School",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Tripura Governor attends Platinum Jubilee celebration of Suryamaninagar Higher Secondary School",
+          "url": "https://newsonair.gov.in/tripura-governor-attends-platinum-jubilee-celebration-of-suryamaninagar-higher-secondary-school/",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "answer": "INDONESIA",
+        "clue": "Country · Earthquake of magnitude 5.5 strikes ___’s Sulawesi Island",
+        "topic": "other",
+        "source": {
+          "title": "Earthquake of magnitude 5.5 strikes Indonesia’s Sulawesi Island",
+          "url": "https://newsonair.gov.in/earthquake-of-magnitude-5-5-strikes-indonesias-sulawesi-island/",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "7D",
+        "direction": "down",
+        "row": 6,
+        "col": 4,
+        "answer": "OMAR",
+        "clue": "CM ___ Abdullah deploys Ministers across J&K to monitor weather situation",
+        "topic": "other",
+        "source": {
+          "title": "CM Omar Abdullah deploys Ministers across J&K to monitor weather situation",
+          "url": "https://newsonair.gov.in/cm-omar-abdullah-deploys-ministers-across-jk-to-monitor-weather-situation/",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 8,
+        "col": 3,
+        "answer": "NACALA",
+        "clue": "INS Ikshak arrived at Port ___ on the 24th of December",
+        "topic": "other",
+        "source": {
+          "title": "INS Ikshak conducts joint training, community outreach in Mozambique",
+          "url": "https://newsonair.gov.in/ins-ikshak-conducts-joint-training-community-outreach-in-mozambique/",
+          "published_date": "2026-12-26"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "INDONESIA"
+          },
+          {
+            "word": "7D",
+            "guess": "OMAR"
+          },
+          {
+            "word": "4D",
+            "guess": "INDIA"
+          },
+          {
+            "word": "2D",
+            "guess": "VEER"
+          },
+          {
+            "word": "5A",
+            "guess": "TRIPURA"
+          },
+          {
+            "word": "3D",
+            "guess": "GUJARAT"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "INDONESIA"
+          },
+          {
+            "word": "7D",
+            "guess": "OMAR"
+          },
+          {
+            "word": "4D",
+            "guess": "INDIA"
+          },
+          {
+            "word": "2D",
+            "guess": "VEER"
+          },
+          {
+            "word": "5A",
+            "guess": "TRIPURA"
+          },
+          {
+            "word": "3D",
+            "guess": "GUJARAT"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "INDONESIA"
+          },
+          {
+            "word": "7D",
+            "guess": "OMAR"
+          },
+          {
+            "word": "4D",
+            "guess": "INDIA"
+          },
+          {
+            "word": "2D",
+            "guess": "VEER"
+          },
+          {
+            "word": "5A",
+            "guess": "TRIPURA"
+          },
+          {
+            "word": "3D",
+            "guess": "GUJARAT"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  }
+]

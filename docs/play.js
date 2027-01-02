@@ -26,13 +26,22 @@ export function game(root, b) {
     const cells = b.mask.join("").split("");
     const refs = cells.map((_, i) => words.filter((w) => indices(w).includes(i)));
     let active = words[0], pos = indices(active)[0], values = cells.map(() => ""), solution, complete = false;
-    const id = "crosspress:" + b.id + ":" + b.date;
+    let assisted = false;
+    const id = "crosspress:v2:" +
+        b.id +
+        ":" +
+        b.date +
+        ":" +
+        b.entries.map((w) => w.clue).join("|");
     try {
-        const saved = JSON.parse(localStorage.getItem(id) ?? "null");
+        const stored = JSON.parse(localStorage.getItem(id) ?? "null");
+        const saved = stored?.letters;
         if (Array.isArray(saved) &&
             saved.length === 81 &&
-            saved.every((x) => typeof x === "string" && /^[A-Z]?$/.test(x)))
+            saved.every((x) => typeof x === "string" && /^[A-Z]?$/.test(x))) {
             values = saved;
+            assisted = stored.assisted === true;
+        }
     }
     catch {
         /* In-memory play also works with storage disabled. */
@@ -94,6 +103,7 @@ export function game(root, b) {
                 return;
             btn.classList.toggle("chosen", pos === i);
             btn.classList.toggle("band", path.includes(i));
+            btn.classList.toggle("shown", assisted && complete);
             btn.tabIndex = pos === i ? 0 : -1;
             btn.setAttribute("aria-label", "Row " +
                 (1 + Math.floor(i / 9)) +
@@ -102,12 +112,30 @@ export function game(root, b) {
                 ", " +
                 (values[i] || "blank") +
                 ", " +
-                refs[i].map((w) => w.id).join(" and "));
+                refs[i].map((w) => w.id).join(" and ") +
+                (assisted
+                    ? ", revealed"
+                    : btn.classList.contains("wrong")
+                        ? ", incorrect"
+                        : btn.classList.contains("right")
+                            ? ", correct"
+                            : ""));
             one("strong", btn).textContent = values[i];
         });
         for (const w of words) {
             const clue = $("#c" + w.id);
-            clue.classList.toggle("done", blank(w) === undefined);
+            const path = indices(w);
+            const status = path.some((i) => buttons[i]?.classList.contains("wrong"))
+                ? "incorrect"
+                : path.every((i) => buttons[i]?.classList.contains("right"))
+                    ? assisted
+                        ? "revealed"
+                        : "correct"
+                    : blank(w) === undefined
+                        ? "filled"
+                        : "partial";
+            clue.dataset.state = status;
+            clue.setAttribute("aria-label", w.id + " " + w.clue + ", " + w.size + " letters, " + status);
             clue.setAttribute("aria-pressed", String(active === w));
         }
         $(".strip div").innerHTML =
@@ -154,33 +182,38 @@ export function game(root, b) {
         $("#c" + w.id).onclick = () => select(w);
     $(".strip button").onclick = () => cycle(-1);
     $(".strip button:last-child").onclick = () => cycle(1);
-    function save() {
-        revision++;
+    function persist() {
         try {
-            localStorage.setItem(id, JSON.stringify(values));
+            localStorage.setItem(id, JSON.stringify({ letters: values, assisted }));
         }
         catch {
             /* Private mode. */
         }
+    }
+    function save() {
+        revision++;
+        persist();
         for (const btn of buttons)
-            btn?.classList.remove("wrong", "right");
+            btn?.classList.remove("wrong", "right", "shown");
         $("#sources").replaceChildren();
         say("");
         complete = false;
         draw();
     }
     function put(letter) {
-        if (complete)
+        if (complete && assisted)
             return;
         values[pos] = letter;
         const path = indices(active);
-        const next = path.slice(path.indexOf(pos) + 1).find((k) => !values[k]);
+        const next = complete
+            ? path[path.indexOf(pos) + 1]
+            : path.slice(path.indexOf(pos) + 1).find((k) => !values[k]);
         if (next !== undefined)
             pos = next;
         else if (blank(active) !== undefined)
             pos = blank(active);
         else
-            cycle(1, true);
+            cycle(1, !complete);
         save();
         focusGrid();
         if (buttons.every((btn, i) => !btn || values[i]))
@@ -197,7 +230,7 @@ export function game(root, b) {
         }
         if (k === "Backspace" || k === "Delete") {
             e.preventDefault();
-            if (complete)
+            if (complete && assisted)
                 return;
             const path = indices(active);
             if (!values[pos] && k === "Backspace")
@@ -233,6 +266,15 @@ export function game(root, b) {
         }
     }
     $(".board").onkeydown = key;
+    input.onbeforeinput = (e) => {
+        if (e.inputType === "deleteContentBackward" ||
+            e.inputType === "deleteContentForward") {
+            e.preventDefault();
+            key(new KeyboardEvent("keydown", {
+                key: e.inputType.endsWith("Backward") ? "Backspace" : "Delete",
+            }));
+        }
+    };
     input.oninput = () => {
         const letters = input.value.toUpperCase().replace(/[^A-Z]/g, "");
         input.value = "";
@@ -248,6 +290,12 @@ export function game(root, b) {
             if (attempt !== revision || !root.contains(input))
                 return;
             const answer = solution.grid.join("");
+            if (answer.length !== 81 ||
+                words.some((w) => indices(w).some((i) => !/[A-Z]/.test(answer[i])) ||
+                    !solution?.words.some((a) => a.id === w.id &&
+                        a.clue === w.clue &&
+                        a.source.url.startsWith("https://"))))
+                throw Error("Stale solution");
             let wrong = 0, empty = 0;
             buttons.forEach((btn, i) => {
                 if (!btn)
@@ -262,10 +310,12 @@ export function game(root, b) {
                 else if (!ok)
                     wrong++;
             });
-            draw();
             complete = !wrong && !empty;
+            assisted ||= reveal;
+            persist();
+            draw();
             if (complete) {
-                say(reveal
+                say(assisted
                     ? "Solution revealed. Read the stories below."
                     : "Solved! All eight words are correct.");
                 $("#sources").innerHTML =
@@ -281,9 +331,18 @@ export function game(root, b) {
                             .join("");
             }
             else
-                say(wrong + " incorrect · " + empty + " blank");
+                say(buttons.filter(Boolean).length -
+                    empty -
+                    wrong +
+                    " correct · " +
+                    wrong +
+                    " incorrect · " +
+                    empty +
+                    " blank");
         }
         catch {
+            if (attempt !== revision || !root.contains(input))
+                return;
             say("Check unavailable. Try again.");
         }
     }
@@ -291,11 +350,14 @@ export function game(root, b) {
     $("#reveal").onclick = () => confirmAction("Reveal answers", "Fill every square and show the original reports.", () => void verify(true));
     $("#reset").onclick = () => confirmAction("Reset puzzle", "Clear your entries for this date.", () => {
         revision++;
+        assisted = false;
         values.fill("");
         select(words[0]);
         save();
     });
     draw();
-    if (buttons.every((btn, i) => !btn || values[i]))
+    if (assisted)
+        void verify(true);
+    else if (buttons.every((btn, i) => !btn || values[i]))
         void verify(false);
 }

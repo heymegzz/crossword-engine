@@ -2,88 +2,88 @@
   "id": "round-2",
   "date": "2026-12-18",
   "mask": [
-    "##.##.#.#",
-    "##.##.#.#",
-    "#.......#",
-    "##.##.#.#",
-    "##.##.##.",
-    "##.......",
-    "##.#.###.",
-    "####.###.",
-    "##.....#."
+    ".######.#",
+    ".###.....",
+    ".....##.#",
+    ".###.##.#",
+    ".#.#.##.#",
+    "##.....##",
+    "##.#.####",
+    "##.#.####",
+    "#........"
   ],
   "entries": [
     {
       "id": "1D",
       "row": 1,
-      "col": 3,
-      "clue": "State · 31st International Film Festival of ___ to conclude today",
+      "col": 1,
+      "clue": "Eastern Command celebrates Vijay ___ 2026 in Kolkata",
       "direction": "down",
-      "topic": "entertainment",
-      "size": 7
+      "topic": "other",
+      "size": 5
     },
     {
       "id": "2D",
       "row": 1,
-      "col": 6,
-      "clue": "Sport · India Men’s ___ team scripts history with maiden World Championships bronze",
+      "col": 8,
+      "clue": "Shahriar Kader Siddiky and ADB Country Director for Bangladesh Qingfeng ___",
       "direction": "down",
-      "topic": "sports",
-      "size": 6
+      "topic": "current_affairs",
+      "size": 5
+    },
+    {
+      "id": "3A",
+      "row": 2,
+      "col": 5,
+      "clue": "City slated for BJP’s National Executive meeting",
+      "direction": "across",
+      "topic": "current_affairs",
+      "size": 5
     },
     {
       "id": "3D",
-      "row": 1,
-      "col": 8,
-      "clue": "Transport · J&K LG Manoj Sinha expresses grief over tragic ___ accident in Pathankot",
+      "row": 2,
+      "col": 5,
+      "clue": "First name of President Murmu who arrived in Hyderabad for winter sojourn",
       "direction": "down",
-      "topic": "current_affairs",
-      "size": 4
+      "topic": "other",
+      "size": 8
     },
     {
       "id": "4A",
       "row": 3,
-      "col": 2,
-      "clue": "State · He also highlighted ___’s progress in healthcare, medical education …",
+      "col": 1,
+      "clue": "INS Amini is an Anti-Submarine Warfare Shallow ___ Craft",
       "direction": "across",
       "topic": "other",
-      "size": 7
+      "size": 5
     },
     {
       "id": "5D",
       "row": 5,
-      "col": 9,
-      "clue": "Ministry of ___ declares 21 December as Siddha Day",
+      "col": 3,
+      "clue": "Country · Prime Minister Modi reiterated ___’s support for lasting peace and stability in the region",
       "direction": "down",
-      "topic": "current_affairs",
+      "topic": "other",
       "size": 5
     },
     {
       "id": "6A",
       "row": 6,
       "col": 3,
-      "clue": "Sport · In Khammam, the national ___ competitions are underway with great …",
+      "clue": "Country · ___ qualify for 2027 Cricket World Cup Qualifier, defeating Namibia in Kathmandu",
       "direction": "across",
       "topic": "sports",
-      "size": 7
+      "size": 5
     },
     {
-      "id": "7D",
-      "row": 6,
-      "col": 5,
-      "clue": "Weather · According to IMD, ___ day conditions will prevail over Jammu-Kashmir, Ladakh …",
-      "direction": "down",
-      "topic": "other",
-      "size": 4
-    },
-    {
-      "id": "8A",
+      "id": "7A",
       "row": 9,
-      "col": 3,
-      "clue": "Office · … of senior advocate & serving ASG K M Nataraj as ___ of apex court",
+      "col": 2,
+      "clue": "Country whose poverty rate continued to rise despite 1.764 trillion rupees in welfare spending",
       "direction": "across",
       "topic": "current_affairs",
-      "size": 5
+      "size": 8
     }
   ]
 }

@@ -2,28 +2,28 @@
   "puzzle_id": "adaptive-2",
   "news_date": "2026-12-09",
   "grid": [
-    "###LANKA#",
-    "######E#S",
-    "##TIGER#U",
-    "##O#A#A#M",
-    "##KERALAM",
-    "##Y#H#A#I",
-    "#MODI###T",
-    "#########",
-    "#########"
+    "P#T##K#N#",
+    "R#E#NEPAL",
+    "A#L##R#G#",
+    "GOA##A#A#",
+    "U#N##L#L#",
+    "E#G##A#A#",
+    "#LAHKMEN#",
+    "##N####D#",
+    "#WATER###"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
-      "col": 4,
-      "answer": "LANKA",
-      "clue": "… before moving away from Sri ___ in a southwesterly direction",
+      "col": 1,
+      "answer": "PRAGUE",
+      "clue": "City · From ___, Prime Minister Modi will travel to Canada",
       "topic": "current_affairs",
       "source": {
-        "title": "Two cyclonic systems develop on either side of Equator in Indian Ocean",
-        "url": "https://newsonair.gov.in/two-cyclonic-systems-develop-on-either-side-of-equator-in-indian-ocean/",
+        "title": "PM Modi to undertake 4-nation visit to Czech Republic, Canada, US & Belgium from Dec 10",
+        "url": "https://newsonair.gov.in/pm-modi-to-undertake-4-nation-visit-to-czech-republic-canada-us-belgium-from-dec-10/",
         "published_date": "2026-12-09"
       }
     },
@@ -31,79 +31,23 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 7,
-      "answer": "KERALA",
-      "clue": "State · Akashvani to organise 71st National Symposium of Poets in ___ for the first time",
+      "col": 3,
+      "answer": "TELANGANA",
+      "clue": "State whose CM Revanth Reddy reviewed Nipah situation in Jagtial and Karimnagar",
       "topic": "current_affairs",
       "source": {
-        "title": "Akashvani to organise 71st National Symposium of Poets in Kerala for the first time",
-        "url": "https://newsonair.gov.in/akashvani-to-host-71st-sarvabhasha-kavi-sammelan-in-thiruvananthapuram-on-december-9/",
+        "title": "Telangana CM Revanth Reddy reviews Nipah situation in Jagtial and Karimnagar",
+        "url": "https://newsonair.gov.in/telangana-cm-revanth-reddy-reviews-nipah-situation-in-jagtial-and-karimnagar/",
         "published_date": "2026-12-09"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 2,
-      "col": 9,
-      "answer": "SUMMIT",
-      "clue": "Event · India reaffirms commitment to equitable access to next-generation TB vaccines at global ___",
-      "topic": "current_affairs",
-      "source": {
-        "title": "India reaffirms commitment to equitable access to next-generation TB vaccines at global summit",
-        "url": "https://newsonair.gov.in/india-reaffirms-commitment-to-equitable-access-to-next-generation-tb-vaccines-at-global-summit/",
-        "published_date": "2026-12-09"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 3,
-      "col": 3,
-      "answer": "TIGER",
-      "clue": "Environment · … as bait have been placed to capture the ___ alive",
-      "topic": "other",
-      "source": {
-        "title": "Forest Department deploys drones, CCTV cameras and trained elephants to capture escaped tiger in Tamil Nadu",
-        "url": "https://newsonair.gov.in/forest-department-deploys-drones-cctv-cameras-and-trained-elephants-to-capture-scaped-tiger-at-vandalur-rescue-centre-in-tamil-nadu/",
-        "published_date": "2026-12-09"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 3,
-      "col": 3,
-      "answer": "TOKYO",
-      "clue": "City · … Ashwini Vaishnaw meets senior executives of Mitsubishi, Fujifilm and Sumitomo Chemical in ___",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Electronics Minister Ashwini Vaishnaw meets senior executives of Mitsubishi, Fujifilm and Sumitomo Chemical in Tokyo",
-        "url": "https://newsonair.gov.in/electronics-minister-ashwini-vaishnaw-meets-senior-executives-of-mitsubishi-fujifilm-and-sumitomo-chemical-in-tokyo/",
-        "published_date": "2026-12-09"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 3,
-      "col": 5,
-      "answer": "GARHI",
-      "clue": "The couple also offered prayers at the Hanuman ___ temple",
-      "topic": "other",
-      "source": {
-        "title": "MoS Kirti Vardhan Singh criticises SP chief Akhilesh Yadav’s Ayodhya temple visit, calls it a political move",
-        "url": "https://newsonair.gov.in/mos-kirti-vardhan-singh-criticises-sp-chief-akhilesh-yadavs-ayodhya-temple-visit-calls-it-a-political-move/",
-        "published_date": "2026-12-09"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 5,
-      "col": 3,
+      "row": 1,
+      "col": 6,
       "answer": "KERALAM",
-      "clue": "State · 15th edition of International Admiral’s Cup Sailing Championship underway in ___",
+      "clue": "State where 15th edition of International Admiral’s Cup Sailing Championship is underway",
       "topic": "sports",
       "source": {
         "title": "15th edition of International Admiral’s Cup Sailing Championship underway in Keralam",
@@ -112,16 +56,72 @@
       }
     },
     {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "NAGALAND",
+      "clue": "State · 27th Hornbill Festival draws over 1.84 lakh visitors in first eight days in ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "27th Hornbill Festival draws over 1.84 lakh visitors in first eight days in Nagaland",
+        "url": "https://newsonair.gov.in/27th-hornbill-festival-draws-over-1-84-lakh-visitors-in-first-eight-days-in-nagaland/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "NEPAL",
+      "clue": "Country · Union Minister Nitin Gadkari calls on ___’s Prime Minister Balendra Shah in Kathmandu",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Union Minister Nitin Gadkari calls on Nepal’s Prime Minister Balendra Shah in Kathmandu",
+        "url": "https://newsonair.gov.in/union-minister-nitin-gadkari-calls-on-nepals-prime-minister-balendra-shah-in-kathmandu/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "GOA",
+      "clue": "State · BJP-ruled UP, Uttarakhand and ___ are due to go to polls early next year",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BJP president Nitin Nabin chairs meeting to review preparations for upcoming polls in three states",
+        "url": "https://newsonair.gov.in/bjp-president-nitin-nabin-chairs-meeting-to-review-preparations-for-upcoming-polls-in-three-states/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
       "id": "7A",
       "direction": "across",
       "row": 7,
       "col": 2,
-      "answer": "MODI",
-      "clue": "PM ___ to undertake 4-nation visit to Czech Republic, Canada, US & Belgium from Dec 10",
+      "answer": "LAHKMEN",
+      "clue": "State Law Minister ___ Rymbui moved the resolution for ratifying the constitutional amendment",
       "topic": "current_affairs",
       "source": {
-        "title": "PM Modi to undertake 4-nation visit to Czech Republic, Canada, US & Belgium from Dec 10",
-        "url": "https://newsonair.gov.in/pm-modi-to-undertake-4-nation-visit-to-czech-republic-canada-us-belgium-from-dec-10/",
+        "title": "Meghalaya Legislative Assembly passes resolution to ratify Constitution (132nd Amendment) Bill, 2026",
+        "url": "https://newsonair.gov.in/meghalaya-legislative-assembly-passes-resolution-to-ratify-constitution-132nd-amendment-bill-2026/",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "WATER",
+      "clue": "India stresses need for greater global cooperation in urban river management at UN ___ Conference",
+      "topic": "other",
+      "source": {
+        "title": "India stresses need for greater global cooperation in urban river management at UN Water Conference",
+        "url": "https://newsonair.gov.in/india-stresses-need-for-greater-global-cooperation-in-urban-river-management-at-un-water-conference/",
         "published_date": "2026-12-09"
       }
     }
@@ -131,118 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "KERALA"
+          "word": "8A",
+          "guess": "WATER"
         },
         {
-          "word": "7A",
-          "guess": "MODI"
+          "word": "5A",
+          "guess": "NEPAL"
         },
         {
           "word": "4D",
-          "guess": "TOKYO"
+          "guess": "NAGALAND"
         },
         {
-          "word": "6A",
-          "guess": "KERALAM"
+          "word": "2D",
+          "guess": "TELANGANA"
         },
         {
           "word": "3D",
-          "guess": "SUMMIT"
+          "guess": "KERALAM"
         },
         {
-          "word": "4A",
-          "guess": "TIGER"
+          "word": "1D",
+          "guess": "NATION"
         },
         {
-          "word": "1A",
+          "word": "6A",
           "guess": ""
         },
         {
-          "word": "5D",
+          "word": "7A",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 6
+      "gave_up": true,
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "KERALA"
+          "word": "8A",
+          "guess": "WATER"
         },
         {
-          "word": "7A",
-          "guess": "MODI"
+          "word": "5A",
+          "guess": "NEPAL"
         },
         {
           "word": "4D",
-          "guess": "TOKYO"
+          "guess": "NAGALAND"
         },
         {
-          "word": "6A",
-          "guess": "KERALAM"
+          "word": "2D",
+          "guess": "TELANGANA"
         },
         {
           "word": "3D",
-          "guess": "SUMMIT"
+          "guess": "KERALAM"
         },
         {
-          "word": "4A",
-          "guess": "TIGER"
+          "word": "1D",
+          "guess": "NATION"
         },
         {
-          "word": "1A",
+          "word": "6A",
           "guess": ""
         },
         {
-          "word": "5D",
+          "word": "7A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "KERALA"
+          "word": "8A",
+          "guess": "WATER"
         },
         {
-          "word": "1A",
-          "guess": "LANKA"
+          "word": "5A",
+          "guess": "NEPAL"
         },
         {
           "word": "7A",
-          "guess": "MODI"
+          "guess": "LAHKMEN"
         },
         {
           "word": "4D",
-          "guess": "TOKYO"
+          "guess": "NAGALAND"
         },
         {
           "word": "6A",
-          "guess": "KERALAM"
+          "guess": "GOA"
+        },
+        {
+          "word": "2D",
+          "guess": "TELANGANA"
         },
         {
           "word": "3D",
-          "guess": "SUMMIT"
+          "guess": "KERALAM"
         },
         {
-          "word": "4A",
-          "guess": "TOWER"
-        },
-        {
-          "word": "5D",
-          "guess": "KIRTI"
+          "word": "1D",
+          "guess": "PRAGUE"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 8
     }
   ]
 }

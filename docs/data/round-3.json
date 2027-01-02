@@ -2,88 +2,88 @@
   "id": "round-3",
   "date": "2026-12-22",
   "mask": [
-    ".....####",
-    "##.#.#.##",
-    "##......#",
-    "##.#.#.##",
-    "##.###.##",
-    "#......##",
-    "##.#.####",
-    "###.....#",
-    "####.####"
+    ".........",
+    ".#####.##",
+    ".#####.##",
+    ".##.##.##",
+    ".#.......",
+    ".##.##.#.",
+    ".#....##.",
+    "###.####.",
+    "###.#...."
   ],
   "entries": [
     {
       "id": "1A",
       "row": 1,
       "col": 1,
-      "clue": "Indian Air Force inducts indigenous HTT- 40 basic trainer aircraft – ___ in Chennai",
+      "clue": "City listed as the venue for Closing ceremony of 8th Edition of Khelo India Youth Games 2026",
       "direction": "across",
-      "topic": "current_affairs",
-      "size": 5
+      "topic": "sports",
+      "size": 9
     },
     {
-      "id": "2D",
+      "id": "1D",
       "row": 1,
-      "col": 3,
-      "clue": "State · Bird flu confirmed in Kollam district of ___",
+      "col": 1,
+      "clue": "Sri Lanka’s Inflation Climbs to 9.8%, ___ Since June 2023",
       "direction": "down",
       "topic": "current_affairs",
       "size": 7
     },
     {
-      "id": "3D",
+      "id": "2D",
       "row": 1,
-      "col": 5,
-      "clue": "… resolution, introduced by Congressman ___ Krishnamoorthi, received bipartisan support, including …",
+      "col": 7,
+      "clue": "Another set of images features Sheikh Mohamed bin Zayed at Rashtrapati ___ in 1996",
       "direction": "down",
-      "topic": "current_affairs",
-      "size": 4
+      "topic": "other",
+      "size": 6
     },
     {
-      "id": "4D",
-      "row": 2,
-      "col": 7,
-      "clue": "… Committee of the National ___ for Wildlife in New Delhi",
+      "id": "3D",
+      "row": 4,
+      "col": 4,
+      "clue": "First name of US President Trump who announced 100% tariff on anthracite coal imports",
+      "direction": "down",
+      "topic": "current_affairs",
+      "size": 6
+    },
+    {
+      "id": "4A",
+      "row": 5,
+      "col": 3,
+      "clue": "Catherine ___ to assume charge as caretaker head of United Nations",
+      "direction": "across",
+      "topic": "other",
+      "size": 7
+    },
+    {
+      "id": "5D",
+      "row": 5,
+      "col": 9,
+      "clue": "City · Centre prepares SOP to conserve and maintain heritage sites in ___",
       "direction": "down",
       "topic": "other",
       "size": 5
     },
     {
-      "id": "5A",
-      "row": 3,
-      "col": 3,
-      "clue": "City · India defeats Sri Lanka in first T20 International in ___",
-      "direction": "across",
-      "topic": "sports",
-      "size": 6
-    },
-    {
       "id": "6A",
-      "row": 6,
-      "col": 2,
-      "clue": "City · … India at Iberseries and Platino Industria in ___ in September 2025",
+      "row": 7,
+      "col": 3,
+      "clue": "Indian ___ to get two indigenously developed Shakti Electronic Warfare systems",
       "direction": "across",
-      "topic": "entertainment",
-      "size": 6
-    },
-    {
-      "id": "7D",
-      "row": 6,
-      "col": 5,
-      "clue": "Transport · Delhi govt announces 10-point ___ Safety Action Plan following DTC bus accident",
-      "direction": "down",
-      "topic": "current_affairs",
+      "topic": "other",
       "size": 4
     },
     {
-      "id": "8A",
-      "row": 8,
-      "col": 4,
-      "clue": "Event · The ___ were held from December 11 to 22, 2026, across six host …",
+      "id": "7A",
+      "row": 9,
+      "col": 6,
+      "clue": "Regulator that approved series of regulatory reforms aimed at improving market access",
       "direction": "across",
-      "topic": "sports",
-      "size": 5
+      "topic": "current_affairs",
+      "size": 4
     }
   ]
 }

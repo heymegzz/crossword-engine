@@ -2,38 +2,66 @@
   "puzzle_id": "adaptive-1",
   "news_date": "2026-12-07",
   "grid": [
-    "##MODI###",
-    "I###E####",
-    "M#BILL###",
-    "R###H####",
-    "ARABIA###",
-    "N##I#####",
-    "##CHESS##",
-    "###A#####",
-    "###RUPEES"
+    "#########",
+    "#####GURU",
+    "J#S#Y##E#",
+    "A#AMAN#V#",
+    "L#N#M##E#",
+    "I#GHUM#N#",
+    "S#A#N##U#",
+    "COMMANDER",
+    "O########"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
-      "row": 1,
-      "col": 3,
-      "answer": "MODI",
-      "clue": "PM ___ says, India’s soft power making global impact",
-      "topic": "current_affairs",
+      "row": 2,
+      "col": 6,
+      "answer": "GURU",
+      "clue": "President Droupadi Murmu to confer Shilp ___ and National Handicrafts Awards 2025 on December 11",
+      "topic": "other",
       "source": {
-        "title": "PM Modi says, India’s soft power making global impact",
-        "url": "https://newsonair.gov.in/pm-modi-says-indias-soft-power-influence-growing-worldwide-at-india-biennale26/",
+        "title": "President Droupadi Murmu to confer Shilp Guru and National Handicrafts Awards 2025 on December 11",
+        "url": "https://newsonair.gov.in/president-droupadi-murmu-to-confer-shilp-guru-and-national-handicrafts-awards-2025-on-december-11/",
         "published_date": "2026-12-07"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 1,
-      "col": 5,
-      "answer": "DELHI",
-      "clue": "City · … the Swasthya Sangam digital system in New ___ on Monday",
+      "row": 2,
+      "col": 8,
+      "answer": "REVENUE",
+      "clue": "Officer Trainees of Indian ___ Service call on President Droupadi Murmu",
+      "topic": "other",
+      "source": {
+        "title": "Officer Trainees of Indian Revenue Service call on President Droupadi Murmu",
+        "url": "https://newsonair.gov.in/officer-trainees-of-indian-revenue-service-call-on-president-droupadi-murmu/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "JALISCO",
+      "clue": "Similar demonstrations were held in states including ___, Queretaro and Yucatan",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Thousands protest in Mexico, other cities over election rules accused of favouring ruling party",
+        "url": "https://newsonair.gov.in/thousands-protest-in-mexico-other-cities-over-election-rules-accused-of-favouring-ruling-party/",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "SANGAM",
+      "clue": "Union Health Minister JP Nadda launched the Swasthya ___ digital system in New Delhi on Monday",
       "topic": "other",
       "source": {
         "title": "Health Minister JP Nadda launches Swasthya Sangam digital system to strengthen allied healthcare sector",
@@ -42,86 +70,58 @@
       }
     },
     {
-      "id": "3D",
+      "id": "5D",
       "direction": "down",
-      "row": 2,
-      "col": 1,
-      "answer": "IMRAN",
-      "clue": "… HC extends interim relief to actor ___ Khan in ‘Leave India’ notice case",
-      "topic": "entertainment",
-      "source": {
-        "title": "Bombay HC extends interim relief to actor Imran Khan in ‘Leave India’ notice case",
-        "url": "https://newsonair.gov.in/bombay-hc-extends-interim-relief-to-actor-imran-khan-in-leave-india-notice-case/",
-        "published_date": "2026-12-07"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
       "row": 3,
-      "col": 3,
-      "answer": "BILL",
-      "clue": "Manipur Assembly ratifies 132nd Constitutional Amendment ___",
+      "col": 5,
+      "answer": "YAMUNA",
+      "clue": "River · The Delhi government has set a target to clean the ___ River by 2029",
       "topic": "current_affairs",
       "source": {
-        "title": "Manipur Assembly ratifies 132nd Constitutional Amendment Bill",
-        "url": "https://newsonair.gov.in/manipur-assembly-ratifies-132nd-constitutional-amendment-bill/",
+        "title": "Delhi Cabinet Minister Parvesh Sahib Singh reviews ongoing efforts towards Yamuna River cleaning & rejuvenation",
+        "url": "https://newsonair.gov.in/delhi-cabinet-minister-parvesh-sahib-singh-reviews-ongoing-efforts-towards-yamuna-river-cleaning-rejuvenation/",
         "published_date": "2026-12-07"
       }
     },
     {
-      "id": "5A",
+      "id": "6A",
       "direction": "across",
-      "row": 5,
-      "col": 1,
-      "answer": "ARABIA",
-      "clue": "Saudi ___ reports drone attack on Riyadh skyscraper, power plant on Farasan island",
-      "topic": "current_affairs",
+      "row": 4,
+      "col": 3,
+      "answer": "AMAN",
+      "clue": "Asian Games champions ___ Sehrawat and Sujeet Kalkal were among the gold medallists",
+      "topic": "sports",
       "source": {
-        "title": "Saudi Arabia reports drone attack on Riyadh skyscraper, power plant on Farasan island",
-        "url": "https://newsonair.gov.in/saudi-arabia-reports-drone-attack-on-riyadh-skyscraper-power-plant-on-farasan-island/",
-        "published_date": "2026-12-07"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 5,
-      "col": 4,
-      "answer": "BIHAR",
-      "clue": "State · … Food Technology Entrepreneurship and Management at Vaishali district in ___",
-      "topic": "other",
-      "source": {
-        "title": "Food Processing Ministry receives over 99 acres for National Institute in Bihar’s Vaishali district",
-        "url": "https://newsonair.gov.in/food-processing-ministry-receives-over-99-acres-for-national-institute-in-bihars-vaishali-district/",
+        "title": "India win all 30 Senior Gold medals at 2026 Commonwealth Wrestling Championships in South Africa",
+        "url": "https://newsonair.gov.in/india-win-all-30-senior-gold-medals-at-2026-commonwealth-wrestling-championships-in-south-africa/",
         "published_date": "2026-12-07"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 7,
+      "row": 6,
       "col": 3,
-      "answer": "CHESS",
-      "clue": "Sport · In the World ___ Championship, Indian Grandmaster D",
-      "topic": "sports",
+      "answer": "GHUM",
+      "clue": "The steam locomotive returned on Sunday, the concluding day of the DHR ___ Winter Festival 2026",
+      "topic": "other",
       "source": {
-        "title": "World Chess Championship: Match ends in a draw, Uzbekistan’s Javokhir Sindarov leads D Gukesh 6-4 in Game 10",
-        "url": "https://newsonair.gov.in/world-chess-championship-match-ends-in-a-draw-uzbekistans-javokhir-sindarov-leads-d-gukesh-6-4-in-game-10/",
+        "title": "Darjeeling Himalayan Railway reintroduces steam locomotive Kiren after 30 years",
+        "url": "https://newsonair.gov.in/darjeeling-himalayan-railway-reintroduces-steam-locomotive-kiren-after-30-years/",
         "published_date": "2026-12-07"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 9,
-      "col": 4,
-      "answer": "RUPEES",
-      "clue": "Currency · Cash in Sri Lankan ___ and US dollars was also …",
-      "topic": "current_affairs",
+      "row": 8,
+      "col": 1,
+      "answer": "COMMANDER",
+      "clue": "Wing ___ Khushboo Gupta becomes first woman to command IAF operational flying unit",
+      "topic": "other",
       "source": {
-        "title": "Sri Lanka arrests 39 Chinese nationals in major cybercrime crackdown in Colombo",
-        "url": "https://newsonair.gov.in/sri-lanka-arrests-39-chinese-nationals-in-major-cybercrime-crackdown-in-colombo/",
+        "title": "Wing Commander Khushboo Gupta becomes first woman to command IAF operational flying unit",
+        "url": "https://newsonair.gov.in/wing-commander-khushboo-gupta-becomes-first-woman-to-command-iaf-operational-flying-unit/",
         "published_date": "2026-12-07"
       }
     }
@@ -131,118 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "IMRAN"
-        },
-        {
-          "word": "5A",
-          "guess": "ARABIA"
-        },
-        {
-          "word": "7A",
-          "guess": "CHESS"
+          "word": "2D",
+          "guess": "REVENUE"
         },
         {
           "word": "1A",
-          "guess": "MODI"
-        },
-        {
-          "word": "4A",
-          "guess": "BILL"
-        },
-        {
-          "word": "2D",
-          "guess": "DELHI"
-        },
-        {
-          "word": "6D",
-          "guess": "BIHAR"
+          "guess": "GURU"
         },
         {
           "word": "8A",
-          "guess": "ROWING"
+          "guess": "COMMANDER"
+        },
+        {
+          "word": "6A",
+          "guess": "AMAN"
+        },
+        {
+          "word": "4D",
+          "guess": "SANGAM"
+        },
+        {
+          "word": "5D",
+          "guess": "YAMUNA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "IMRAN"
-        },
-        {
-          "word": "5A",
-          "guess": "ARABIA"
+          "word": "2D",
+          "guess": "REVENUE"
         },
         {
           "word": "1A",
-          "guess": "MODI"
-        },
-        {
-          "word": "4A",
-          "guess": "BILL"
-        },
-        {
-          "word": "2D",
-          "guess": "DELHI"
-        },
-        {
-          "word": "7A",
-          "guess": "CHESS"
-        },
-        {
-          "word": "6D",
-          "guess": "BIHAR"
+          "guess": "GURU"
         },
         {
           "word": "8A",
-          "guess": "RULING"
+          "guess": "COMMANDER"
+        },
+        {
+          "word": "4D",
+          "guess": "SANGAM"
+        },
+        {
+          "word": "5D",
+          "guess": "YAMUNA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "IMRAN"
-        },
-        {
-          "word": "5A",
-          "guess": "ARABIA"
-        },
-        {
-          "word": "8A",
-          "guess": "RUPEES"
+          "word": "2D",
+          "guess": "REVENUE"
         },
         {
           "word": "1A",
-          "guess": "MODI"
+          "guess": "GURU"
         },
         {
-          "word": "2D",
-          "guess": "DELHI"
+          "word": "8A",
+          "guess": "COMMANDER"
         },
         {
-          "word": "4A",
-          "guess": "BILL"
+          "word": "3D",
+          "guess": "JALISCO"
+        },
+        {
+          "word": "4D",
+          "guess": "SANGAM"
+        },
+        {
+          "word": "5D",
+          "guess": "YAMUNA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
         },
         {
           "word": "7A",
-          "guess": "CHESS"
-        },
-        {
-          "word": "6D",
-          "guess": "BIHAR"
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 6
     }
   ]
 }

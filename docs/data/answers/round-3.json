@@ -2,15 +2,15 @@
   "puzzle_id": "round-3",
   "news_date": "2026-12-22",
   "grid": [
-    "ANKUR####",
-    "##E#A#B##",
-    "##RAJKOT#",
-    "##A#A#A##",
-    "##L###R##",
-    "#MADRID##",
-    "##M#O####",
-    "###GAMES#",
-    "####D####"
+    "HYDERABAD",
+    "I#####H##",
+    "G#####A##",
+    "H##D##V##",
+    "E#POLLARD",
+    "S##N##N#E",
+    "T#NAVY##L",
+    "###L####H",
+    "###D#SEBI"
   ],
   "words": [
     {
@@ -18,12 +18,26 @@
       "direction": "across",
       "row": 1,
       "col": 1,
-      "answer": "ANKUR",
-      "clue": "Indian Air Force inducts indigenous HTT- 40 basic trainer aircraft – ___ in Chennai",
+      "answer": "HYDERABAD",
+      "clue": "City listed as the venue for Closing ceremony of 8th Edition of Khelo India Youth Games 2026",
+      "topic": "sports",
+      "source": {
+        "title": "Closing ceremony of 8th Edition of Khelo India Youth Games 2026 to be held in Hyderabad",
+        "url": "https://newsonair.gov.in/closing-ceremony-of-8th-edition-of-khelo-india-youth-games-2026-to-be-held-in-hyderabad/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "HIGHEST",
+      "clue": "Sri Lanka’s Inflation Climbs to 9.8%, ___ Since June 2023",
       "topic": "current_affairs",
       "source": {
-        "title": "Indian Air Force inducts indigenous HTT- 40 basic trainer aircraft – Ankur in Chennai",
-        "url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-at-air-force-station-tambaram-today/",
+        "title": "Sri Lanka’s Inflation Climbs to 9.8%, Highest Since June 2023",
+        "url": "https://newsonair.gov.in/sri-lankas-inflation-climbs-to-9-8-per-cent-highest-since-june-2023/",
         "published_date": "2026-12-22"
       }
     },
@@ -31,97 +45,83 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 3,
-      "answer": "KERALAM",
-      "clue": "State · Bird flu confirmed in Kollam district of ___",
-      "topic": "current_affairs",
+      "col": 7,
+      "answer": "BHAVAN",
+      "clue": "Another set of images features Sheikh Mohamed bin Zayed at Rashtrapati ___ in 1996",
+      "topic": "other",
       "source": {
-        "title": "Bird flu confirmed in Kollam district of Keralam",
-        "url": "https://newsonair.gov.in/bird-flu-confirmed-in-kollam-district-of-keralam/",
+        "title": "India-UAE archival exhibition showcasing historic ties opens at Sheikh Zayed Festival in Abu Dhabi",
+        "url": "https://newsonair.gov.in/india-uae-archival-exhibition-showcasing-historic-ties-opens-at-sheikh-zayed-festival-in-abu-dhabi-inb/",
         "published_date": "2026-12-22"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 1,
-      "col": 5,
-      "answer": "RAJA",
-      "clue": "… resolution, introduced by Congressman ___ Krishnamoorthi, received bipartisan support, including …",
+      "row": 4,
+      "col": 4,
+      "answer": "DONALD",
+      "clue": "First name of US President Trump who announced 100% tariff on anthracite coal imports",
       "topic": "current_affairs",
       "source": {
-        "title": "US House passes resolution recognising Indian American contributions",
-        "url": "https://newsonair.gov.in/us-house-passes-resolution-recognising-indian-american-contributions/",
+        "title": "US President Donald Trump announces 100% tariff on anthracite coal imports",
+        "url": "https://newsonair.gov.in/us-president-donald-trump-announces-100-tariff-on-anthracite-coal-imports/",
         "published_date": "2026-12-22"
       }
     },
     {
-      "id": "4D",
-      "direction": "down",
-      "row": 2,
-      "col": 7,
-      "answer": "BOARD",
-      "clue": "… Committee of the National ___ for Wildlife in New Delhi",
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "POLLARD",
+      "clue": "Catherine ___ to assume charge as caretaker head of United Nations",
       "topic": "other",
       "source": {
-        "title": "Environment Minister Bhupender Yadav chairs 93rd meeting of Standing Committee of National Board for Wildlife",
-        "url": "https://newsonair.gov.in/environment-minister-bhupender-yadav-chairs-93rd-meeting-of-standing-committee-of-national-board-for-wildlife/",
+        "title": "Catherine Pollard to assume charge as caretaker head of United Nations",
+        "url": "https://newsonair.gov.in/catherine-pollard-to-assume-charge-as-caretaker-head-of-united-nations/",
         "published_date": "2026-12-22"
       }
     },
     {
-      "id": "5A",
-      "direction": "across",
-      "row": 3,
-      "col": 3,
-      "answer": "RAJKOT",
-      "clue": "City · India defeats Sri Lanka in first T20 International in ___",
-      "topic": "sports",
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "DELHI",
+      "clue": "City · Centre prepares SOP to conserve and maintain heritage sites in ___",
+      "topic": "other",
       "source": {
-        "title": "India defeats Sri Lanka in first T20 International in Rajkot",
-        "url": "https://newsonair.gov.in/t20i-indian-men-defeat-lanka-by-five-wickets-in-first-match/",
+        "title": "Centre prepares SOP to conserve and maintain heritage sites in Delhi",
+        "url": "https://newsonair.gov.in/centre-prepares-sop-to-conserve-and-maintain-heritage-sites-in-delhi/",
         "published_date": "2026-12-22"
       }
     },
     {
       "id": "6A",
       "direction": "across",
-      "row": 6,
-      "col": 2,
-      "answer": "MADRID",
-      "clue": "City · … India at Iberseries and Platino Industria in ___ in September 2025",
-      "topic": "entertainment",
+      "row": 7,
+      "col": 3,
+      "answer": "NAVY",
+      "clue": "Indian ___ to get two indigenously developed Shakti Electronic Warfare systems",
+      "topic": "other",
       "source": {
-        "title": "Indian film ‘The Dragon Letter’ shortlisted in Live Action Short Film category for 99th Academy Awards 2027",
-        "url": "https://newsonair.gov.in/indian-film-the-dragon-letter-shortlisted-in-live-action-short-film-category-for-99th-academy-awards-2027/",
+        "title": "Indian Navy to get two indigenously developed Shakti Electronic Warfare systems",
+        "url": "https://newsonair.gov.in/indian-navy-to-get-two-indigenously-developed-shakti-electronic-warfare-systems/",
         "published_date": "2026-12-22"
       }
     },
     {
-      "id": "7D",
-      "direction": "down",
-      "row": 6,
-      "col": 5,
-      "answer": "ROAD",
-      "clue": "Transport · Delhi govt announces 10-point ___ Safety Action Plan following DTC bus accident",
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "SEBI",
+      "clue": "Regulator that approved series of regulatory reforms aimed at improving market access",
       "topic": "current_affairs",
       "source": {
-        "title": "Delhi govt announces 10-point Road Safety Action Plan following DTC bus accident",
-        "url": "https://newsonair.gov.in/delhi-govt-announces-10-point-road-safety-action-plan-following-dtc-bus-accident/",
-        "published_date": "2026-12-22"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
-      "row": 8,
-      "col": 4,
-      "answer": "GAMES",
-      "clue": "Event · The ___ were held from December 11 to 22, 2026, across six host …",
-      "topic": "sports",
-      "source": {
-        "title": "Closing ceremony of 8th Edition of Khelo India Youth Games 2026 to be held in Hyderabad",
-        "url": "https://newsonair.gov.in/closing-ceremony-of-8th-edition-of-khelo-india-youth-games-2026-to-be-held-in-hyderabad/",
+        "title": "SEBI approves series of regulatory reforms aimed at improving market access",
+        "url": "https://newsonair.gov.in/sebi-approves-series-of-regulatory-reforms-aimed-at-improving-market-access/",
         "published_date": "2026-12-22"
       }
     }
@@ -131,74 +131,74 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "7D",
-          "guess": "ROAD"
-        },
-        {
-          "word": "1A",
-          "guess": "ANKUR"
-        },
-        {
-          "word": "8A",
-          "guess": "GAMES"
-        },
-        {
-          "word": "2D",
-          "guess": "KERALAM"
-        },
-        {
-          "word": "5A",
-          "guess": "RAJKOT"
-        },
-        {
-          "word": "4D",
-          "guess": "BOARD"
-        },
-        {
-          "word": "3D",
-          "guess": ""
+          "word": "1D",
+          "guess": "HIGHEST"
         },
         {
           "word": "6A",
+          "guess": "NAVY"
+        },
+        {
+          "word": "4A",
+          "guess": "POLLARD"
+        },
+        {
+          "word": "3D",
+          "guess": "DONALD"
+        },
+        {
+          "word": "5D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "7A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "1A",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "2D",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "7D",
-          "guess": "ROAD"
+          "word": "1D",
+          "guess": "HIGHEST"
         },
         {
           "word": "6A",
-          "guess": "MADRID"
+          "guess": "NAVY"
         },
         {
-          "word": "1A",
-          "guess": "ANKUR"
-        },
-        {
-          "word": "2D",
-          "guess": "KERALAM"
-        },
-        {
-          "word": "5A",
-          "guess": "RAJKOT"
-        },
-        {
-          "word": "4D",
-          "guess": "BOARD"
-        },
-        {
-          "word": "8A",
-          "guess": "GAMES"
+          "word": "4A",
+          "guess": "POLLARD"
         },
         {
           "word": "3D",
+          "guess": "DONALD"
+        },
+        {
+          "word": "5D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "7A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "1A",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "2D",
           "guess": ""
         }
       ],
@@ -209,40 +209,40 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "7D",
-          "guess": "ROAD"
-        },
-        {
-          "word": "1A",
-          "guess": "ANKUR"
-        },
-        {
-          "word": "3D",
-          "guess": "RAJA"
-        },
-        {
-          "word": "5A",
-          "guess": "RAJKOT"
-        },
-        {
-          "word": "2D",
-          "guess": "KERALAM"
-        },
-        {
-          "word": "4D",
-          "guess": "BOARD"
-        },
-        {
-          "word": "8A",
-          "guess": "RAJYA"
+          "word": "1D",
+          "guess": "HIGHEST"
         },
         {
           "word": "6A",
-          "guess": "HATRED"
+          "guess": "NAVY"
+        },
+        {
+          "word": "4A",
+          "guess": "POLLARD"
+        },
+        {
+          "word": "3D",
+          "guess": "DONALD"
+        },
+        {
+          "word": "5D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "7A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "1A",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "2D",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     }
   ]
 }

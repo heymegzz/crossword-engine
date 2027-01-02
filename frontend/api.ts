@@ -1,5 +1,11 @@
 export type Edition = { id: string; date: string; kind: string };
-export type Catalog = { puzzles: Edition[]; repo: string; kind: string };
+export type Catalog = {
+  test: string;
+  training: string;
+  puzzles: Edition[];
+  repo: string;
+  kind: string;
+};
 export type Entry = {
   id: string;
   row: number;
@@ -17,7 +23,7 @@ export type Board = {
 };
 export type Solution = {
   grid: string[];
-  words: { id: string; source: { title: string; url: string } }[];
+  words: { id: string; clue: string; source: { title: string; url: string } }[];
 };
 export type Play = {
   persona: string;
@@ -27,15 +33,39 @@ export type Play = {
 };
 export type Replay = {
   record: Play;
-  events: { correct: boolean; streak: number; support: number }[];
+  limit: number;
+  events: {
+    full: boolean;
+    correct: boolean;
+    streak: number;
+    support: number;
+  }[];
 };
 export type Round = {
+  run_id: string;
+  after: Record<string, [number, number]>;
   round: number;
   news_date: string;
   scores: Record<string, number>;
   selected: number;
   initial_choice: number;
   metrics: Metrics;
+  following: null | {
+    cost_difference: number;
+    changed: boolean;
+    previous_index: number;
+    chosen: number;
+    measured_scores: number[];
+    before_words: Record<string, string>;
+    after_words: Record<string, string>;
+  };
+  explanation: {
+    persona: string;
+    feature: string;
+    observation: string;
+    estimate: string;
+    interpretation: string;
+  }[];
   changes: {
     feature: string;
     hits: number;
@@ -45,14 +75,24 @@ export type Round = {
   }[];
 };
 type Metrics = {
+  puzzles: number;
+  sessions: number;
+  mean_spread: number;
+  correct: number;
+  attempts: number;
+  abstentions: number;
+  hits: number;
+  joint: number;
+  abandoned: number;
   distance: number;
   hit_rate: number;
   give_up_rate: number;
   worst: number;
   accuracy: number;
 };
-type Arm = { plays: Play[]; metrics: Metrics };
+type Arm = { selected: number; plays: Play[]; metrics: Metrics };
 export type Results = {
+  id: string;
   kind: string;
   summary: { baseline: Metrics; adaptive: Metrics };
   results: { news_date: string; baseline: Arm; adaptive: Arm }[];
@@ -60,10 +100,13 @@ export type Results = {
 
 export async function get<T>(key: string): Promise<T> {
   const response = await fetch("data/" + key + ".json", {
+    cache: "no-cache",
     signal: AbortSignal.timeout(12000),
   });
   if (!response.ok) throw Error("Unavailable edition");
-  return response.json();
+  const body = await response.json();
+  if (!body) throw Error("Empty record");
+  return body;
 }
 export function one<T extends Element = HTMLElement>(
   selector: string,

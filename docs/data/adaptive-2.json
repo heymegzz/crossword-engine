@@ -2,88 +2,88 @@
   "id": "adaptive-2",
   "date": "2026-12-09",
   "mask": [
-    "###.....#",
-    "######.#.",
-    "##.....#.",
-    "##.#.#.#.",
-    "##.......",
-    "##.#.#.#.",
-    "#....###.",
-    "#########",
-    "#########"
+    ".#.##.#.#",
+    ".#.#.....",
+    ".#.##.#.#",
+    "...##.#.#",
+    ".#.##.#.#",
+    ".#.##.#.#",
+    "#.......#",
+    "##.####.#",
+    "#.....###"
   ],
   "entries": [
     {
-      "id": "1A",
+      "id": "1D",
       "row": 1,
-      "col": 4,
-      "clue": "… before moving away from Sri ___ in a southwesterly direction",
-      "direction": "across",
+      "col": 1,
+      "clue": "City · From ___, Prime Minister Modi will travel to Canada",
+      "direction": "down",
       "topic": "current_affairs",
-      "size": 5
+      "size": 6
     },
     {
       "id": "2D",
       "row": 1,
-      "col": 7,
-      "clue": "State · Akashvani to organise 71st National Symposium of Poets in ___ for the first time",
+      "col": 3,
+      "clue": "State whose CM Revanth Reddy reviewed Nipah situation in Jagtial and Karimnagar",
       "direction": "down",
       "topic": "current_affairs",
-      "size": 6
+      "size": 9
     },
     {
       "id": "3D",
-      "row": 2,
-      "col": 9,
-      "clue": "Event · India reaffirms commitment to equitable access to next-generation TB vaccines at global ___",
+      "row": 1,
+      "col": 6,
+      "clue": "State where 15th edition of International Admiral’s Cup Sailing Championship is underway",
       "direction": "down",
-      "topic": "current_affairs",
-      "size": 6
-    },
-    {
-      "id": "4A",
-      "row": 3,
-      "col": 3,
-      "clue": "Environment · … as bait have been placed to capture the ___ alive",
-      "direction": "across",
-      "topic": "other",
-      "size": 5
+      "topic": "sports",
+      "size": 7
     },
     {
       "id": "4D",
-      "row": 3,
-      "col": 3,
-      "clue": "City · … Ashwini Vaishnaw meets senior executives of Mitsubishi, Fujifilm and Sumitomo Chemical in ___",
+      "row": 1,
+      "col": 8,
+      "clue": "State · 27th Hornbill Festival draws over 1.84 lakh visitors in first eight days in ___",
       "direction": "down",
-      "topic": "current_affairs",
-      "size": 5
+      "topic": "entertainment",
+      "size": 8
     },
     {
-      "id": "5D",
-      "row": 3,
+      "id": "5A",
+      "row": 2,
       "col": 5,
-      "clue": "The couple also offered prayers at the Hanuman ___ temple",
-      "direction": "down",
-      "topic": "other",
+      "clue": "Country · Union Minister Nitin Gadkari calls on ___’s Prime Minister Balendra Shah in Kathmandu",
+      "direction": "across",
+      "topic": "current_affairs",
       "size": 5
     },
     {
       "id": "6A",
-      "row": 5,
-      "col": 3,
-      "clue": "State · 15th edition of International Admiral’s Cup Sailing Championship underway in ___",
+      "row": 4,
+      "col": 1,
+      "clue": "State · BJP-ruled UP, Uttarakhand and ___ are due to go to polls early next year",
       "direction": "across",
-      "topic": "sports",
-      "size": 7
+      "topic": "current_affairs",
+      "size": 3
     },
     {
       "id": "7A",
       "row": 7,
       "col": 2,
-      "clue": "PM ___ to undertake 4-nation visit to Czech Republic, Canada, US & Belgium from Dec 10",
+      "clue": "State Law Minister ___ Rymbui moved the resolution for ratifying the constitutional amendment",
       "direction": "across",
       "topic": "current_affairs",
-      "size": 4
+      "size": 7
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 2,
+      "clue": "India stresses need for greater global cooperation in urban river management at UN ___ Conference",
+      "direction": "across",
+      "topic": "other",
+      "size": 5
     }
   ]
 }

@@ -2,87 +2,87 @@
   "id": "adaptive-3",
   "date": "2026-12-26",
   "mask": [
-    "######.##",
-    ".....#.##",
-    "####.#.#.",
-    "##.......",
-    "#.##.#.#.",
-    "#......#.",
-    "#.######.",
-    "......###",
-    "#########"
+    "......##.",
+    "###.####.",
+    ".##.####.",
+    ".#.......",
+    ".#######.",
+    ".........",
+    ".##.####.",
+    "##......#",
+    "###.#####"
   ],
   "entries": [
     {
-      "id": "1D",
+      "id": "1A",
       "row": 1,
-      "col": 7,
-      "clue": "… claims 2 more oil tankers exploded after striking naval mines near ___ of Hormuz",
-      "direction": "down",
-      "topic": "current_affairs",
+      "col": 1,
+      "clue": "Under Jalyukt ___ Abhiyan 3, nearly 5,000 water conservation ponds are proposed to be constructed",
+      "direction": "across",
+      "topic": "other",
       "size": 6
     },
     {
-      "id": "2A",
-      "row": 2,
-      "col": 1,
-      "clue": "City · PM Modi to chair 6th National Conference of Chief Secretaries in New ___ today",
-      "direction": "across",
-      "topic": "current_affairs",
-      "size": 5
+      "id": "2D",
+      "row": 1,
+      "col": 4,
+      "clue": "VP, PM and other leaders pay tribute to brave Sahibzades on ___ Baal Diwas",
+      "direction": "down",
+      "topic": "other",
+      "size": 4
     },
     {
       "id": "3D",
-      "row": 2,
-      "col": 5,
-      "clue": "Bangladeshi filmmaker Morshedul ___ taken into police custody in Dhaka",
+      "row": 1,
+      "col": 9,
+      "clue": "State where HM Amit Shah launched ceremony of Chaturved texts at NFSU",
       "direction": "down",
-      "topic": "entertainment",
-      "size": 5
+      "topic": "other",
+      "size": 7
     },
     {
       "id": "4D",
       "row": 3,
-      "col": 9,
-      "clue": "City · In ___ and Kashmir, the Shri Mata Vaishno Devi Yatra …",
+      "col": 1,
+      "clue": "Country · ___’s capital goods output surges 22.5% in October 2026",
       "direction": "down",
-      "topic": "current_affairs",
+      "topic": "other",
       "size": 5
     },
     {
       "id": "5A",
       "row": 4,
       "col": 3,
-      "clue": "City · … at the Vivekananda Yuba Bharati Hockey Stadium in ___ tomorrow",
+      "clue": "State whose Governor attends Platinum Jubilee celebration of Suryamaninagar Higher Secondary School",
       "direction": "across",
-      "topic": "sports",
+      "topic": "current_affairs",
       "size": 7
     },
     {
-      "id": "6D",
-      "row": 5,
-      "col": 2,
-      "clue": "… nine places to lead South ___ in the 2026 global rankings",
+      "id": "6A",
+      "row": 6,
+      "col": 1,
+      "clue": "Country · Earthquake of magnitude 5.5 strikes ___’s Sulawesi Island",
+      "direction": "across",
+      "topic": "other",
+      "size": 9
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 4,
+      "clue": "CM ___ Abdullah deploys Ministers across J&K to monitor weather situation",
       "direction": "down",
       "topic": "other",
       "size": 4
     },
     {
-      "id": "7A",
-      "row": 6,
-      "col": 2,
-      "clue": "Event · … of the three-day Nandurbar Development ___ 2026, CM said the government would …",
-      "direction": "across",
-      "topic": "current_affairs",
-      "size": 6
-    },
-    {
       "id": "8A",
       "row": 8,
-      "col": 1,
-      "clue": "HM Amit Shah pays tribute to ___ Udham Singh on his birth anniversary",
+      "col": 3,
+      "clue": "INS Ikshak arrived at Port ___ on the 24th of December",
       "direction": "across",
-      "topic": "current_affairs",
+      "topic": "other",
       "size": 6
     }
   ]

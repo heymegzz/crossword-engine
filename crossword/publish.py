@@ -4,9 +4,9 @@ import json
 from pathlib import Path
 from typing import Any
 
-from .experiment import dump, restore, signature
+from .experiment import DEMO, RESERVED, dump, restore, signature, verify_run
 from .grid import Puzzle, validate
-from .scoring import replay, review
+from .scoring import LIMIT, replay, review
 
 SITE = Path("docs")
 REPO = "https://github.com/heymegzz/crossword-engine"
@@ -30,13 +30,27 @@ def playable(p: Puzzle) -> dict:
 
 
 def publish(training: Path, experiment: Path, site: Path = SITE) -> None:
+    if (
+        site == SITE
+        and (site / "data/index.json").is_file()
+        and load(site / "data/index.json")["kind"] == "final"
+        and load(experiment / "run.json")["kind"] != "final"
+    ):
+        raise ValueError("Preserve the evaluated archive")
     parent, state = restore(training)
-    run = load(experiment / "run.json")
+    kind = load(experiment / "run.json")["kind"]
+    run = verify_run(training, experiment, RESERVED if kind == "final" else DEMO, kind)
     if run["parent"] != parent["id"] or run["frozen"] != signature(state):
         raise ValueError("Experiment mismatch")
     log = load(training / "improvement-log.json")
     api = site / "data"
     puzzles = []
+    remove_after_publish = (
+        set(api.glob("*.json"))
+        | set((api / "answers").glob("*.json"))
+        | set((api / "players").glob("*.json"))
+    )
+    obsolete_prefix = "adaptive-" if kind == "final" else "final-"
     for folder, prefix, size in [
         (experiment, "final" if run["kind"] == "final" else "adaptive", 3),
         (training, "round", 5),
@@ -50,7 +64,15 @@ def publish(training: Path, experiment: Path, site: Path = SITE) -> None:
             dump(api / f"{name}.json", view)
             dump(api / "answers" / f"{name}.json", p)
             tries = [
-                {"record": r, "events": replay(p, r["persona"], r["attempts"])[1]}
+                {
+                    "record": r,
+                    "limit": LIMIT[r["persona"]],
+                    "events": [
+                        event
+                        | {"full": event["topic"] == r["persona"].removesuffix("_fan")}
+                        for event in replay(p, r["persona"], r["attempts"])[1]
+                    ],
+                }
                 for r in p["plays"]
             ]
             dump(api / "players" / f"{name}.json", tries)
@@ -63,6 +85,11 @@ def publish(training: Path, experiment: Path, site: Path = SITE) -> None:
             )
     dump(api / "learning.json", log)
     dump(api / "evaluation.json", run)
+    if kind == "rehearsal":
+        dump(
+            api / "baseline.json",
+            [load(experiment / f"baseline-{i}.json") for i in (1, 2, 3)],
+        )
     dump(api / "training.json", parent)
     dump(
         api / "index.json",
@@ -76,8 +103,20 @@ def publish(training: Path, experiment: Path, site: Path = SITE) -> None:
     )
     dump(
         api / "health.json",
-        {"status": "ok", "count": len(puzzles), "kind": run["kind"]},
+        {
+            "status": "ok",
+            "count": len(puzzles),
+            "kind": run["kind"],
+            "version": 2,
+            "training": parent["id"],
+            "experiment": run["id"],
+            "checkpoint": parent["frozen"],
+            "revision": parent["revision"],
+        },
     )
+    for old in remove_after_publish:
+        if old.name.startswith(obsolete_prefix) and old.stem.split("-")[-1].isdigit():
+            old.unlink()
     for path in (training, experiment):
         for manifest in sorted(path.glob("manifest-*.json")):
             dump(api / "provenance" / path.name / manifest.name, load(manifest))
@@ -87,4 +126,6 @@ def publish(training: Path, experiment: Path, site: Path = SITE) -> None:
 if __name__ == "__main__":
     from .experiment import RUNS
 
+    if (RUNS / "final").exists():
+        raise SystemExit("Use finalize for the dated deployment.")
     publish(RUNS / "training", RUNS / "demo")

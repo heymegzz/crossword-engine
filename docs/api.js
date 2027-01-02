@@ -1,10 +1,14 @@
 export async function get(key) {
     const response = await fetch("data/" + key + ".json", {
+        cache: "no-cache",
         signal: AbortSignal.timeout(12000),
     });
     if (!response.ok)
         throw Error("Unavailable edition");
-    return response.json();
+    const body = await response.json();
+    if (!body)
+        throw Error("Empty record");
+    return body;
 }
 export function one(selector, scope = document) {
     const found = scope.querySelector(selector);

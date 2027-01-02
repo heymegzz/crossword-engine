@@ -1,0 +1,309 @@
+{
+  "round": {
+    "scores": [
+      [
+        8,
+        7,
+        7
+      ],
+      [
+        6,
+        6,
+        7
+      ],
+      [
+        7,
+        7,
+        7
+      ],
+      [
+        7,
+        6,
+        7
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "counts": {
+      "sports_fan": {
+        "attempts": 40,
+        "correct": 34,
+        "empty": 6,
+        "stops": 0,
+        "hits": 2
+      },
+      "entertainment_fan": {
+        "attempts": 40,
+        "correct": 32,
+        "empty": 8,
+        "stops": 0,
+        "hits": 3
+      },
+      "current_affairs_fan": {
+        "attempts": 40,
+        "correct": 34,
+        "empty": 6,
+        "stops": 0,
+        "hits": 1
+      }
+    },
+    "access": {
+      "full": {
+        "attempts": 23,
+        "correct": 23,
+        "empty": 0
+      },
+      "sports_fan/full": {
+        "attempts": 6,
+        "correct": 6,
+        "empty": 0
+      },
+      "headline": {
+        "attempts": 97,
+        "correct": 77,
+        "empty": 20
+      },
+      "sports_fan/headline": {
+        "attempts": 34,
+        "correct": 28,
+        "empty": 6
+      },
+      "entertainment_fan/headline": {
+        "attempts": 38,
+        "correct": 30,
+        "empty": 8
+      },
+      "entertainment_fan/full": {
+        "attempts": 2,
+        "correct": 2,
+        "empty": 0
+      },
+      "current_affairs_fan/headline": {
+        "attempts": 25,
+        "correct": 19,
+        "empty": 6
+      },
+      "current_affairs_fan/full": {
+        "attempts": 15,
+        "correct": 15,
+        "empty": 0
+      }
+    },
+    "topics": {
+      "sports": 6,
+      "current_affairs": 15,
+      "entertainment": 2,
+      "other": 17
+    },
+    "hits": 6,
+    "joint": 1,
+    "distance": 0.6666666666666666,
+    "worst": 2,
+    "correct": 100,
+    "attempts": 120,
+    "abandoned": 0,
+    "abstentions": 20,
+    "mean_spread": 0.6
+  },
+  "baseline": {
+    "scores": [
+      [
+        7,
+        5,
+        6
+      ],
+      [
+        7,
+        7,
+        8
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "counts": {
+      "sports_fan": {
+        "attempts": 24,
+        "correct": 20,
+        "empty": 4,
+        "stops": 0,
+        "hits": 1
+      },
+      "entertainment_fan": {
+        "attempts": 24,
+        "correct": 18,
+        "empty": 5,
+        "stops": 0,
+        "hits": 2
+      },
+      "current_affairs_fan": {
+        "attempts": 24,
+        "correct": 20,
+        "empty": 3,
+        "stops": 0,
+        "hits": 2
+      }
+    },
+    "access": {
+      "full": {
+        "attempts": 12,
+        "correct": 12,
+        "empty": 0
+      },
+      "sports_fan/full": {
+        "attempts": 3,
+        "correct": 3,
+        "empty": 0
+      },
+      "headline": {
+        "attempts": 60,
+        "correct": 46,
+        "empty": 12
+      },
+      "sports_fan/headline": {
+        "attempts": 21,
+        "correct": 17,
+        "empty": 4
+      },
+      "entertainment_fan/headline": {
+        "attempts": 23,
+        "correct": 17,
+        "empty": 5
+      },
+      "current_affairs_fan/headline": {
+        "attempts": 16,
+        "correct": 12,
+        "empty": 3
+      },
+      "current_affairs_fan/full": {
+        "attempts": 8,
+        "correct": 8,
+        "empty": 0
+      },
+      "entertainment_fan/full": {
+        "attempts": 1,
+        "correct": 1,
+        "empty": 0
+      }
+    },
+    "topics": {
+      "other": 12,
+      "current_affairs": 8,
+      "sports": 3,
+      "entertainment": 1
+    },
+    "hits": 5,
+    "joint": 1,
+    "distance": 0.5555555555555556,
+    "worst": 2,
+    "correct": 58,
+    "attempts": 72,
+    "abandoned": 0,
+    "abstentions": 12,
+    "mean_spread": 1
+  },
+  "adaptive": {
+    "scores": [
+      [
+        6,
+        5,
+        6
+      ],
+      [
+        5,
+        5,
+        8
+      ],
+      [
+        6,
+        6,
+        6
+      ]
+    ],
+    "counts": {
+      "sports_fan": {
+        "attempts": 24,
+        "correct": 17,
+        "empty": 6,
+        "stops": 1,
+        "hits": 3
+      },
+      "entertainment_fan": {
+        "attempts": 24,
+        "correct": 16,
+        "empty": 7,
+        "stops": 0,
+        "hits": 3
+      },
+      "current_affairs_fan": {
+        "attempts": 24,
+        "correct": 20,
+        "empty": 4,
+        "stops": 0,
+        "hits": 2
+      }
+    },
+    "access": {
+      "headline": {
+        "attempts": 61,
+        "correct": 42,
+        "empty": 17
+      },
+      "sports_fan/headline": {
+        "attempts": 22,
+        "correct": 15,
+        "empty": 6
+      },
+      "full": {
+        "attempts": 11,
+        "correct": 11,
+        "empty": 0
+      },
+      "sports_fan/full": {
+        "attempts": 2,
+        "correct": 2,
+        "empty": 0
+      },
+      "entertainment_fan/headline": {
+        "attempts": 23,
+        "correct": 15,
+        "empty": 7
+      },
+      "current_affairs_fan/headline": {
+        "attempts": 16,
+        "correct": 12,
+        "empty": 4
+      },
+      "current_affairs_fan/full": {
+        "attempts": 8,
+        "correct": 8,
+        "empty": 0
+      },
+      "entertainment_fan/full": {
+        "attempts": 1,
+        "correct": 1,
+        "empty": 0
+      }
+    },
+    "topics": {
+      "other": 13,
+      "current_affairs": 8,
+      "sports": 2,
+      "entertainment": 1
+    },
+    "hits": 8,
+    "joint": 2,
+    "distance": 0.2222222222222222,
+    "worst": 2,
+    "correct": 53,
+    "attempts": 72,
+    "abandoned": 1,
+    "abstentions": 17,
+    "mean_spread": 1.3333333333333333
+  }
+}

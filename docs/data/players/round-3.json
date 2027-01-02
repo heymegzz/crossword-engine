@@ -4,113 +4,122 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "7D",
-          "guess": "ROAD"
-        },
-        {
-          "word": "1A",
-          "guess": "ANKUR"
-        },
-        {
-          "word": "8A",
-          "guess": "GAMES"
-        },
-        {
-          "word": "2D",
-          "guess": "KERALAM"
-        },
-        {
-          "word": "5A",
-          "guess": "RAJKOT"
-        },
-        {
-          "word": "4D",
-          "guess": "BOARD"
-        },
-        {
-          "word": "3D",
-          "guess": ""
+          "word": "1D",
+          "guess": "HIGHEST"
         },
         {
           "word": "6A",
+          "guess": "NAVY"
+        },
+        {
+          "word": "4A",
+          "guess": "POLLARD"
+        },
+        {
+          "word": "3D",
+          "guess": "DONALD"
+        },
+        {
+          "word": "5D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "7A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "1A",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "2D",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     },
+    "limit": 3,
     "events": [
       {
         "order": 1,
-        "word": "7D",
+        "word": "1D",
         "topic": "current_affairs",
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 0
+        "support": 0,
+        "full": false
       },
       {
         "order": 2,
-        "word": "1A",
-        "topic": "current_affairs",
-        "correct": true,
-        "empty": false,
-        "streak": 0,
-        "support": 0
-      },
-      {
-        "order": 3,
-        "word": "8A",
-        "topic": "sports",
-        "correct": true,
-        "empty": false,
-        "streak": 0,
-        "support": 1
-      },
-      {
-        "order": 4,
-        "word": "2D",
-        "topic": "current_affairs",
-        "correct": true,
-        "empty": false,
-        "streak": 0,
-        "support": 1
-      },
-      {
-        "order": 5,
-        "word": "5A",
-        "topic": "sports",
-        "correct": true,
-        "empty": false,
-        "streak": 0,
-        "support": 1
-      },
-      {
-        "order": 6,
-        "word": "4D",
+        "word": "6A",
         "topic": "other",
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 1
+        "support": 0,
+        "full": false
+      },
+      {
+        "order": 3,
+        "word": "4A",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0,
+        "full": false
+      },
+      {
+        "order": 4,
+        "word": "3D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 2,
+        "full": false
+      },
+      {
+        "order": 5,
+        "word": "5D",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1,
+        "full": false
+      },
+      {
+        "order": 6,
+        "word": "7A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1,
+        "full": false
       },
       {
         "order": 7,
-        "word": "3D",
-        "topic": "current_affairs",
-        "correct": false,
-        "empty": true,
-        "streak": 1,
-        "support": 2
+        "word": "1A",
+        "topic": "sports",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1,
+        "full": true
       },
       {
         "order": 8,
-        "word": "6A",
-        "topic": "entertainment",
+        "word": "2D",
+        "topic": "other",
         "correct": false,
         "empty": true,
-        "streak": 2,
-        "support": 3
+        "streak": 1,
+        "support": 2,
+        "full": false
       }
     ]
   },
@@ -119,113 +128,122 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "7D",
-          "guess": "ROAD"
+          "word": "1D",
+          "guess": "HIGHEST"
         },
         {
           "word": "6A",
-          "guess": "MADRID"
+          "guess": "NAVY"
         },
         {
-          "word": "1A",
-          "guess": "ANKUR"
-        },
-        {
-          "word": "2D",
-          "guess": "KERALAM"
-        },
-        {
-          "word": "5A",
-          "guess": "RAJKOT"
-        },
-        {
-          "word": "4D",
-          "guess": "BOARD"
-        },
-        {
-          "word": "8A",
-          "guess": "GAMES"
+          "word": "4A",
+          "guess": "POLLARD"
         },
         {
           "word": "3D",
+          "guess": "DONALD"
+        },
+        {
+          "word": "5D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "7A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "1A",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "2D",
           "guess": ""
         }
       ],
       "gave_up": false,
       "words_solved": 7
     },
+    "limit": 4,
     "events": [
       {
         "order": 1,
-        "word": "7D",
+        "word": "1D",
         "topic": "current_affairs",
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 0
+        "support": 0,
+        "full": false
       },
       {
         "order": 2,
         "word": "6A",
-        "topic": "entertainment",
-        "correct": true,
-        "empty": false,
-        "streak": 0,
-        "support": 1
-      },
-      {
-        "order": 3,
-        "word": "1A",
-        "topic": "current_affairs",
-        "correct": true,
-        "empty": false,
-        "streak": 0,
-        "support": 0
-      },
-      {
-        "order": 4,
-        "word": "2D",
-        "topic": "current_affairs",
-        "correct": true,
-        "empty": false,
-        "streak": 0,
-        "support": 2
-      },
-      {
-        "order": 5,
-        "word": "5A",
-        "topic": "sports",
-        "correct": true,
-        "empty": false,
-        "streak": 0,
-        "support": 1
-      },
-      {
-        "order": 6,
-        "word": "4D",
         "topic": "other",
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 2
+        "support": 0,
+        "full": false
+      },
+      {
+        "order": 3,
+        "word": "4A",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0,
+        "full": false
+      },
+      {
+        "order": 4,
+        "word": "3D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 2,
+        "full": false
+      },
+      {
+        "order": 5,
+        "word": "5D",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1,
+        "full": false
+      },
+      {
+        "order": 6,
+        "word": "7A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1,
+        "full": false
       },
       {
         "order": 7,
-        "word": "8A",
+        "word": "1A",
         "topic": "sports",
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 1
+        "support": 1,
+        "full": false
       },
       {
         "order": 8,
-        "word": "3D",
-        "topic": "current_affairs",
+        "word": "2D",
+        "topic": "other",
         "correct": false,
         "empty": true,
         "streak": 1,
-        "support": 2
+        "support": 2,
+        "full": false
       }
     ]
   },
@@ -234,113 +252,122 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "7D",
-          "guess": "ROAD"
-        },
-        {
-          "word": "1A",
-          "guess": "ANKUR"
-        },
-        {
-          "word": "3D",
-          "guess": "RAJA"
-        },
-        {
-          "word": "5A",
-          "guess": "RAJKOT"
-        },
-        {
-          "word": "2D",
-          "guess": "KERALAM"
-        },
-        {
-          "word": "4D",
-          "guess": "BOARD"
-        },
-        {
-          "word": "8A",
-          "guess": "RAJYA"
+          "word": "1D",
+          "guess": "HIGHEST"
         },
         {
           "word": "6A",
-          "guess": "HATRED"
+          "guess": "NAVY"
+        },
+        {
+          "word": "4A",
+          "guess": "POLLARD"
+        },
+        {
+          "word": "3D",
+          "guess": "DONALD"
+        },
+        {
+          "word": "5D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "7A",
+          "guess": "SEBI"
+        },
+        {
+          "word": "1A",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "2D",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     },
+    "limit": 6,
     "events": [
       {
         "order": 1,
-        "word": "7D",
+        "word": "1D",
         "topic": "current_affairs",
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 0
+        "support": 0,
+        "full": true
       },
       {
         "order": 2,
-        "word": "1A",
-        "topic": "current_affairs",
+        "word": "6A",
+        "topic": "other",
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 0
+        "support": 0,
+        "full": false
       },
       {
         "order": 3,
+        "word": "4A",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0,
+        "full": false
+      },
+      {
+        "order": 4,
         "word": "3D",
         "topic": "current_affairs",
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 1
-      },
-      {
-        "order": 4,
-        "word": "5A",
-        "topic": "sports",
-        "correct": true,
-        "empty": false,
-        "streak": 0,
-        "support": 1
+        "support": 2,
+        "full": true
       },
       {
         "order": 5,
-        "word": "2D",
-        "topic": "current_affairs",
-        "correct": true,
-        "empty": false,
-        "streak": 0,
-        "support": 2
-      },
-      {
-        "order": 6,
-        "word": "4D",
+        "word": "5D",
         "topic": "other",
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 1
+        "support": 1,
+        "full": false
+      },
+      {
+        "order": 6,
+        "word": "7A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1,
+        "full": true
       },
       {
         "order": 7,
-        "word": "8A",
+        "word": "1A",
         "topic": "sports",
-        "correct": false,
+        "correct": true,
         "empty": false,
-        "streak": 1,
-        "support": 1
+        "streak": 0,
+        "support": 1,
+        "full": false
       },
       {
         "order": 8,
-        "word": "6A",
-        "topic": "entertainment",
+        "word": "2D",
+        "topic": "other",
         "correct": false,
-        "empty": false,
-        "streak": 2,
-        "support": 3
+        "empty": true,
+        "streak": 1,
+        "support": 2,
+        "full": false
       }
     ]
   }

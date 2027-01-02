@@ -2,52 +2,24 @@
   "puzzle_id": "round-1",
   "news_date": "2026-12-16",
   "grid": [
-    "##POWER##",
-    "##A######",
-    "##R#KAUR#",
-    "##D#O#K##",
-    "#DOLLARS#",
-    "#E##K#A##",
-    "#L##A#I##",
-    "SHOOTING#",
-    "#I##A#E##"
+    "JEMIMAH##",
+    "##O#####V",
+    "##D##D##I",
+    "#RIFLES#C",
+    "#####L##T",
+    "A####H##O",
+    "M##RAIPUR",
+    "I#######I",
+    "TELANGANA"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 3,
-      "answer": "POWER",
-      "clue": "Industry · … energy as a weapon by targeting Ukraine’s ___ infrastructure",
-      "topic": "current_affairs",
-      "source": {
-        "title": "EU accuses Russia of using energy as a weapon by targeting Ukraine’s power infrastructure at G20 Summit",
-        "url": "https://newsonair.gov.in/eu-accuses-russia-of-using-energy-as-a-weapon-by-targeting-ukraines-power-infrastructure-at-g20-summit/",
-        "published_date": "2026-12-16"
-      }
-    },
-    {
-      "id": "1D",
-      "direction": "down",
-      "row": 1,
-      "col": 3,
-      "answer": "PARDO",
-      "clue": "The Prime Minister also met Mexican President Claudia Sheinbaum ___",
-      "topic": "current_affairs",
-      "source": {
-        "title": "PM Modi meets Italian PM and Mexican President on sidelines of G20 Summit",
-        "url": "https://newsonair.gov.in/pm-modi-meets-italian-pm-giorgia-meloni-and-mexican-president-claudia-sheinbaum-on-sidelines-of-g20-summit/",
-        "published_date": "2026-12-16"
-      }
-    },
-    {
-      "id": "2A",
-      "direction": "across",
-      "row": 3,
-      "col": 5,
-      "answer": "KAUR",
-      "clue": "Harmanpreet ___ top scored with 110 runs, while Jemimah Rodrigues contributed …",
+      "col": 1,
+      "answer": "JEMIMAH",
+      "clue": "Harmanpreet Kaur top scored with 110 runs, while ___ Rodrigues contributed 48 runs",
       "topic": "sports",
       "source": {
         "title": "Women’s Cricket: India beat hosts South Africa by 80 runs in first ODI of three-match series in Paarl",
@@ -58,10 +30,24 @@
     {
       "id": "2D",
       "direction": "down",
-      "row": 3,
-      "col": 5,
-      "answer": "KOLKATA",
-      "clue": "City · 32nd ___ International Film Festival to be inaugurated at iconic Victoria Memorial",
+      "row": 1,
+      "col": 3,
+      "answer": "MODI",
+      "clue": "Surname of the prime minister who met Italian PM and Mexican President on sidelines of G20 Summit",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi meets Italian PM and Mexican President on sidelines of G20 Summit",
+        "url": "https://newsonair.gov.in/pm-modi-meets-italian-pm-giorgia-meloni-and-mexican-president-claudia-sheinbaum-on-sidelines-of-g20-summit/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "VICTORIA",
+      "clue": "32nd Kolkata International Film Festival to be inaugurated at iconic ___ Memorial",
       "topic": "entertainment",
       "source": {
         "title": "32nd Kolkata International Film Festival to be inaugurated at iconic Victoria Memorial",
@@ -70,58 +56,72 @@
       }
     },
     {
-      "id": "3D",
-      "direction": "down",
-      "row": 3,
-      "col": 7,
-      "answer": "UKRAINE",
-      "clue": "Country · Russia and ___ exchange 500 prisoners of war each in first phase of major …",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Russia and Ukraine exchange 500 prisoners of war each in first phase of major swap",
-        "url": "https://newsonair.gov.in/russia-and-ukraine-exchange-500-prisoners-of-war-each-in-first-phase-of-major-swap/",
-        "published_date": "2026-12-16"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 5,
-      "col": 2,
-      "answer": "DOLLARS",
-      "clue": "Currency · India has pledged 1.5 million ___ for the project, which draws …",
-      "topic": "current_affairs",
-      "source": {
-        "title": "India wins 2026 UN Small Island Developing States Partnerships Award for climate and disaster insurance project",
-        "url": "https://newsonair.gov.in/india-wins-2026-un-small-island-developing-states-partnerships-award-for-climate-and-disaster-insurance-project/",
-        "published_date": "2026-12-16"
-      }
-    },
-    {
       "id": "4D",
       "direction": "down",
-      "row": 5,
-      "col": 2,
+      "row": 3,
+      "col": 6,
       "answer": "DELHI",
-      "clue": "City · ___ CM Rekha Gupta launches six health initiatives to strengthen preventive healthcare",
-      "topic": "other",
+      "clue": "City whose Government approves revision of circle rates across the national capital",
+      "topic": "current_affairs",
       "source": {
-        "title": "Delhi CM Rekha Gupta launches six health initiatives to strengthen preventive healthcare",
-        "url": "https://newsonair.gov.in/delhi-cm-rekha-gupta-launches-six-health-initiatives-to-strengthen-preventive-healthcare/",
+        "title": "Delhi Government approves revision of circle rates across the national capital",
+        "url": "https://newsonair.gov.in/delhi-government-approves-revision-of-circle-rates-across-the-national-capital/",
         "published_date": "2026-12-16"
       }
     },
     {
       "id": "5A",
       "direction": "across",
-      "row": 8,
+      "row": 4,
+      "col": 2,
+      "answer": "RIFLES",
+      "clue": "Assam ___ celebrates Vijay Diwas marking 55th anniversary of India’s 1971 victory",
+      "topic": "other",
+      "source": {
+        "title": "Assam Rifles celebrates Vijay Diwas marking 55th anniversary of India’s 1971 victory",
+        "url": "https://newsonair.gov.in/assam-rifles-celebrates-vijay-diwas-marking-55th-anniversary-of-indias-1971-victory/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
       "col": 1,
-      "answer": "SHOOTING",
-      "clue": "Sport · ___, Archery, Badminton, Squash and Wrestling to return to Commonwealth Games 2030 in Ahmedabad",
+      "answer": "AMIT",
+      "clue": "Coal and Mines Minister G Kishan Reddy briefs HM ___ Shah on Chinakuri mine rescue operations",
+      "topic": "other",
+      "source": {
+        "title": "Coal and Mines Minister G Kishan Reddy briefs HM Amit Shah on Chinakuri mine rescue operations",
+        "url": "https://newsonair.gov.in/coal-and-mines-minister-g-kishan-reddy-briefs-hm-amit-shah-on-chinakuri-mine-rescue-operations/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "RAIPUR",
+      "clue": "City where Chhattisgarh CM Vishnu Deo Sai met with Governor Ramen Deka at Lok Bhawan",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Chhattisgarh CM Vishnu Deo Sai meets with Governor Ramen Deka at Lok Bhawan in Raipur",
+        "url": "https://newsonair.gov.in/chhattisgarh-cm-vishnu-deo-sai-meets-with-governor-ramen-deka-at-lok-bhawan-in-raipur/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "TELANGANA",
+      "clue": "State that celebrated landmark moment on Day 6 of 8th Khelo India Youth Games 2026",
       "topic": "sports",
       "source": {
-        "title": "Shooting, Archery, Badminton, Squash and Wrestling to return to Commonwealth Games 2030 in Ahmedabad",
-        "url": "https://newsonair.gov.in/shooting-archery-badminton-squash-and-wrestling-to-return-to-commonwealth-games-2030-in-ahmedabad/",
+        "title": "Telangana celebrates landmark moment on Day 6 of 8th Khelo India Youth Games 2026",
+        "url": "https://newsonair.gov.in/telangana-celebrates-landmark-moment-on-day-6-of-8th-khelo-india-youth-games-2026/",
         "published_date": "2026-12-16"
       }
     }
@@ -131,113 +131,113 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "UKRAINE"
+          "word": "1A",
+          "guess": "JEMIMAH"
         },
         {
-          "word": "2A",
-          "guess": "KAUR"
-        },
-        {
-          "word": "2D",
-          "guess": "KOLKATA"
+          "word": "6D",
+          "guess": "AMIT"
         },
         {
           "word": "5A",
-          "guess": "SHOOTING"
+          "guess": "RIFLES"
         },
         {
-          "word": "1A",
-          "guess": "POWER"
+          "word": "3D",
+          "guess": "VICTORIA"
+        },
+        {
+          "word": "2D",
+          "guess": "MODI"
+        },
+        {
+          "word": "8A",
+          "guess": "TELANGANA"
         },
         {
           "word": "4D",
           "guess": "DELHI"
         },
         {
-          "word": "1D",
-          "guess": "PAARL"
-        },
-        {
-          "word": "4A",
-          "guess": ""
+          "word": "7A",
+          "guess": "RAIPUR"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 8
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "UKRAINE"
-        },
-        {
-          "word": "2D",
-          "guess": "KOLKATA"
+          "word": "6D",
+          "guess": "AMIT"
         },
         {
           "word": "5A",
-          "guess": "SHOOTING"
+          "guess": "RIFLES"
         },
         {
-          "word": "1A",
-          "guess": "POWER"
+          "word": "3D",
+          "guess": "VICTORIA"
+        },
+        {
+          "word": "2D",
+          "guess": "MODI"
         },
         {
           "word": "4D",
           "guess": "DELHI"
         },
         {
-          "word": "1D",
-          "guess": ""
+          "word": "7A",
+          "guess": "RAIPUR"
         },
         {
-          "word": "2A",
-          "guess": ""
+          "word": "8A",
+          "guess": "TELANGANA"
         },
         {
-          "word": "4A",
+          "word": "1A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "4A",
-          "guess": "DOLLARS"
-        },
-        {
-          "word": "3D",
-          "guess": "UKRAINE"
-        },
-        {
-          "word": "2D",
-          "guess": "KOLKATA"
+          "word": "6D",
+          "guess": "AMIT"
         },
         {
           "word": "5A",
-          "guess": "SHOOTING"
+          "guess": "RIFLES"
+        },
+        {
+          "word": "3D",
+          "guess": "VICTORIA"
+        },
+        {
+          "word": "2D",
+          "guess": "MODI"
         },
         {
           "word": "4D",
           "guess": "DELHI"
         },
         {
+          "word": "7A",
+          "guess": "RAIPUR"
+        },
+        {
+          "word": "8A",
+          "guess": "TELANGANA"
+        },
+        {
           "word": "1A",
-          "guess": "POWER"
-        },
-        {
-          "word": "1D",
-          "guess": "PARDO"
-        },
-        {
-          "word": "2A",
           "guess": ""
         }
       ],

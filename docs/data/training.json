@@ -1,6 +1,6 @@
 {
-  "id": "fa986bf6-de1a-4d73-96b6-c96ecc7db3e7",
-  "started": "2026-12-31T12:03:54.362974+05:30",
+  "id": "a48ceab2-d53d-4d95-b1aa-5935e37410ec",
+  "started": "2027-01-01T22:39:16.601561+05:30",
   "kind": "training",
   "dates": [
     "2026-12-16",
@@ -9,30 +9,442 @@
     "2026-12-23",
     "2026-12-24"
   ],
-  "revision": "a3024d512fbadc638e5780930ca6212b5638db92",
+  "version": "2.0.0",
+  "revision": "2f5ea2882000fbfd39cf23430f1f28c75e413e22",
   "config": {
     "implementation": {
       "__init__.py": "de6cc79b35302c35c2e8fe22e5034827ced842cd110ec0aebd9a8663a1396143",
-      "content.py": "db0fa7860e11fe015d47d666aee27b64887434adb67d804190a6b2df77721c9c",
-      "experiment.py": "f2cc5425be72c1c0af6d43b4ef9de89eea38960ec2a07e2657caeeaf3003ab2a",
-      "grid.py": "22920c3bd3cd6d196c9a68f8c9be53703d1d97f514bb586b9b3a4120670fcf34",
-      "news.py": "b00d558ed7109943234df89a712fac59ea5f4229889e7d42ed3dfc313ba00680",
-      "policy.py": "91acf62a263e88be59d6b300c1e6028aafecb2d1199c0279e001b8950c2d2ec7",
-      "reader.py": "8c63f0ef109c5e2f26608e8c21d2b0b832a2989944563a238336cd3888a9a121",
-      "scoring.py": "63dec454ec020a2d604326738eb2aa88f379b09b7ac121c20f4990a26911d7ad"
+      "beats.py": "d98425eebd8262c546d90828454b823d458b2aa78a810e7a2ba7a4bd38e66b4f",
+      "content.py": "3ca1063fd3182028ee6c24fff18b85636cbf209aecaa2c46091e854f6744bd17",
+      "experiment.py": "f10dcc80a47a242afea8358d651c0706ececff6d7090f9e2faed7d0052afe493",
+      "grid.py": "0c6a3a5bf6844845fb42bb4115590e9be5dda9d99e4534562e42c87dbfa0a6d8",
+      "news.py": "5735a55ae49a6c394c9c12e9fb1a48ac69daa52a62649c92fbbe2f9f921b3522",
+      "policy.py": "3a3d5864867f0dcc51588bd896d51e1c000db447fadb395a6f5d179136098af4",
+      "reader.py": "04358f5c1326867325e7caca834a438e669259666d7fb9bb8e4677037920555c",
+      "scoring.py": "3708e66a38b8aa6a1e123d42ef59edcf249fc549c556760aed52bbf3904a897a",
+      "summary.py": "2ba77830e142c6ce9a92f24e40377661e3f8ec493c6b80d97a8f2666f3c66656"
     },
-    "reader": "8c63f0ef109c5e2f26608e8c21d2b0b832a2989944563a238336cd3888a9a121",
+    "protocol": "5adf582496015878989b1a1c92c374f3dfb387c742cb92875394c743a6628a04",
+    "dependency_lock": "b956ed3b5b104bdcdde58340c2efe4b0b322e71c2decf6b96b17c28a35a5bbca",
+    "reader": "bcbf3dce18c93f20aa11c37f1a8b21bea6aad978222cef26cf8daefd7ef4196e",
+    "schema": 2,
+    "weights": {
+      "worst": 0.4,
+      "recent": 0.11,
+      "crossing": 0.018,
+      "quality": 0.1,
+      "styles": 0.11
+    },
+    "partition": {
+      "development": [
+        "2026-12-12",
+        "2026-12-14",
+        "2026-12-15"
+      ],
+      "training": [
+        "2026-12-16",
+        "2026-12-18",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "rehearsal": [
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-26"
+      ],
+      "reserved": [
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02"
+      ]
+    },
+    "fixed_reader": true,
     "prior": [
       2,
       1
     ],
+    "source_lock": "17ab3d48aa272ff0e07534898b1738f305982c070d55ee1d56e4d67004553720",
     "seed": 73,
     "limit": 100,
-    "model": "beta-attempt-v1",
-    "reader_model": "lexical-window-v1",
+    "model": "beta-attempt-v2",
+    "reader_model": "weighted-context-v2",
+    "prior_counts": [
+      2,
+      1
+    ],
+    "limits": {
+      "sports_fan": 3,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 6
+    },
+    "features": [
+      "reader",
+      "depth",
+      "access"
+    ],
     "timezone": "Asia/Kolkata"
   },
   "python": "3.14.5",
-  "frozen": "d24423fd3e30a1f31c6c7c2c1a2d7eb6076b71d00cecd473e49df8d7b3770b0f",
-  "log_digest": "80cc842212127d86f3595a6de6d586f8bb68011c5e51039bc03708082db32218"
+  "metrics": {
+    "puzzles": 5,
+    "sessions": 15,
+    "joint": 1,
+    "joint_rate": 0.2,
+    "hits": 6,
+    "abandoned": 0,
+    "correct": 100,
+    "abstentions": 20,
+    "per_persona": {
+      "sports_fan": {
+        "scores": [
+          8,
+          6,
+          7,
+          7,
+          6
+        ],
+        "distance": 0.8,
+        "hits": 2,
+        "sessions": 5
+      },
+      "entertainment_fan": {
+        "scores": [
+          7,
+          6,
+          7,
+          6,
+          6
+        ],
+        "distance": 0.4,
+        "hits": 3,
+        "sessions": 5
+      },
+      "current_affairs_fan": {
+        "scores": [
+          7,
+          7,
+          7,
+          7,
+          6
+        ],
+        "distance": 0.8,
+        "hits": 1,
+        "sessions": 5
+      }
+    },
+    "per_puzzle_spread": [
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "mean_spread": 0.6,
+    "max_spread": 1,
+    "distance": 0.6666666666666666,
+    "worst": 2,
+    "hit_rate": 0.4,
+    "give_up_rate": 0,
+    "attempts": 120,
+    "accuracy": 0.8333333333333334,
+    "spread": 0.6
+  },
+  "analysis": {
+    "attempts_by": {
+      "access": {
+        "full": {
+          "attempts": 23,
+          "solved": 23,
+          "empty": 0,
+          "accuracy": 1.0,
+          "abstention": 0.0
+        },
+        "headline": {
+          "attempts": 97,
+          "solved": 77,
+          "empty": 20,
+          "accuracy": 0.7938144329896907,
+          "abstention": 0.20618556701030927
+        }
+      },
+      "reader": {
+        "sports_fan": {
+          "attempts": 40,
+          "solved": 34,
+          "empty": 6,
+          "accuracy": 0.85,
+          "abstention": 0.15
+        },
+        "entertainment_fan": {
+          "attempts": 40,
+          "solved": 32,
+          "empty": 8,
+          "accuracy": 0.8,
+          "abstention": 0.2
+        },
+        "current_affairs_fan": {
+          "attempts": 40,
+          "solved": 34,
+          "empty": 6,
+          "accuracy": 0.85,
+          "abstention": 0.15
+        }
+      },
+      "style": {
+        "blank": {
+          "attempts": 81,
+          "solved": 61,
+          "empty": 20,
+          "accuracy": 0.7530864197530864,
+          "abstention": 0.24691358024691357
+        },
+        "person": {
+          "attempts": 9,
+          "solved": 9,
+          "empty": 0,
+          "accuracy": 1.0,
+          "abstention": 0.0
+        },
+        "event": {
+          "attempts": 12,
+          "solved": 12,
+          "empty": 0,
+          "accuracy": 1.0,
+          "abstention": 0.0
+        },
+        "relationship": {
+          "attempts": 6,
+          "solved": 6,
+          "empty": 0,
+          "accuracy": 1.0,
+          "abstention": 0.0
+        },
+        "location": {
+          "attempts": 12,
+          "solved": 12,
+          "empty": 0,
+          "accuracy": 1.0,
+          "abstention": 0.0
+        }
+      },
+      "beat": {
+        "sports": {
+          "attempts": 18,
+          "solved": 14,
+          "empty": 4,
+          "accuracy": 0.7777777777777778,
+          "abstention": 0.2222222222222222
+        },
+        "other": {
+          "attempts": 51,
+          "solved": 39,
+          "empty": 12,
+          "accuracy": 0.7647058823529411,
+          "abstention": 0.23529411764705882
+        },
+        "entertainment": {
+          "attempts": 6,
+          "solved": 6,
+          "empty": 0,
+          "accuracy": 1.0,
+          "abstention": 0.0
+        },
+        "current_affairs": {
+          "attempts": 45,
+          "solved": 41,
+          "empty": 4,
+          "accuracy": 0.9111111111111111,
+          "abstention": 0.08888888888888889
+        }
+      },
+      "depth": {
+        "detail": {
+          "attempts": 33,
+          "solved": 13,
+          "empty": 20,
+          "accuracy": 0.3939393939393939,
+          "abstention": 0.6060606060606061
+        },
+        "headline": {
+          "attempts": 84,
+          "solved": 84,
+          "empty": 0,
+          "accuracy": 1.0,
+          "abstention": 0.0
+        },
+        "echo": {
+          "attempts": 3,
+          "solved": 3,
+          "empty": 0,
+          "accuracy": 1.0,
+          "abstention": 0.0
+        }
+      },
+      "support": {
+        "none": {
+          "attempts": 40,
+          "solved": 40,
+          "empty": 0,
+          "accuracy": 1.0,
+          "abstention": 0.0
+        },
+        "present": {
+          "attempts": 80,
+          "solved": 60,
+          "empty": 20,
+          "accuracy": 0.75,
+          "abstention": 0.25
+        }
+      },
+      "reader/access": {
+        "sports_fan/full": {
+          "attempts": 6,
+          "solved": 6,
+          "empty": 0,
+          "accuracy": 1.0,
+          "abstention": 0.0
+        },
+        "sports_fan/headline": {
+          "attempts": 34,
+          "solved": 28,
+          "empty": 6,
+          "accuracy": 0.8235294117647058,
+          "abstention": 0.17647058823529413
+        },
+        "entertainment_fan/headline": {
+          "attempts": 38,
+          "solved": 30,
+          "empty": 8,
+          "accuracy": 0.7894736842105263,
+          "abstention": 0.21052631578947367
+        },
+        "entertainment_fan/full": {
+          "attempts": 2,
+          "solved": 2,
+          "empty": 0,
+          "accuracy": 1.0,
+          "abstention": 0.0
+        },
+        "current_affairs_fan/headline": {
+          "attempts": 25,
+          "solved": 19,
+          "empty": 6,
+          "accuracy": 0.76,
+          "abstention": 0.24
+        },
+        "current_affairs_fan/full": {
+          "attempts": 15,
+          "solved": 15,
+          "empty": 0,
+          "accuracy": 1.0,
+          "abstention": 0.0
+        }
+      }
+    },
+    "clues_by_topic": {
+      "sports": 6,
+      "current_affairs": 15,
+      "entertainment": 2,
+      "other": 17
+    },
+    "clues_by_style": {
+      "blank": 27,
+      "person": 3,
+      "relationship": 2,
+      "location": 4,
+      "event": 4
+    },
+    "reused": {
+      "MODI": 2,
+      "DELHI": 3,
+      "DROUPADI": 2,
+      "INDIA": 2,
+      "SEBI": 2
+    },
+    "unique_answers": 34,
+    "per_day": [
+      {
+        "date": "2026-12-16",
+        "letters": 42,
+        "crossings": 7,
+        "crossing_fraction": 0.16666666666666666,
+        "words_with_one_check": 2,
+        "distinct_beats": 4,
+        "verified_relationships": 8,
+        "filled_rows": 9,
+        "filled_columns": 9
+      },
+      {
+        "date": "2026-12-18",
+        "letters": 38,
+        "crossings": 8,
+        "crossing_fraction": 0.21052631578947367,
+        "words_with_one_check": 2,
+        "distinct_beats": 3,
+        "verified_relationships": 8,
+        "filled_rows": 9,
+        "filled_columns": 9
+      },
+      {
+        "date": "2026-12-22",
+        "letters": 41,
+        "crossings": 7,
+        "crossing_fraction": 0.17073170731707318,
+        "words_with_one_check": 3,
+        "distinct_beats": 3,
+        "verified_relationships": 8,
+        "filled_rows": 9,
+        "filled_columns": 9
+      },
+      {
+        "date": "2026-12-23",
+        "letters": 38,
+        "crossings": 8,
+        "crossing_fraction": 0.21052631578947367,
+        "words_with_one_check": 2,
+        "distinct_beats": 3,
+        "verified_relationships": 8,
+        "filled_rows": 9,
+        "filled_columns": 8
+      },
+      {
+        "date": "2026-12-24",
+        "letters": 37,
+        "crossings": 8,
+        "crossing_fraction": 0.21621621621621623,
+        "words_with_one_check": 1,
+        "distinct_beats": 3,
+        "verified_relationships": 8,
+        "filled_rows": 9,
+        "filled_columns": 9
+      }
+    ],
+    "structural_checks": 5,
+    "grounded": 40,
+    "mean_crossings": 7.6,
+    "mean_cells": 39.2
+  },
+  "frozen": "4eb85c705f079a49ee3a4a18b43ac699fd5b20d063f5149662bf37d0b6434d8d",
+  "log_digest": "d2ca6859e87ade57fbdca1cb66cc2d3be154df4eb02e12367e34ee57069de8e5",
+  "artifacts": {
+    "improvement-log.json": "86662e4423f15b87904ae72c7f85a446a071e5c392b3572583746a66c3d15b3f",
+    "manifest-1.json": "7b7de7a3f3f3c1169a5c293dab228c5e431c96dbb04e9ebee6374553eba837c6",
+    "manifest-2.json": "a30d6ba9afda1ffdf7482e9cee23d70c498866c0892ce3406a5c370d876b17ca",
+    "manifest-3.json": "7e389b7e735c1bedb59ced7310c28c579979fb4deb7a0289be614a34911313e8",
+    "manifest-4.json": "78e2eaa099f05325643d82da533931f9b3f705771ec1f50ea078e954329dab13",
+    "manifest-5.json": "35cc7d49bf24818d7381cf721a9d1a2109d8f019f7400b92210cd7c1d6f89971",
+    "round-1.json": "a5a7078a1a9ce8598b7cb877cbec784edec63dd7934948b1e3faf3736a10ffdf",
+    "round-2.json": "b1a6f894d3f290bce79bb01fea97f0d83e4e0b08ace697c271f96650646e8bf7",
+    "round-3.json": "57a82937349fa772f7c9111a7119c6d303573b9bb6f5824898e400d02c98ff28",
+    "round-4.json": "06cbf3946969209c4675fb9dfc633df19dd2564c5fea242d1028e43db5e7ef0e",
+    "round-5.json": "e603ddaae01d8cb7633e4c575733e60788836577b928ce57c2853426074faed7",
+    "state-0.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "state-1.json": "037d7b218ca677b841e25a99475530aa4e28f2f203ccfb39492510b15be562ce",
+    "state-2.json": "9576d18950fd4498e7b83a6298dd4d9a569ca869a58fe3d3e722c05159f930f5",
+    "state-3.json": "c9d66ebcc7674df6401f077c877d237617a40198b0bf39aee0adff21447424e1",
+    "state-4.json": "090cb1869e4f25c9dd517b2d5b15ea9d1eef7c5541197b19ab6d57a090193bff",
+    "state-5.json": "37c63bd2426f35ea3d41dc9b418ea6869873a72bd535824b236895ebe3a7ba4d"
+  },
+  "checksum": "736e7a4c6f48ab0e9784d2946c9359f04ecdddafab814038ec100848703e27cf"
 }

@@ -1,380 +1,19 @@
 {
   "sources": [
     {
-      "title": "India defeats Sri Lanka in first T20 International in Rajkot",
-      "url": "https://newsonair.gov.in/t20i-indian-men-defeat-lanka-by-five-wickets-in-first-match/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T22:04:51+05:30",
-      "topic": "sports",
-      "sha256": "9d3a982eeb081bb12b715cd7d298f8d349eb3db9539acf149a06e8a23095b339"
-    },
-    {
-      "title": "Delhi HC observes sexual harassment of female commuters on metro an endemic",
-      "url": "https://newsonair.gov.in/delhi-hc-observes-sexual-harassment-of-female-commuters-on-metro-an-endemic/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T21:41:22+05:30",
-      "topic": "current_affairs",
-      "sha256": "0f481d41ae5b2303367efcf4929c02c4165fbb1d89bb0103ae4b93091ad1bf7e"
-    },
-    {
-      "title": "DTC Bus Accident: Delhi court sends driver to two-day police custody",
-      "url": "https://newsonair.gov.in/dtc-bus-accident-delhi-court-sends-driver-to-two-day-police-custody/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T21:39:04+05:30",
-      "topic": "current_affairs",
-      "sha256": "2efb20ef5b4c8860ed60194c508465b8fe6ae5e6c2a16b07acbc6268d7a05f87"
-    },
-    {
-      "title": "Arunachal: Central team concludes interaction with stakeholders of proposed Siang Upper Project",
-      "url": "https://newsonair.gov.in/inter-ministerial-team-of-the-central-govt-concludes-visit-to-arunachal-pradesh-aimed-at-establishing-direct-communication-with-people-of-siang-valley/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T21:12:46+05:30",
-      "topic": "current_affairs",
-      "sha256": "65fbd448bca72b559e0796aafbcc4e8087fa82398d55f856b9340972d37e58be"
-    },
-    {
-      "title": "Haryana govt orders fire safety inspection drive for buildings taller than 15 meters in Gurugram",
-      "url": "https://newsonair.gov.in/haryana-govt-orders-fire-safety-inspection-drive-for-buildings-taller-than-15-meters-in-gurugram/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T21:07:15+05:30",
-      "topic": "current_affairs",
-      "sha256": "5dafc026976d6dc5df5c84b6df61780fd90ed47ec494c552f8d69739b4e32d67"
-    },
-    {
-      "title": "Delhi govt announces 10-point Road Safety Action Plan following DTC bus accident",
-      "url": "https://newsonair.gov.in/delhi-govt-announces-10-point-road-safety-action-plan-following-dtc-bus-accident/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T21:05:16+05:30",
-      "topic": "current_affairs",
-      "sha256": "3c63b3d4afc43c442cf54221c16b071656f0523340e1b6fa42049847aa66651f"
-    },
-    {
-      "title": "India’s power generation capacity surges by 126% over the decade",
-      "url": "https://newsonair.gov.in/indias-power-generation-capacity-surges-by-126-over-the-decade/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T21:04:13+05:30",
-      "topic": "current_affairs",
-      "sha256": "6c3928595a9c2b7338eb5df60f276958eeeea1ffe2acea4c919f27be4d680110"
-    },
-    {
-      "title": "Ladakh: Adequate safety arrangements for stranded passengers in Drass and kargil",
-      "url": "https://newsonair.gov.in/ladakh-adequate-safety-arrangements-for-stranded-passengers-in-drass-and-kargil/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T21:00:38+05:30",
-      "topic": "current_affairs",
-      "sha256": "e82a17279ed6aebbd9b2e281a71eebaa867239f63c0bb15862ebbdf9e2312914"
-    },
-    {
-      "title": "India and Sri Lanka call for mutually beneficial economic partnership",
-      "url": "https://newsonair.gov.in/india-and-sri-lanka-call-for-mutually-beneficial-economic-partnership/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T20:52:51+05:30",
-      "topic": "current_affairs",
-      "sha256": "13116eb6ac4d215256657142c35f30b6cbd638db48651fd9b7ae0938193ae9cd"
-    },
-    {
-      "title": "Nepal govt approves land for resettlement of flood-affected families",
-      "url": "https://newsonair.gov.in/nepal-govt-approves-land-for-resettlement-of-flood-affected-families/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T20:49:23+05:30",
-      "topic": "current_affairs",
-      "sha256": "26e90eb91438f668fb7132517e1afb96e4d90dbd836bab13d8d9f84f2db50fbb"
-    },
-    {
-      "title": "India’s Smriti Mandhana reclaims top position in ICC Women’s ODI Batting Rankings",
-      "url": "https://newsonair.gov.in/indias-smriti-mandhana-reclaims-top-position-in-icc-womens-odi-batting-rankings/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T20:35:03+05:30",
-      "topic": "sports",
-      "sha256": "a20a82606ef36a760a209b16a7a5c9aa20994783e02fc4f0cf68c036e61412d2"
-    },
-    {
-      "title": "Launching of CM Kamal Yojana marks celebration of self-reliance of Nari Shakti, says PM Modi",
-      "url": "https://newsonair.gov.in/pm-releases-first-instalment-installment-of-rs-10000-under-cm-kamal-yojana-in-varanasi-to-promote-womens-economic-empowerment/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T20:30:28+05:30",
-      "topic": "current_affairs",
-      "sha256": "73c4909e1741c74fc05d3a8f50639d75ed39f6fa72c042173bcbec64fce33404"
-    },
-    {
-      "title": "Trade pacts with Canada, US and EU to boost export opportunities for Indian artisans: PM Modi",
-      "url": "https://newsonair.gov.in/trade-pacts-with-canada-us-and-eu-to-boost-export-opportunities-for-indian-artisans-pm-modi/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T20:30:25+05:30",
-      "topic": "current_affairs",
-      "sha256": "243ea2d604a1bc03aebd80f73830d26a328a690b19fb0d93cb50f1b1238a9ba2"
-    },
-    {
-      "title": "Khelo India Youth Games conclude with Maharashtra clinching its fourth consecutive championship title",
-      "url": "https://newsonair.gov.in/khelo-india-youth-games-conclude-with-maharashtra-clinching-its-fourth-consecutive-championship-title/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T20:29:17+05:30",
-      "topic": "sports",
-      "sha256": "cf945bf841ef7e2d8bb2f14109e66505197adb6559631ca5a796ba4896ccb57b"
-    },
-    {
-      "title": "RS passes billl to protect certain unauthorised development and encroachment in Delhi from punitive action",
-      "url": "https://newsonair.gov.in/rs-passes-billl-to-protect-certain-unauthorised-development-and-encroachment-in-delhi-from-punitive-action/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T20:27:38+05:30",
-      "topic": "current_affairs",
-      "sha256": "301cb40da82d36645c699c20649d959180d823a347a97687a7c105f122e14716"
-    },
-    {
-      "title": "As well-wisher India urges all concerned in Bangladesh to shun violence: MEA",
-      "url": "https://newsonair.gov.in/as-well-wisher-india-urges-all-concerned-in-bangladesh-to-shun-violence-mea/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T20:20:22+05:30",
-      "topic": "current_affairs",
-      "sha256": "06ffcbd6094d21822324b6ac3091779981fc0962136556d07297a2639295d6da"
-    },
-    {
-      "title": "Indian Navy to get two indigenously developed Shakti Electronic Warfare systems",
-      "url": "https://newsonair.gov.in/indian-navy-to-get-two-indigenously-developed-shakti-electronic-warfare-systems/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T20:15:53+05:30",
-      "topic": "current_affairs",
-      "sha256": "3c45b83659bb2d05add9c7325fad1c4d0ffa7ddab93a87cf36d78dbc5be0f425"
-    },
-    {
-      "title": "SEBI approves series of regulatory reforms aimed at improving market access",
-      "url": "https://newsonair.gov.in/sebi-approves-series-of-regulatory-reforms-aimed-at-improving-market-access/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T19:50:20+05:30",
-      "topic": "current_affairs",
-      "sha256": "19ad944a854e95cf8f95f8da561c894daa4df7bb8b0b8f1f2b4f99b9ab538bcd"
-    },
-    {
-      "title": "Centre prepares SOP to conserve and maintain heritage sites in Delhi",
-      "url": "https://newsonair.gov.in/centre-prepares-sop-to-conserve-and-maintain-heritage-sites-in-delhi/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T19:29:18+05:30",
-      "topic": "other",
-      "sha256": "9394149d0b7e3aba21c8d97cbe5a6a47922c576da99a8ba08f904843445de5ba"
-    },
-    {
-      "title": "LC grants extension to JCP examining FCRA",
-      "url": "https://newsonair.gov.in/lc-grants-extension-to-jcp-examining-fcra/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T19:17:31+05:30",
-      "topic": "current_affairs",
-      "sha256": "480d5df0dbe4035e79dbd5a401d4b0cdf87b70fdf8eec11eb4b885fc76327a51"
-    },
-    {
-      "title": "Chinakuri accident: Govt assures to strengthen safety systems to prevent mine accidents in future",
-      "url": "https://newsonair.gov.in/chinakuri-accident-govt-assures-to-strengthen-safety-systems-to-prevent-mine-accidents-in-future/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T17:22:40+05:30",
-      "topic": "current_affairs",
-      "sha256": "a3ae7d865d5ce4b793ba1e64e0429aca98e3c052ad1678dcc0cba6fe81453963"
-    },
-    {
-      "title": "Meghalaya gets its permanent Legislative Assembly building today after 25 years",
-      "url": "https://newsonair.gov.in/meghalaya-gets-its-permanent-legislative-assembly-building-today-after-25-years/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T16:40:17+05:30",
-      "topic": "current_affairs",
-      "sha256": "7fa85ef2488378e8c7fb6668e13d9647f9fd12c37806cd563e8a1aabd0bc75da"
-    },
-    {
-      "title": "India widens its global economic partnerships while strengthening self-reliance: EAM S Jaishankar in RS",
-      "url": "https://newsonair.gov.in/india-widens-its-global-economic-partnerships-while-strengthening-self-reliance-eam-s-jaishankar-in-rs/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T16:27:29+05:30",
-      "topic": "current_affairs",
-      "sha256": "a5c545a01737ab9f2b299c99ecba33a36a1fb182929ac721081629f2765e8241"
-    },
-    {
-      "title": "Three landmark trade agreements with world’s largest economies is significant milestone for India: Piyush Goyal in LS",
-      "url": "https://newsonair.gov.in/three-landmark-trade-agreements-with-worlds-largest-economies-is-significant-milestone-for-india-piyush-goyal-in-ls/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T16:22:44+05:30",
-      "topic": "current_affairs",
-      "sha256": "7ec186964176da79b3e7783c5f116b4428a333ea01c6ce274543a3629df1b448"
-    },
-    {
-      "title": "Sri Lanka’s Inflation Climbs to 9.8%, Highest Since June 2023",
-      "url": "https://newsonair.gov.in/sri-lankas-inflation-climbs-to-9-8-per-cent-highest-since-june-2023/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T14:36:49+05:30",
-      "topic": "current_affairs",
-      "sha256": "c812db218a6cf8a5e59dc717a99256f693ab725a640202f72b4e2b634ae56c28"
-    },
-    {
       "title": "41 crore customers registered with Post Office Saving Bank Accounts in country: Jyotiraditya Scindia",
       "url": "https://newsonair.gov.in/41-crore-customers-registered-with-post-office-saving-bank-accounts-in-country-jyotiraditya-scindia/",
       "published_date": "2026-12-22",
       "published": "2026-12-22T14:31:47+05:30",
       "topic": "current_affairs",
-      "sha256": "da0558c04bf37b3ef8fca000c3b0efdc4ba4c590136f3e31ce8be1ef7f857dd1"
-    },
-    {
-      "title": "Govt maintained adequate fertiliser stocks in country despite global supply chain disruptions: JP Nadda",
-      "url": "https://newsonair.gov.in/govt-maintained-adequate-fertiliser-stocks-in-country-despite-global-supply-chain-disruptions-jp-nadda/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T14:29:27+05:30",
-      "topic": "current_affairs",
-      "sha256": "70f2e9857cc516f694a2663faf7352790de012a2b6bd352627223a05648b09f7"
-    },
-    {
-      "title": "Govt undertakes several projects to enhance capacity of cargo handling: Sarbananda Sonowal",
-      "url": "https://newsonair.gov.in/govt-undertakes-several-projects-to-enhance-capacity-of-cargo-handling-sarbananda-sonowal/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T14:26:34+05:30",
-      "topic": "current_affairs",
-      "sha256": "d8186030f8902df80220cc3c4cd19efb21c52f8c77f24d26e69f50e7a517c3d4"
-    },
-    {
-      "title": "India’s fish production increased by 46% since launch of Pradhan Mantri Matsya Sampada Yojana in 2019",
-      "url": "https://newsonair.gov.in/indias-fish-production-increased-by-46-since-launch-of-pradhan-mantri-matsya-sampada-yojana-in-2019/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T14:07:32+05:30",
-      "topic": "current_affairs",
-      "sha256": "e991f032823edd990d9803921d02e3b55db9f70e465131338a38828f71eb0fe8"
-    },
-    {
-      "title": "Free Trade Agreements create new opportunities for farmers to access global markets: Shivraj Singh Chouhan",
-      "url": "https://newsonair.gov.in/recently-concluded-ftas-opened-new-opportunities-for-farmers-shivraj-singh-chouhan/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T14:05:07+05:30",
-      "topic": "current_affairs",
-      "sha256": "bffe0bb2025af5092415fbb7e7dafedc2207085148826f3d66d90966e36650d4"
-    },
-    {
-      "title": "Indian Air Force inducts indigenous HTT- 40 basic trainer aircraft – Ankur in Chennai",
-      "url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-at-air-force-station-tambaram-today/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T13:59:28+05:30",
-      "topic": "current_affairs",
-      "sha256": "3987ee19f653e5362f3c0dfcf45979bf27dbfb2dcc512aef475d10f66065cae8"
-    },
-    {
-      "title": "Iran orders nationwide closure of government offices amid worsening natural gas shortages",
-      "url": "https://newsonair.gov.in/iran-orders-nationwide-closure-of-government-offices-amid-worsening-natural-gas-shortages/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T13:57:03+05:30",
-      "topic": "current_affairs",
-      "sha256": "494467c5d142fb55f5b8409f43af4befb30c44ecf847516815152acec038251b"
-    },
-    {
-      "title": "Closing ceremony of 8th Edition of Khelo India Youth Games 2026 to be held in Hyderabad",
-      "url": "https://newsonair.gov.in/closing-ceremony-of-8th-edition-of-khelo-india-youth-games-2026-to-be-held-in-hyderabad/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T13:41:37+05:30",
-      "topic": "sports",
-      "sha256": "e1320957374b1ba97449f6709fd5f819171ff1b468e9929e1224fc4ba33eec42"
-    },
-    {
-      "title": "Sri Lanka launches Crackdown on Foreigners Running Illegal Tourism Businesses",
-      "url": "https://newsonair.gov.in/sri-lanka-launches-crackdown-on-foreigners-running-illegal-tourism-businesses-inbox/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T13:11:41+05:30",
-      "topic": "other",
-      "sha256": "821385f601c660d4411f20153f6ab7551e2926a7a0f25446d132842e29a771f0"
-    },
-    {
-      "title": "Bird flu confirmed in Kollam district of Keralam",
-      "url": "https://newsonair.gov.in/bird-flu-confirmed-in-kollam-district-of-keralam/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T13:09:36+05:30",
-      "topic": "current_affairs",
-      "sha256": "bb1c495e45601efff249aae594d5d538abd5a3414701532bd18b086d921e6967"
-    },
-    {
-      "title": "Opposition uproar on several issues in Lok Sabha",
-      "url": "https://newsonair.gov.in/opposition-uproar-on-several-issues-in-lok-sabha/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T13:05:36+05:30",
-      "topic": "current_affairs",
-      "sha256": "59a32f36a1e659794c72903649d693446d5d53d7929bc47f18e230e27b3f7b4f"
-    },
-    {
-      "title": "Indian film ‘The Dragon Letter’ shortlisted in Live Action Short Film category for 99th Academy Awards 2027",
-      "url": "https://newsonair.gov.in/indian-film-the-dragon-letter-shortlisted-in-live-action-short-film-category-for-99th-academy-awards-2027/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T12:35:05+05:30",
-      "topic": "entertainment",
-      "sha256": "681a22abe8e7a128f95d6d8947620ef59fe3fbde7c4937a262d4c370159f834d"
-    },
-    {
-      "title": "Parliamentary Standing Committee reports on Personnel, Public grievances, Law and Justice, and Coal, Mines and Steel tabled in RS",
-      "url": "https://newsonair.gov.in/parliamentary-standing-committee-reports-on-personnel-public-grievances-law-and-justice-and-coal-mines-and-steel-tabled-in-rs/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T12:26:12+05:30",
-      "topic": "current_affairs",
-      "sha256": "6f9ae898343a7b644ddb657df187a4588d40ad5fe324eb782ac00d236c590575"
-    },
-    {
-      "title": "Catherine Pollard to assume charge as caretaker head of United Nations",
-      "url": "https://newsonair.gov.in/catherine-pollard-to-assume-charge-as-caretaker-head-of-united-nations/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T12:22:51+05:30",
-      "topic": "current_affairs",
-      "sha256": "cc353b37fa40b2c206d165ddb28d3f7a0fa5f56dcd03cc7f195e83c63cd9fdab"
-    },
-    {
-      "title": "Selfless service, humility, and curiosity are finest pathways to knowledge: PM",
-      "url": "https://newsonair.gov.in/selfless-service-humility-and-curiosity-are-finest-pathways-to-knowledge-pm/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T12:10:15+05:30",
-      "topic": "current_affairs",
-      "sha256": "9081f775de4349bdcbb08cba53793b6a971fc404da6b64c2f2b512bfa4ddecea"
-    },
-    {
-      "title": "West Bengal Education Dept directs all schools to organise various programmes on Dec26 to mark ‘Veer Bal Diwas’",
-      "url": "https://newsonair.gov.in/west-bengal-education-dept-directs-all-schools-to-organise-various-programmes-on-dec26-to-mark-veer-bal-diwas/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T11:59:23+05:30",
-      "topic": "current_affairs",
-      "sha256": "4a05098fd72bebe7d460277f666c9f154fa926e4cfb4ab1c876c4d628daf8389"
-    },
-    {
-      "title": "Bangladesh reports multiple crude bomb zttacks, Police launches Investigations",
-      "url": "https://newsonair.gov.in/bangladesh-reports-multiple-crude-bomb-zttacks-police-launches-investigations/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T11:54:19+05:30",
-      "topic": "current_affairs",
-      "sha256": "5518e7046c73c54adcb1c69dd52194d49440bc55d36b2a8a93c232defd8ef05f"
-    },
-    {
-      "title": "Prime Minister Narendra Modi inaugurates ‘Sadguru Netra Chikitsalaya’ in Varanasi, UP",
-      "url": "https://newsonair.gov.in/prime-minister-narendra-modi-to-visit-varanasi-today-to-attend-nari-samman-karyakram/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T11:45:02+05:30",
-      "topic": "current_affairs",
-      "sha256": "85faa2a3e4878fcdbd9e48e328e6d1326e5bace19e86016a678f41f10dc6c10a"
-    },
-    {
-      "title": "Supreme Court reaches its full sanctioned strength of 38 judges",
-      "url": "https://newsonair.gov.in/supreme-court-will-reach-its-full-sanctioned-strength-of-38-judges/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T11:30:48+05:30",
-      "topic": "current_affairs",
-      "sha256": "5ee13283a7300a2e5c120a63a4c33da935ab264454e3f5045ac79ff0f953c15b"
-    },
-    {
-      "title": "Lok Sabha Speaker pays tribute to Indian mathematician Srinivasa Ramanujan on his birth anniversary",
-      "url": "https://newsonair.gov.in/lok-sabha-speaker-pays-tribute-to-indian-mathematician-srinivasa-ramanujan-on-his-birth-anniversary/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T11:18:37+05:30",
-      "topic": "current_affairs",
-      "sha256": "5f40e3c63c193d876e8f032041cef019f7d67602551443f8e615a882eaa27472"
-    },
-    {
-      "title": "Environment Minister Bhupender Yadav chairs 93rd meeting of Standing Committee of National Board for Wildlife",
-      "url": "https://newsonair.gov.in/environment-minister-bhupender-yadav-chairs-93rd-meeting-of-standing-committee-of-national-board-for-wildlife/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T11:12:06+05:30",
-      "topic": "other",
-      "sha256": "caf80dc328ccd3acef40af68dcc39aaa4ee8ed43b4a76631f8f42437a5f252ae"
-    },
-    {
-      "title": "US House passes resolution recognising Indian American contributions",
-      "url": "https://newsonair.gov.in/us-house-passes-resolution-recognising-indian-american-contributions/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T10:09:37+05:30",
-      "topic": "current_affairs",
-      "sha256": "23ccedd0a870b8b627d24ecd230ba76fa0b970599e5ff16493df32bc0b822a09"
+      "sha256": "f2c4d52e9c20fddfd3bc22332327108e9f9ae8e098207f8f91d626bd95cd51f3",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "0a0b3ce362536a16ecc813ee687ba076dcc0b1bc79e2993b66991b08adc50a3c",
+      "publisher_id": 2036371,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T14:31:47+05:30"
     },
     {
       "title": "Archery: India tops medal tally at Asian Youth Championships 2026",
@@ -382,79 +21,269 @@
       "published_date": "2026-12-22",
       "published": "2026-12-22T10:00:54+05:30",
       "topic": "sports",
-      "sha256": "908e90adb1562b2538dda8cfbf8fa2387ebc23c2d9dcbdb9ef9bb104869796a6"
+      "sha256": "02653d7c6c218809fe109e8f51d9ed6fc04543a7e47686b7f60d5492a46d19a2",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "fa866b43a90c20ca2e02366a646589bef9e5f556cd76e7109b223d2de474c5f6",
+      "publisher_id": 2035935,
+      "sections": [
+        11
+      ],
+      "modified": "2026-12-22T10:00:54+05:30"
     },
     {
-      "title": "Union Ministry of Social Justice and Empowerment implementing National Action Plan for Drug Demand Reduction",
-      "url": "https://newsonair.gov.in/union-ministry-of-social-justice-and-empowerment-implementing-national-action-plan-for-drug-demand-reduction/",
+      "title": "As well-wisher India urges all concerned in Bangladesh to shun violence: MEA",
+      "url": "https://newsonair.gov.in/as-well-wisher-india-urges-all-concerned-in-bangladesh-to-shun-violence-mea/",
       "published_date": "2026-12-22",
-      "published": "2026-12-22T09:16:17+05:30",
-      "topic": "current_affairs",
-      "sha256": "f55d7a2327bc1a3101061b8245f6265ecd6529c4e5acbc0e8a8c7c653586265f"
+      "published": "2026-12-22T20:20:22+05:30",
+      "topic": "other",
+      "sha256": "ad52b4c5bdccf4620d6d23cfbe45d3d8908d4f2822dc45cbd9e270b504ef0b9e",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "138ae33ac852eea7dada2c97bcf2850ab8f44490f817194ee58ff3e499060ab1",
+      "publisher_id": 2036563,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-22T20:35:24+05:30"
     },
     {
-      "title": "Snowfall affects road and air connectivity in Ladakh",
-      "url": "https://newsonair.gov.in/snowfall-affects-road-and-air-connectivity-in-ladakh/",
+      "title": "Bangladesh reports multiple crude bomb zttacks, Police launches Investigations",
+      "url": "https://newsonair.gov.in/bangladesh-reports-multiple-crude-bomb-zttacks-police-launches-investigations/",
       "published_date": "2026-12-22",
-      "published": "2026-12-22T09:02:39+05:30",
-      "topic": "current_affairs",
-      "sha256": "6e97a60dd25621df35584ad468c055b2e733e481d6294a9ea8a52614867a267e"
+      "published": "2026-12-22T11:54:19+05:30",
+      "topic": "other",
+      "sha256": "37ba600c88d8859e778c686d22a3cdcfba019915d155b014474c39eb1462a391",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "6baf282098c97c1b06ce3fa6ecb6e3e606624b48f66b962fcf6c3d29dac6974e",
+      "publisher_id": 2036060,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-22T11:54:19+05:30"
     },
     {
-      "title": "Pune Police detains 6 persons in connection with cyberattack on Bank of Maharashtra",
-      "url": "https://newsonair.gov.in/pune-police-detains-6-persons-in-connection-with-cyberattack-on-bank-of-maharashtra/",
+      "title": "Bird flu confirmed in Kollam district of Keralam",
+      "url": "https://newsonair.gov.in/bird-flu-confirmed-in-kollam-district-of-keralam/",
       "published_date": "2026-12-22",
-      "published": "2026-12-22T08:56:19+05:30",
-      "topic": "current_affairs",
-      "sha256": "89485e51f6c90b2f4cf0d8561f476a4fe714ddda04467cc8cd620746f3b403f6"
+      "published": "2026-12-22T13:09:36+05:30",
+      "topic": "other",
+      "sha256": "24cb23f93be106abbe5432465b210e2057b0177eb74ff717ea4d0f909a4bbc11",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "47a9f0b340e253710c496b84033c0445bcc09fe4aedc885ed90329ca4b2a6187",
+      "publisher_id": 2036147,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-22T13:09:36+05:30"
     },
     {
-      "title": "SpaceX’s Starship successfully catches Super Heavy rocket in Mechazilla",
-      "url": "https://newsonair.gov.in/spacexs-starship-successfully-catches-super-heavy-rocket-in-mechanical-arms-of-launch-tower-mechazilla/",
+      "title": "Catherine Pollard to assume charge as caretaker head of United Nations",
+      "url": "https://newsonair.gov.in/catherine-pollard-to-assume-charge-as-caretaker-head-of-united-nations/",
       "published_date": "2026-12-22",
-      "published": "2026-12-22T08:52:41+05:30",
-      "topic": "current_affairs",
-      "sha256": "2dfe5e5e507d25ce0aa388094492fc2d081fd2e40772be305a17a4eda1c6a297"
-    },
-    {
-      "title": "West Bengal Police arrests another accused in connection with Chinakuri coal mine accident",
-      "url": "https://newsonair.gov.in/west-bengal-police-arrests-another-accused-in-connection-with-chinakuri-coal-mine-accident/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T08:49:45+05:30",
-      "topic": "current_affairs",
-      "sha256": "9d51d5e4d39e65e54c8e57ff73e9df4c223f7718b78fe175b67550e1445ba2cd"
-    },
-    {
-      "title": "US President Donald Trump announces 100% tariff on anthracite coal imports",
-      "url": "https://newsonair.gov.in/us-president-donald-trump-announces-100-tariff-on-anthracite-coal-imports/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T08:35:49+05:30",
-      "topic": "current_affairs",
-      "sha256": "e4ed21b17ed6534eee498a9a080011df4aaa02f420238877dcf15878d735ede6"
-    },
-    {
-      "title": "Union Minister Piyush Goyal to make statement in Lok Sabha today on trade agreements with Canada, US and EU",
-      "url": "https://newsonair.gov.in/union-minister-piyush-goyal-to-make-statement-in-lok-sabha-regarding-recent-trade-agreements/",
-      "published_date": "2026-12-22",
-      "published": "2026-12-22T08:23:39+05:30",
-      "topic": "current_affairs",
-      "sha256": "e4f6555e71e3a3d454561fd1b8fc34216264bf138979986751072986515b90c4"
+      "published": "2026-12-22T12:22:51+05:30",
+      "topic": "other",
+      "sha256": "340b9722e32db6f4a4ee99365433ab14a4780d0fd846983be4d267e775ae1930",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "77d324d30d2adb5f4300ca42a1bdb7f84760585e1359460e2057ff9245228782",
+      "publisher_id": 2036095,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-22T12:22:51+05:30"
     },
     {
       "title": "Centre bars foreign nationals from protests, strikes and unlawful assemblies in India",
       "url": "https://newsonair.gov.in/centre-bars-foreign-nationals-from-protests-strikes-and-unlawful-assemblies-in-india/",
       "published_date": "2026-12-22",
       "published": "2026-12-22T08:21:03+05:30",
-      "topic": "current_affairs",
-      "sha256": "07ef1ff80956021a50218e7855b62582b780c6c468b04fb9e174d6a289024491"
+      "topic": "other",
+      "sha256": "ead811ff6bcffb3c3f31512552c37660be2f14ce344b83bad4f529a50ffd0d1d",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "7bfe8288877b99af0774066d2b577e024616f3e72e460e8f2aab14a011d681ff",
+      "publisher_id": 2035674,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T08:21:22+05:30"
     },
     {
-      "title": "Iran claims responsibility for drone attack on Ali Al Salem Air Base in Kuwait",
-      "url": "https://newsonair.gov.in/iran-claims-responsibility-for-drone-attack-on-ali-al-salem-air-base-in-kuwait/",
+      "title": "Centre prepares SOP to conserve and maintain heritage sites in Delhi",
+      "url": "https://newsonair.gov.in/centre-prepares-sop-to-conserve-and-maintain-heritage-sites-in-delhi/",
       "published_date": "2026-12-22",
-      "published": "2026-12-22T07:10:50+05:30",
+      "published": "2026-12-22T19:29:18+05:30",
+      "topic": "other",
+      "sha256": "1ff853ef3b5633fb53d32994831df25a4497a3eac06467d06182460b5e7617a6",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "9d98cb7c3589c9bec826ca67373c0c8a68bc31641e38e60d82be49bd55e41e69",
+      "publisher_id": 2036727,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-22T19:29:18+05:30"
+    },
+    {
+      "title": "Chinakuri accident: Govt assures to strengthen safety systems to prevent mine accidents in future",
+      "url": "https://newsonair.gov.in/chinakuri-accident-govt-assures-to-strengthen-safety-systems-to-prevent-mine-accidents-in-future/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T17:22:40+05:30",
+      "topic": "other",
+      "sha256": "0782da1da07aae07a363c53508cd349221e98c0cd6c85b68bb7f5b1cb3796cd2",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "a49ec12121a3b9a6c0f44eea8f32ad37839f8687e99960104db51844af43312c",
+      "publisher_id": 2036509,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T17:22:40+05:30"
+    },
+    {
+      "title": "Closing ceremony of 8th Edition of Khelo India Youth Games 2026 to be held in Hyderabad",
+      "url": "https://newsonair.gov.in/closing-ceremony-of-8th-edition-of-khelo-india-youth-games-2026-to-be-held-in-hyderabad/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T13:41:37+05:30",
+      "topic": "sports",
+      "sha256": "9e841ba2812941960d6dbcf866c729abbbcffa75feb4089597206f76ada62aff",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "674df65042cdd0b255ec17776c686f33e30f16d6e15c577b2e681302d9df7f24",
+      "publisher_id": 2036253,
+      "sections": [
+        11
+      ],
+      "modified": "2026-12-22T13:41:37+05:30"
+    },
+    {
+      "title": "Delhi govt announces 10-point Road Safety Action Plan following DTC bus accident",
+      "url": "https://newsonair.gov.in/delhi-govt-announces-10-point-road-safety-action-plan-following-dtc-bus-accident/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T21:05:16+05:30",
+      "topic": "other",
+      "sha256": "ee533b2c87f6e664312dbb1c12bb7d2bbb1a478bae497e206b9b9168203414b4",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "6d5c1f26a1a683502694d56f633ef8dd208f5cd129c5239a010910c4e5dfe6ba",
+      "publisher_id": 2036864,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-22T21:05:16+05:30"
+    },
+    {
+      "title": "Delhi HC observes sexual harassment of female commuters on metro an endemic",
+      "url": "https://newsonair.gov.in/delhi-hc-observes-sexual-harassment-of-female-commuters-on-metro-an-endemic/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T21:41:22+05:30",
+      "topic": "other",
+      "sha256": "2a371c35789ca0e5ae55ac059b05cc0bdc4eb217eb8d3e2ac55eb983c14c8265",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "3021df4ecffa3dff5320436d85ab495455cb200ca8089903fbca946ba6db41fb",
+      "publisher_id": 2037077,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-22T21:41:22+05:30"
+    },
+    {
+      "title": "DTC Bus Accident: Delhi court sends driver to two-day police custody",
+      "url": "https://newsonair.gov.in/dtc-bus-accident-delhi-court-sends-driver-to-two-day-police-custody/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T21:39:04+05:30",
+      "topic": "other",
+      "sha256": "88866899ee05e158e91498d3ee42ebab39312907d921e92ced9001ecfbeafe63",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "485ecb65080b1a1bb249c0926bc36d27b56c8c2ea6b0da71c04e684cc58b8881",
+      "publisher_id": 2036507,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-22T21:39:04+05:30"
+    },
+    {
+      "title": "Environment Minister Bhupender Yadav chairs 93rd meeting of Standing Committee of National Board for Wildlife",
+      "url": "https://newsonair.gov.in/environment-minister-bhupender-yadav-chairs-93rd-meeting-of-standing-committee-of-national-board-for-wildlife/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T11:12:06+05:30",
+      "topic": "other",
+      "sha256": "3ceaecdee2a95c3539afd0a25eb1de0777453f586f17d516757b6947877a9983",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "0943e60c49d26bf2fc80c888e25ed0e2d9d4986c38a3ce4eaef49593ba529585",
+      "publisher_id": 2035999,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T11:12:06+05:30"
+    },
+    {
+      "title": "Govt maintained adequate fertiliser stocks in country despite global supply chain disruptions: JP Nadda",
+      "url": "https://newsonair.gov.in/govt-maintained-adequate-fertiliser-stocks-in-country-despite-global-supply-chain-disruptions-jp-nadda/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T14:29:27+05:30",
       "topic": "current_affairs",
-      "sha256": "769d321a829b73cab8ed0457489a4da9c0e24600de07a5bc7a0c9bbd8fb66252"
+      "sha256": "372399760b51d35defbb47091f9a6a67c36caa9310d6e932871a2a1c78010fe8",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "7b22e9df033506d5343c3c170276e731f2381e1fcd97c91a1a79b0666a4508ce",
+      "publisher_id": 2036364,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T14:29:27+05:30"
+    },
+    {
+      "title": "Govt undertakes several projects to enhance capacity of cargo handling: Sarbananda Sonowal",
+      "url": "https://newsonair.gov.in/govt-undertakes-several-projects-to-enhance-capacity-of-cargo-handling-sarbananda-sonowal/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T14:26:34+05:30",
+      "topic": "other",
+      "sha256": "6fda506423d78ad7328ea99d3f03d6f0c6b8cc1a375befc13c14f2d13650125d",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "4c446db770aff97c32bb5986aa2b05d56d4e4568f1f04de282521bdead823b47",
+      "publisher_id": 2036354,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T14:26:34+05:30"
+    },
+    {
+      "title": "Haryana govt orders fire safety inspection drive for buildings taller than 15 meters in Gurugram",
+      "url": "https://newsonair.gov.in/haryana-govt-orders-fire-safety-inspection-drive-for-buildings-taller-than-15-meters-in-gurugram/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T21:07:15+05:30",
+      "topic": "other",
+      "sha256": "07ea8bb43d00970553a356fafb02a0decbf300042db35a742dc0006353a320ea",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "a0b140e6cb184b08a0658b3484d7026a3d8b58bd50e343e2a079e7ddda8c4b61",
+      "publisher_id": 2036981,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-22T21:07:15+05:30"
+    },
+    {
+      "title": "Indian Air Force inducts indigenous HTT- 40 basic trainer aircraft – Ankur in Chennai",
+      "url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-at-air-force-station-tambaram-today/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T13:59:28+05:30",
+      "topic": "other",
+      "sha256": "6dd414f447be8784e363b6281983786fa380d97303303211889e702266a01f39",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "2b0a62f3945fa74e9b71262cd92fc7077e56155bf78bc822f500f2f5c97d4f72",
+      "publisher_id": 2035493,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T14:02:11+05:30"
+    },
+    {
+      "title": "India and Sri Lanka call for mutually beneficial economic partnership",
+      "url": "https://newsonair.gov.in/india-and-sri-lanka-call-for-mutually-beneficial-economic-partnership/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T20:52:51+05:30",
+      "topic": "current_affairs",
+      "sha256": "bd951eb1851a56d90199afaad7a7724c1c11b879076d81341e456dd6e06319e7",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "b1b68f44f4496f16ab06cfaf699b87e8ff19312d6c9c40f1694d536bddd05d87",
+      "publisher_id": 2036929,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-22T20:52:51+05:30"
     },
     {
       "title": "India-UAE archival exhibition showcasing historic ties opens at Sheikh Zayed Festival in Abu Dhabi",
@@ -462,11 +291,583 @@
       "published_date": "2026-12-22",
       "published": "2026-12-22T05:55:10+05:30",
       "topic": "other",
-      "sha256": "18fc868a5f9e8735457fb1e458f50bd011472ff3221a75e1ae4efcc7a59c2b79"
+      "sha256": "b1ce6152e05e3bc17bee108e914bf17e2e006152a50ba35a40c8c08252c5e005",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "d266286911f3618bb37b656bf97bc89844ac575d5647980c55e2b8ee6425bf92",
+      "publisher_id": 2035476,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-22T09:21:19+05:30"
+    },
+    {
+      "title": "India widens its global economic partnerships while strengthening self-reliance: EAM S Jaishankar in RS",
+      "url": "https://newsonair.gov.in/india-widens-its-global-economic-partnerships-while-strengthening-self-reliance-eam-s-jaishankar-in-rs/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T16:27:29+05:30",
+      "topic": "current_affairs",
+      "sha256": "613dc6ca629c7118ba0b2edad2d20b1e897ac684f95d9972f0fdd0b8f8b5bd85",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "370f9aee3e8c907d3bbf04821801af74f1207a9ca3d0489934d453937e31c43f",
+      "publisher_id": 2036448,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T16:32:55+05:30"
+    },
+    {
+      "title": "Indian film ‘The Dragon Letter’ shortlisted in Live Action Short Film category for 99th Academy Awards 2027",
+      "url": "https://newsonair.gov.in/indian-film-the-dragon-letter-shortlisted-in-live-action-short-film-category-for-99th-academy-awards-2027/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T12:35:05+05:30",
+      "topic": "entertainment",
+      "sha256": "2177cab283d761ac6cbe482e7a6b6b8e54ba08b7bde88029bd33e7755062b39a",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "b86bd08b391910f1a6f2cae6df373e45e1c990ad6e4a2e570ee18763bbc6d3d2",
+      "publisher_id": 2036107,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T12:35:05+05:30"
+    },
+    {
+      "title": "Indian Navy to get two indigenously developed Shakti Electronic Warfare systems",
+      "url": "https://newsonair.gov.in/indian-navy-to-get-two-indigenously-developed-shakti-electronic-warfare-systems/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T20:15:53+05:30",
+      "topic": "other",
+      "sha256": "026c1f9c43c66a240cd2cedc3b029a592ec2f61d59cc417c254e1c9478e3bcf2",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "59d4d4ef4014584716bd1a56d96893ab3d4939f6169486788fbda52b3abc1db7",
+      "publisher_id": 2036796,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T20:35:09+05:30"
+    },
+    {
+      "title": "India’s fish production increased by 46% since launch of Pradhan Mantri Matsya Sampada Yojana in 2019",
+      "url": "https://newsonair.gov.in/indias-fish-production-increased-by-46-since-launch-of-pradhan-mantri-matsya-sampada-yojana-in-2019/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T14:07:32+05:30",
+      "topic": "current_affairs",
+      "sha256": "fe7da1d444532302aab72475fb74a271f0df4d283d03a0981bdad68072d52892",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "49226d7e31201ac27a8dfbf0683963f1d7a0ddd0f4d6c3caef5e3829d6853268",
+      "publisher_id": 2036073,
+      "sections": [
+        39
+      ],
+      "modified": "2026-12-22T14:16:39+05:30"
+    },
+    {
+      "title": "India’s power generation capacity surges by 126% over the decade",
+      "url": "https://newsonair.gov.in/indias-power-generation-capacity-surges-by-126-over-the-decade/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T21:04:13+05:30",
+      "topic": "other",
+      "sha256": "1d60629778461adf7bc1a4a346b3f5590fe5e33ec9828ea43cc3e0f09eb48c85",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "2c2049f3f9a9abe585ea878a28044a961c2e90696fbeebea47ddf82f811a3dc8",
+      "publisher_id": 2036942,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T21:04:13+05:30"
+    },
+    {
+      "title": "Arunachal: Central team concludes interaction with stakeholders of proposed Siang Upper Project",
+      "url": "https://newsonair.gov.in/inter-ministerial-team-of-the-central-govt-concludes-visit-to-arunachal-pradesh-aimed-at-establishing-direct-communication-with-people-of-siang-valley/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T21:12:46+05:30",
+      "topic": "other",
+      "sha256": "247b1f0d4d683f02654ef9fbfe672796016605b0438d5d4cfadf5b11573c2081",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "0dcb7ba28601ebb78d3390bbcb640a8c22ecda69356dc9302f0b52d5be125ddb",
+      "publisher_id": 2037000,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-22T21:17:19+05:30"
+    },
+    {
+      "title": "Iran claims responsibility for drone attack on Ali Al Salem Air Base in Kuwait",
+      "url": "https://newsonair.gov.in/iran-claims-responsibility-for-drone-attack-on-ali-al-salem-air-base-in-kuwait/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T07:10:50+05:30",
+      "topic": "current_affairs",
+      "sha256": "e3b047a998401e392b5328f0d302bd6d57849742b487afafd4bf594c14762643",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "66c197f767fbbc021eb02909ddf1565a27725e412ccb46e1c0f86ea3ed06c007",
+      "publisher_id": 2035515,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-22T07:10:50+05:30"
+    },
+    {
+      "title": "Iran orders nationwide closure of government offices amid worsening natural gas shortages",
+      "url": "https://newsonair.gov.in/iran-orders-nationwide-closure-of-government-offices-amid-worsening-natural-gas-shortages/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T13:57:03+05:30",
+      "topic": "other",
+      "sha256": "1206a784add8f215e8b26f403a7dab2d11bad7026e988fbc42124dbd0a2858b9",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "a6a169475e1acf2c98f6aa3936353db7738db96a66e5a8fff5288539598c7a4e",
+      "publisher_id": 2036294,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-22T14:00:36+05:30"
+    },
+    {
+      "title": "Khelo India Youth Games conclude with Maharashtra clinching its fourth consecutive championship title",
+      "url": "https://newsonair.gov.in/khelo-india-youth-games-conclude-with-maharashtra-clinching-its-fourth-consecutive-championship-title/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T20:29:17+05:30",
+      "topic": "sports",
+      "sha256": "72ca767300b8e5a2084c690f6a22c2cedd4573911c5fe1d26dd98333621964d6",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "ed2ed01c32ca396b6b9f531684a5687d8b8a5947bc3a241e524c6621b27fef76",
+      "publisher_id": 2036865,
+      "sections": [
+        11
+      ],
+      "modified": "2026-12-22T20:43:43+05:30"
+    },
+    {
+      "title": "Ladakh: Adequate safety arrangements for stranded passengers in Drass and kargil",
+      "url": "https://newsonair.gov.in/ladakh-adequate-safety-arrangements-for-stranded-passengers-in-drass-and-kargil/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T21:00:38+05:30",
+      "topic": "other",
+      "sha256": "b0a1b80f5e6cf8042065fcddb013da41619c6e998eb854e873fc324b9802169a",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "9bb323a7b4ae953830983db6dbdad50f53ec1fad3ab2dd38259ff49406daa70f",
+      "publisher_id": 2036940,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-22T21:00:38+05:30"
+    },
+    {
+      "title": "LC grants extension to JCP examining FCRA",
+      "url": "https://newsonair.gov.in/lc-grants-extension-to-jcp-examining-fcra/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T19:17:31+05:30",
+      "topic": "other",
+      "sha256": "74be1b91c8999344de0ecdd5eeacead7678de43cf3a67d2c401d23ced7bb47f9",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "351b9e7a21c4ee63f5c0ccd180fe47ff9bfede9d5839dfdc1af1163ca66ae6fa",
+      "publisher_id": 2036678,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T19:17:31+05:30"
+    },
+    {
+      "title": "Lok Sabha Speaker pays tribute to Indian mathematician Srinivasa Ramanujan on his birth anniversary",
+      "url": "https://newsonair.gov.in/lok-sabha-speaker-pays-tribute-to-indian-mathematician-srinivasa-ramanujan-on-his-birth-anniversary/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T11:18:37+05:30",
+      "topic": "current_affairs",
+      "sha256": "30b3723e9413b650fbd37f87f96b185e03afcb0da9d88bd24e6e3eac519f1d9f",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "9f83627c51995bea46a7277beea2b323956dd481fc192665d36db8450e942430",
+      "publisher_id": 2036019,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T11:18:37+05:30"
+    },
+    {
+      "title": "Meghalaya gets its permanent Legislative Assembly building today after 25 years",
+      "url": "https://newsonair.gov.in/meghalaya-gets-its-permanent-legislative-assembly-building-today-after-25-years/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T16:40:17+05:30",
+      "topic": "current_affairs",
+      "sha256": "2a0ed4bfc3e9eb8be6cea946ceda98fba4f85b63cbe36c57a11328c27f1906a7",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "2574b3657ac323c2ff5299f0a48c8478e060640b445bf7ee2c19483552969aaf",
+      "publisher_id": 2035300,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-22T17:11:38+05:30"
+    },
+    {
+      "title": "Nepal govt approves land for resettlement of flood-affected families",
+      "url": "https://newsonair.gov.in/nepal-govt-approves-land-for-resettlement-of-flood-affected-families/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T20:49:23+05:30",
+      "topic": "current_affairs",
+      "sha256": "4804c5edf025da6deb9be3b51fe8a2b37f6aa4e6e101103fb6d34533ded59c4d",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "597727e8e7d6aec03bec7f8263fe073f7b5ffcc50ba25cae3b047caa014f4d6e",
+      "publisher_id": 2036922,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-22T20:49:23+05:30"
+    },
+    {
+      "title": "Opposition uproar on several issues in Lok Sabha",
+      "url": "https://newsonair.gov.in/opposition-uproar-on-several-issues-in-lok-sabha/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T13:05:36+05:30",
+      "topic": "current_affairs",
+      "sha256": "4c6e61125c74a5a71046ca7c99697bb0c0205507ad040a86ed9066552bddf217",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "d877f4c2cb3db14cf3032ef932dc13396fe6c903b008c0b31e101d771afaebd0",
+      "publisher_id": 2036144,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T13:05:36+05:30"
+    },
+    {
+      "title": "Parliamentary Standing Committee reports on Personnel, Public grievances, Law and Justice, and Coal, Mines and Steel tabled in RS",
+      "url": "https://newsonair.gov.in/parliamentary-standing-committee-reports-on-personnel-public-grievances-law-and-justice-and-coal-mines-and-steel-tabled-in-rs/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T12:26:12+05:30",
+      "topic": "current_affairs",
+      "sha256": "6c0214dabeddbb5134c9987616b41f1cd47c78a72bce6263f42315e69743f1fb",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "4982bffd1862f4e53424f8902efbface7799cfb8b28860c0edb3cc070bc04383",
+      "publisher_id": 2036103,
+      "sections": [
+        39
+      ],
+      "modified": "2026-12-22T12:26:12+05:30"
+    },
+    {
+      "title": "Launching of CM Kamal Yojana marks celebration of self-reliance of Nari Shakti, says PM Modi",
+      "url": "https://newsonair.gov.in/pm-releases-first-instalment-installment-of-rs-10000-under-cm-kamal-yojana-in-varanasi-to-promote-womens-economic-empowerment/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T20:30:28+05:30",
+      "topic": "current_affairs",
+      "sha256": "cd124216ea48897bb3e1a268eee51b02d1982e2c059c417fbb4dded999ebdbac",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "1d68e6960b23947c44a23eff0edfab2f60f5c39d17443bea10a67309e4426cb2",
+      "publisher_id": 2036327,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T22:02:50+05:30"
+    },
+    {
+      "title": "Prime Minister Narendra Modi inaugurates ‘Sadguru Netra Chikitsalaya’ in Varanasi, UP",
+      "url": "https://newsonair.gov.in/prime-minister-narendra-modi-to-visit-varanasi-today-to-attend-nari-samman-karyakram/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T11:45:02+05:30",
+      "topic": "current_affairs",
+      "sha256": "b413ee248ab6747959c38962638f5a6d0c6e3d034b315995298cc63000a7d830",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "d49e6b3e3da8ecf032c5ea4ab531e9ad4dd53f132035effba4b6713e96495fbe",
+      "publisher_id": 2035412,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-22T14:17:27+05:30"
+    },
+    {
+      "title": "Pune Police detains 6 persons in connection with cyberattack on Bank of Maharashtra",
+      "url": "https://newsonair.gov.in/pune-police-detains-6-persons-in-connection-with-cyberattack-on-bank-of-maharashtra/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T08:56:19+05:30",
+      "topic": "other",
+      "sha256": "4e5179e651ed4f704b7a667b57077890eebc2e3525d08ddba46890e23eda39a0",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "f69c0ae12c1ffd980d85eb77beba064a956045c62878322d298ba307a6468e8e",
+      "publisher_id": 2035818,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-22T08:58:51+05:30"
+    },
+    {
+      "title": "Free Trade Agreements create new opportunities for farmers to access global markets: Shivraj Singh Chouhan",
+      "url": "https://newsonair.gov.in/recently-concluded-ftas-opened-new-opportunities-for-farmers-shivraj-singh-chouhan/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T14:05:07+05:30",
+      "topic": "current_affairs",
+      "sha256": "0c90326d964be9c8fa756d4cee374b114ec5e3e56849454556db2b3d3a5e10f6",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "0a95e147e37e9300c6d959733dda58a40799bb63dba48af36eebad7cc639d2ad",
+      "publisher_id": 2036087,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T14:06:55+05:30"
+    },
+    {
+      "title": "RS passes billl to protect certain unauthorised development and encroachment in Delhi from punitive action",
+      "url": "https://newsonair.gov.in/rs-passes-billl-to-protect-certain-unauthorised-development-and-encroachment-in-delhi-from-punitive-action/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T20:27:38+05:30",
+      "topic": "current_affairs",
+      "sha256": "df1072985e7f4efefc6f296b4c6b5c6a25424ee8c2c347539fe55cb6610ec9ee",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "205b92b1a41a349e6712b802b19ea65bec2e53b9d8429191be248ff58dea3fdc",
+      "publisher_id": 2036569,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T20:36:58+05:30"
+    },
+    {
+      "title": "SEBI approves series of regulatory reforms aimed at improving market access",
+      "url": "https://newsonair.gov.in/sebi-approves-series-of-regulatory-reforms-aimed-at-improving-market-access/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T19:50:20+05:30",
+      "topic": "current_affairs",
+      "sha256": "db388df128e56b0bb56f70f62fec97d5c0e639e81f2d27b7215ac0b86955ca82",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "683b66dc4f3e30aff6a1bb6a6a9e901c22bc0cb0bf18c31e7caaec96d1418aec",
+      "publisher_id": 2036750,
+      "sections": [
+        39
+      ],
+      "modified": "2026-12-22T19:50:20+05:30"
+    },
+    {
+      "title": "Selfless service, humility, and curiosity are finest pathways to knowledge: PM",
+      "url": "https://newsonair.gov.in/selfless-service-humility-and-curiosity-are-finest-pathways-to-knowledge-pm/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T12:10:15+05:30",
+      "topic": "other",
+      "sha256": "c939bfb75645e5bb82478f44d997ce6533f403abecfc92fdeb178f66d6c25621",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "85e41e9f3b9bb83056c9d18e1d8f70559d3e9aee0bbb505605f97c777b4f47a5",
+      "publisher_id": 2036080,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T12:10:15+05:30"
+    },
+    {
+      "title": "Snowfall affects road and air connectivity in Ladakh",
+      "url": "https://newsonair.gov.in/snowfall-affects-road-and-air-connectivity-in-ladakh/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T09:02:39+05:30",
+      "topic": "other",
+      "sha256": "0fc8baa9cfb4a2b9b11329120fa168031a3be6c9b0cbbae0fbdcba92ffb665be",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "7ce421696925c9bf7dceaf32570b3b76ba40f4941b8cf248571fa88c027be091",
+      "publisher_id": 2035828,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-22T09:02:39+05:30"
+    },
+    {
+      "title": "SpaceX’s Starship successfully catches Super Heavy rocket in Mechazilla",
+      "url": "https://newsonair.gov.in/spacexs-starship-successfully-catches-super-heavy-rocket-in-mechanical-arms-of-launch-tower-mechazilla/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T08:52:41+05:30",
+      "topic": "current_affairs",
+      "sha256": "0e9e3641e2c180f49337ec14099c7d4687030b6916eb97c916ed2067e470e04f",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "3fd9db8f077b16d0931ab9bea4a9067cb93f7a820b3b257c02270d29bd0e5b4d",
+      "publisher_id": 2035813,
+      "sections": [
+        39
+      ],
+      "modified": "2026-12-22T08:53:17+05:30"
+    },
+    {
+      "title": "Sri Lanka launches Crackdown on Foreigners Running Illegal Tourism Businesses",
+      "url": "https://newsonair.gov.in/sri-lanka-launches-crackdown-on-foreigners-running-illegal-tourism-businesses-inbox/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T13:11:41+05:30",
+      "topic": "other",
+      "sha256": "68685c04bb23ef997b78bc463835b92e9108aff6a83a7e1c075b415b337dfb00",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "15ae22a8dfa2112b6eeb480c4bd743d53199ef3084b58335faf229c2a33e391b",
+      "publisher_id": 2036151,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-22T13:24:12+05:30"
+    },
+    {
+      "title": "Sri Lanka’s Inflation Climbs to 9.8%, Highest Since June 2023",
+      "url": "https://newsonair.gov.in/sri-lankas-inflation-climbs-to-9-8-per-cent-highest-since-june-2023/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T14:36:49+05:30",
+      "topic": "current_affairs",
+      "sha256": "dfbb71752f612eb3ad1ecfbaae96898a9895bc0b2db3f281a23993077b5c2546",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "f95fbfe39efe5f913bce22be8b6309dfcab89776848982dd55d0f9c9c3ba40b1",
+      "publisher_id": 2036373,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-22T14:37:34+05:30"
+    },
+    {
+      "title": "Supreme Court reaches its full sanctioned strength of 38 judges",
+      "url": "https://newsonair.gov.in/supreme-court-will-reach-its-full-sanctioned-strength-of-38-judges/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T11:30:48+05:30",
+      "topic": "other",
+      "sha256": "c8ba5cb0ff267010e47f4a5071e3911887e0261ca56d93ad653f628ace99f98e",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "11af7eb9b5031dc290b977d8bb6088064b0c1dfbef6f44880d674c791c561bf4",
+      "publisher_id": 2035537,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T11:59:58+05:30"
+    },
+    {
+      "title": "Three landmark trade agreements with world’s largest economies is significant milestone for India: Piyush Goyal in LS",
+      "url": "https://newsonair.gov.in/three-landmark-trade-agreements-with-worlds-largest-economies-is-significant-milestone-for-india-piyush-goyal-in-ls/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T16:22:44+05:30",
+      "topic": "current_affairs",
+      "sha256": "83b7fe8997e184eeaf4a29af740fbceb82b4e205eca55dfe0654344a66c3f73f",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "53d438d13273f871fff53c8d416596f536f8b3edfbfb9d592de8b8c177e6c0a3",
+      "publisher_id": 2036447,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T16:32:47+05:30"
+    },
+    {
+      "title": "Trade pacts with Canada, US and EU to boost export opportunities for Indian artisans: PM Modi",
+      "url": "https://newsonair.gov.in/trade-pacts-with-canada-us-and-eu-to-boost-export-opportunities-for-indian-artisans-pm-modi/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T20:30:25+05:30",
+      "topic": "current_affairs",
+      "sha256": "e38f960c5530a8481555e03d6f96442027b8fa6371c9efee9159bcfd9742c431",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "3d46cde804e5b26531459a0db2fa5ff99ea4505a28fa704831a84c47ac40c193",
+      "publisher_id": 2036775,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-22T20:38:59+05:30"
+    },
+    {
+      "title": "Union Ministry of Social Justice and Empowerment implementing National Action Plan for Drug Demand Reduction",
+      "url": "https://newsonair.gov.in/union-ministry-of-social-justice-and-empowerment-implementing-national-action-plan-for-drug-demand-reduction/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T09:16:17+05:30",
+      "topic": "current_affairs",
+      "sha256": "37935e8430e918186d9cc11e485c488096af46a77dc0715ca966887964792645",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "11c65e4040b1c3baadec3d7ae0380344d3fcc707357b1e6071897eb02e1fe6e1",
+      "publisher_id": 2035837,
+      "sections": [
+        39
+      ],
+      "modified": "2026-12-22T09:16:17+05:30"
+    },
+    {
+      "title": "US House passes resolution recognising Indian American contributions",
+      "url": "https://newsonair.gov.in/us-house-passes-resolution-recognising-indian-american-contributions/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T10:09:37+05:30",
+      "topic": "current_affairs",
+      "sha256": "3b60e01dfb05756a6e4450c5daba9ef9de0e60f82f92ff76f8c532e6d3405638",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "4a48ba51eccdfb32fcbbb4c394908f23a1aaf3411fcae842a99a3379ddacd1cc",
+      "publisher_id": 2035961,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-22T10:09:37+05:30"
+    },
+    {
+      "title": "US President Donald Trump announces 100% tariff on anthracite coal imports",
+      "url": "https://newsonair.gov.in/us-president-donald-trump-announces-100-tariff-on-anthracite-coal-imports/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T08:35:49+05:30",
+      "topic": "current_affairs",
+      "sha256": "4be768926b897518d609602b684b0ffb1e6ce3f654626b571749b6a3f52bc3f7",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "de3f62c041d6e78cfd0413222a6c9e965038203e46e6716732381abebcf345b4",
+      "publisher_id": 2035753,
+      "sections": [
+        39
+      ],
+      "modified": "2026-12-22T08:39:47+05:30"
+    },
+    {
+      "title": "West Bengal Education Dept directs all schools to organise various programmes on Dec26 to mark ‘Veer Bal Diwas’",
+      "url": "https://newsonair.gov.in/west-bengal-education-dept-directs-all-schools-to-organise-various-programmes-on-dec26-to-mark-veer-bal-diwas/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T11:59:23+05:30",
+      "topic": "other",
+      "sha256": "31ff771d000c3cd95a4ab091d5c79309ab72788005db6edb3ec957042d01951c",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "7f6f08b1a5afa658926557b93068e25dac8e06dcd6ea6343c863d269d2f2a392",
+      "publisher_id": 2036064,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-22T11:59:23+05:30"
+    },
+    {
+      "title": "West Bengal Police arrests another accused in connection with Chinakuri coal mine accident",
+      "url": "https://newsonair.gov.in/west-bengal-police-arrests-another-accused-in-connection-with-chinakuri-coal-mine-accident/",
+      "published_date": "2026-12-22",
+      "published": "2026-12-22T08:49:45+05:30",
+      "topic": "other",
+      "sha256": "42d183fb96ada5a53922a06e451808b0184e015ccb8372797392516bef392d91",
+      "received": "2027-01-01T22:16:47.319195+05:30",
+      "content_hash": "0d2dad529e577694d69e8151f26373f4dd32d81d1783c608c770e1cdd02b5c4e",
+      "publisher_id": 2035798,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-22T08:49:45+05:30"
     }
   ],
-  "corpus": "5804219a746be4b1866317e7cb3bac8eb09290d28a65cd64b7e60545a747a410",
-  "candidates": 480,
-  "boards": 100,
-  "portfolio": "cd024a9abda73d19b530d30df734c1fbae696308a6c66659227583690cf94eee"
+  "feed": {
+    "day": "2026-12-22",
+    "query": "https://newsonair.gov.in/wp-json/wp/v2/posts?after=2026-12-22T00:00:00&before=2026-12-22T23:59:59&per_page=100&categories=11,384,9,10,39,12,388,43,382,33,37,41706&_fields=id,title,date,date_gmt,modified,modified_gmt,link,categories,content",
+    "pages": 1,
+    "available": 1,
+    "received": "2027-01-01T22:16:47.319195+05:30",
+    "digest": "df6eb32ec7f1983f824a13207551193c226d78a38afed22572f8fb19fd0aa045"
+  },
+  "availability": {
+    "current_affairs": 23,
+    "sports": 3,
+    "other": 28,
+    "entertainment": 1
+  },
+  "available_answers": {
+    "current_affairs": 8,
+    "sports": 1,
+    "other": 14
+  },
+  "candidate_rejections": {
+    "dependent reference": 8,
+    "incomplete or unsuitable clause": 263,
+    "unsuitable token": 194,
+    "sensitive story": 11,
+    "ambiguous alternative": 0,
+    "eligible pairs": 23
+  },
+  "search": {
+    "candidate_pairs": 23,
+    "sources": 15,
+    "answers": 20,
+    "accepted_boards": 54,
+    "rejects": {
+      "clue reveals another entry": 844889,
+      "illegal geometry": 1875952,
+      "duplicate grid": 128
+    },
+    "requested": 100
+  },
+  "latency_s": 5.9011,
+  "corpus": "43a78ddb478c365748100c9f2bd1562cae0cc503a6b1ee435a9f397a394cf759",
+  "candidates": 23,
+  "boards": 54,
+  "portfolio": "1cad5b2556d30b72ced95f765d1ca9aeec1a8893130c66376dae21ee1d2a1e44"
 }

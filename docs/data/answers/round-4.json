@@ -2,24 +2,24 @@
   "puzzle_id": "round-4",
   "news_date": "2026-12-23",
   "grid": [
-    "GRANTS###",
-    "U########",
-    "J#ODISHA#",
-    "A##E#####",
-    "RAILWAYS#",
-    "A##H###O#",
-    "T#GILL#L#",
-    "#######A#",
-    "##DOLLARS"
+    "##DEMANDS",
+    "#G##O###H",
+    "#U##D###U",
+    "#ROHIT##B",
+    "#U#A####M",
+    "#G#P#S##A",
+    "#RUPEES#N",
+    "#A#A#B###",
+    "#M###I###"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 1,
-      "answer": "GRANTS",
-      "clue": "Lok Sabha passes first batch of Supplementary Demands for ___ for 2026-27",
+      "col": 3,
+      "answer": "DEMANDS",
+      "clue": "Lok Sabha approved the Supplementary ___ for Grants for the first batch for 2026-27 last night",
       "topic": "current_affairs",
       "source": {
         "title": "Lok Sabha passes first batch of Supplementary Demands for Grants for 2026-27",
@@ -28,82 +28,26 @@
       }
     },
     {
-      "id": "1D",
+      "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 1,
-      "answer": "GUJARAT",
-      "clue": "State · ___: DRI busts tax refund fraud of 65cr at Mundra Port",
+      "col": 5,
+      "answer": "MODI",
+      "clue": "Surname · PM ___ describes meeting with Captain Smit Machchhar as memorable interaction with hero",
       "topic": "current_affairs",
       "source": {
-        "title": "Gujarat: DRI busts tax refund fraud of 65cr at Mundra Port",
-        "url": "https://newsonair.gov.in/gujarat-dri-busts-tax-refund-fraud-of-65cr-at-mundra-port/",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "2A",
-      "direction": "across",
-      "row": 3,
-      "col": 3,
-      "answer": "ODISHA",
-      "clue": "State · ___: 9 construction workers die due to toxic fumes; CM orders inquiry",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Odisha: 9 construction workers die due to toxic fumes; CM orders inquiry",
-        "url": "https://newsonair.gov.in/odisha-9-construction-workers-die-due-to-toxic-fumes-cm-orders-inquiry/",
+        "title": "PM Modi describes meeting with Captain Smit Machchhar as memorable interaction with hero",
+        "url": "https://newsonair.gov.in/pm-modi-describes-meeting-with-captain-smit-machchhar-as-memorable-interaction-with-hero/",
         "published_date": "2026-12-23"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 3,
-      "col": 4,
-      "answer": "DELHI",
-      "clue": "City · Prime Minister meets with Secretary-General of Muslim World League in New ___",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Prime Minister meets with Secretary-General of Muslim World League in New Delhi",
-        "url": "https://newsonair.gov.in/prime-minister-meets-with-secretary-general-of-muslim-world-league-in-new-delhi/",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 5,
-      "col": 1,
-      "answer": "RAILWAYS",
-      "clue": "Industry · According to Indian ___, around 14 trains are running behind schedule",
-      "topic": "other",
-      "source": {
-        "title": "Several trains affected due to dense fog across northern India",
-        "url": "https://newsonair.gov.in/several-trains-affected-due-to-dense-fog-across-northern-india/",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 5,
-      "col": 8,
-      "answer": "SOLAR",
-      "clue": "Space · … yojana achieves milestone of 75 lakh rooftop ___ installations in just 2.5 years: Pralhad Joshi",
-      "topic": "current_affairs",
-      "source": {
-        "title": "PM Surya Ghar yojana achieves milestone of 75 lakh rooftop solar installations in just 2.5 years: Pralhad Joshi",
-        "url": "https://newsonair.gov.in/75-lakh-rooftop-solar-installations-completed-in-just-2-5-years-pralhad-joshi/",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 7,
-      "col": 3,
-      "answer": "GILL",
-      "clue": "Captain Shubman ___ and Virat Kohli have retained the top …",
+      "row": 1,
+      "col": 9,
+      "answer": "SHUBMAN",
+      "clue": "Captain ___ Gill and Virat Kohli have retained the top two positions in the rankings",
       "topic": "sports",
       "source": {
         "title": "Gill & Kohli retain top two spots; Rohit Sharma climbs to fourth in ICC Men’s ODI batting rankings",
@@ -112,16 +56,72 @@
       }
     },
     {
-      "id": "7A",
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "GURUGRAM",
+      "clue": "City listed as the venue for Indo-German Summit 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indo-German Summit 2026 was held in Gurugram",
+        "url": "https://newsonair.gov.in/indo-german-summit-2026-was-held-in-gurugram/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
       "direction": "across",
-      "row": 9,
-      "col": 3,
-      "answer": "DOLLARS",
-      "clue": "Currency · The funding includes 160 million ___ for the Digital Service Transformation …",
+      "row": 4,
+      "col": 2,
+      "answer": "ROHIT",
+      "clue": "Senior batters ___ Sharma and Virat Kohli have also been included in the squad",
+      "topic": "sports",
+      "source": {
+        "title": "Men’s squad for three-match ODI series against Zimbabwe announced; Shreyas Iyer to lead the side",
+        "url": "https://newsonair.gov.in/mens-squad-for-three-match-odi-series-against-zimbabwe-announced-shreyas-iyer-to-lead-the-side/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "HAPPA",
+      "clue": "Vice President C P Radhakrishnan extends greetings on occasion of Hethai ___",
       "topic": "other",
       "source": {
-        "title": "Bangladesh gets $378m funding from World Bank for health, digital projects",
-        "url": "https://newsonair.gov.in/bangladesh-gets-378m-funding-from-world-bank-for-health-digital-projects/",
+        "title": "Vice President C P Radhakrishnan extends greetings on occasion of Hethai Happa",
+        "url": "https://newsonair.gov.in/vice-president-c-p-radhakrishnan-extends-greetings-on-occasion-of-hethai-happa/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "SEBI",
+      "clue": "Regulator · ___ eases additional disclosure norms for Foreign Portfolio Investors",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SEBI eases additional disclosure norms for Foreign Portfolio Investors",
+        "url": "https://newsonair.gov.in/sebi-eases-additional-disclosure-norms-for-foreign-portfolio-investors/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "RUPEES",
+      "clue": "Currency · The declared exports involved an IGST refund claim of around 2.78 crore ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gujarat: DRI busts tax refund fraud of 65cr at Mundra Port",
+        "url": "https://newsonair.gov.in/gujarat-dri-busts-tax-refund-fraud-of-65cr-at-mundra-port/",
         "published_date": "2026-12-23"
       }
     }
@@ -131,118 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "5D",
-          "guess": "SOLAR"
+          "word": "5A",
+          "guess": "ROHIT"
         },
         {
-          "word": "1A",
-          "guess": "GRANTS"
-        },
-        {
-          "word": "6A",
-          "guess": "GILL"
+          "word": "2D",
+          "guess": "MODI"
         },
         {
           "word": "3D",
-          "guess": "DELHI"
+          "guess": "SHUBMAN"
         },
         {
-          "word": "2A",
-          "guess": "ODISHA"
+          "word": "6D",
+          "guess": "HAPPA"
         },
         {
-          "word": "1D",
-          "guess": "GUJARAT"
+          "word": "7D",
+          "guess": "SEBI"
         },
         {
-          "word": "7A",
-          "guess": "JANUARY"
+          "word": "1A",
+          "guess": "DEMANDS"
         },
         {
-          "word": "4A",
+          "word": "4D",
+          "guess": "GURUGRAM"
+        },
+        {
+          "word": "8A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "5D",
-          "guess": "SOLAR"
+          "word": "2D",
+          "guess": "MODI"
+        },
+        {
+          "word": "7D",
+          "guess": "SEBI"
+        },
+        {
+          "word": "6D",
+          "guess": "HAPPA"
         },
         {
           "word": "1A",
-          "guess": "GRANTS"
+          "guess": "DEMANDS"
         },
         {
-          "word": "1D",
-          "guess": "GUJARAT"
+          "word": "5A",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "4D",
+          "guess": "GURUGRAM"
         },
         {
           "word": "3D",
-          "guess": "DELHI"
+          "guess": ""
         },
         {
-          "word": "2A",
-          "guess": "ODISHA"
-        },
-        {
-          "word": "6A",
-          "guess": "DIED"
-        },
-        {
-          "word": "7A",
-          "guess": "WESTERN"
-        },
-        {
-          "word": "4A",
+          "word": "8A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "5D",
-          "guess": "SOLAR"
+          "word": "2D",
+          "guess": "MODI"
         },
         {
           "word": "1A",
-          "guess": "GRANTS"
+          "guess": "DEMANDS"
         },
         {
-          "word": "1D",
-          "guess": "GUJARAT"
+          "word": "7D",
+          "guess": "SEBI"
+        },
+        {
+          "word": "8A",
+          "guess": "RUPEES"
+        },
+        {
+          "word": "6D",
+          "guess": "HAPPA"
+        },
+        {
+          "word": "4D",
+          "guess": "GURUGRAM"
+        },
+        {
+          "word": "5A",
+          "guess": "ROHIT"
         },
         {
           "word": "3D",
-          "guess": "DELHI"
-        },
-        {
-          "word": "2A",
-          "guess": "ODISHA"
-        },
-        {
-          "word": "4A",
-          "guess": "RAILWAYS"
-        },
-        {
-          "word": "7A",
-          "guess": "SUPPORT"
-        },
-        {
-          "word": "6A",
-          "guess": "WING"
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     }
   ]
 }

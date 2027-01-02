@@ -1,220 +1,19 @@
 {
   "sources": [
     {
-      "title": "India improves its ranking by climbing nine places to 31st in Travel and Tourism Development Index 2026",
-      "url": "https://newsonair.gov.in/india-improves-its-ranking-by-climbing-nine-places-to-31st-in-travel-and-tourism-development-index-2026/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T21:53:15+05:30",
-      "topic": "other",
-      "sha256": "1a236aedfa3ea98dd2806c6ff3b7f3cf8a1146482e9eb652419f8e2e360cd547"
-    },
-    {
-      "title": "RS passes Bill to align penal provisions for doping with revised World Anti-Doping Code",
-      "url": "https://newsonair.gov.in/rs-passes-bill-to-align-penal-provisions-for-doping-with-revised-world-anti-doping-code/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T21:37:33+05:30",
-      "topic": "current_affairs",
-      "sha256": "1b11a7814883a45def7ef2f6f13f83c5eaeb237269d365006a26e572997c4bc8"
-    },
-    {
-      "title": "Ladakh: Administration operates two sorties to airlift stranded people",
-      "url": "https://newsonair.gov.in/ladakh-administration-operates-two-sorties-to-airlift-stranded-people/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T21:30:57+05:30",
-      "topic": "current_affairs",
-      "sha256": "821457a122a321cf8ce21d01c8f931b17a851225c19f75d26a377faa6ff18f56"
-    },
-    {
-      "title": "West Bengal: Rescue and relief operations in full swing at Chinakuri coal mine",
-      "url": "https://newsonair.gov.in/west-bengal-rescue-and-relief-operations-in-full-swing-at-chinakuri-coal-mine/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T21:19:49+05:30",
-      "topic": "current_affairs",
-      "sha256": "4d01e074ef948c2ccd7f1ca84152d52c4280e21107264e803c8f44d98fad704e"
-    },
-    {
-      "title": "PM Modi assures farmers of uninterrupted availability of essential commodities despite Gulf conflicts",
-      "url": "https://newsonair.gov.in/pm-inaugurates-125th-birth-anniversary-celebrations-of-former-prime-minister-chaudhary-charan-singh-in-hapur-up/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T20:35:51+05:30",
-      "topic": "current_affairs",
-      "sha256": "873245b21bf08e76cec9fa5278ecf5dfa4ce19a6551421d30f8663b030099b5d"
-    },
-    {
-      "title": "Parliament passes bill protecting Delhi slums, unauthorised structures from punitive action",
-      "url": "https://newsonair.gov.in/key-bills-listed-for-consideration-and-passage-today-in-both-houses-of-parliament/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T20:30:13+05:30",
-      "topic": "current_affairs",
-      "sha256": "3df13da88d87559ef71f4cf3f8577abbb0e3788b0ea2e12f33bf2d8334406353"
-    },
-    {
       "title": "16 people killed in Russian attack across Ukraine just before proposed Christmas ceasefire",
       "url": "https://newsonair.gov.in/16-people-killed-in-russian-attack-across-ukraine-just-before-proposed-christmas-ceasefire/",
       "published_date": "2026-12-23",
       "published": "2026-12-23T20:25:55+05:30",
       "topic": "current_affairs",
-      "sha256": "c820ae75f4cc206b5080c6f84416d028aa0afa773cb386405f0a0eac00759997"
-    },
-    {
-      "title": "PM Modi describes meeting with Captain Smit Machchhar as memorable interaction with hero",
-      "url": "https://newsonair.gov.in/pm-modi-describes-meeting-with-captain-smit-machchhar-as-memorable-interaction-with-hero/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T20:25:38+05:30",
-      "topic": "current_affairs",
-      "sha256": "d1ffab41235216172cb9688ea0aaf61929344e75aad166a19197dbb483ce9cb2"
-    },
-    {
-      "title": "India condemns Pak airstrikes on Afghan territory, extends condolences to affected families",
-      "url": "https://newsonair.gov.in/india-condemns-paks-airstrike-on-afghan-territory-extends-condolences-to-affected-families/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T20:23:35+05:30",
-      "topic": "current_affairs",
-      "sha256": "e94ac7e083ba15729a9b9caccf9ec1bca192e00a5d8db3aab12dc817601492a2"
-    },
-    {
-      "title": "Gill & Kohli retain top two spots; Rohit Sharma climbs to fourth in ICC Men’s ODI batting rankings",
-      "url": "https://newsonair.gov.in/rohit-sharma-reaches-fourth-spot-in-icc-mens-odi-batting-ranking/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T20:20:36+05:30",
-      "topic": "sports",
-      "sha256": "d423ec79997749ed440847aa9c1a222b306e3801521356467df9068ea46c6520"
-    },
-    {
-      "title": "Odisha: 9 construction workers die due to toxic fumes; CM orders inquiry",
-      "url": "https://newsonair.gov.in/odisha-9-construction-workers-die-due-to-toxic-fumes-cm-orders-inquiry/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T20:19:27+05:30",
-      "topic": "current_affairs",
-      "sha256": "611323312d568c6952f02b6c00591c90b2fbc7be9cfb0e6d5b714d384a6f15a6"
-    },
-    {
-      "title": "ICAR scientists explore ways to boost agricultural production & rural development in Ladakh",
-      "url": "https://newsonair.gov.in/icar-scientists-explore-ways-to-boost-agricultural-production-rural-development-in-ladakh/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T20:11:19+05:30",
-      "topic": "current_affairs",
-      "sha256": "9b1e87b233ee25b863bf468b36143a3f5b1b1616bd531791a390509b09ad1277"
-    },
-    {
-      "title": "Men’s squad for three-match ODI series against Zimbabwe announced; Shreyas Iyer to lead the side",
-      "url": "https://newsonair.gov.in/mens-squad-for-three-match-odi-series-against-zimbabwe-announced-shreyas-iyer-to-lead-the-side/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T19:44:44+05:30",
-      "topic": "sports",
-      "sha256": "689b14f5788a96b86048ec0ba4bc9308ac4c0d0f9fc949723080e07b4ae62d38"
-    },
-    {
-      "title": "Gujarat: DRI busts tax refund fraud of 65cr at Mundra Port",
-      "url": "https://newsonair.gov.in/gujarat-dri-busts-tax-refund-fraud-of-65cr-at-mundra-port/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T18:58:45+05:30",
-      "topic": "current_affairs",
-      "sha256": "368426edb1e4eef4f66626b186c8a619903eea00a9998290b92722f6bd8ed757"
-    },
-    {
-      "title": "Bangladesh gets $378m funding from World Bank for health, digital projects",
-      "url": "https://newsonair.gov.in/bangladesh-gets-378m-funding-from-world-bank-for-health-digital-projects/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T18:42:39+05:30",
-      "topic": "other",
-      "sha256": "74fa6586a0f17981de43a3d332286a477b68535b44b458773ec85750368a8ba8"
-    },
-    {
-      "title": "Parliament approves bill enabling govt to appropriate some funds for additional expenditure",
-      "url": "https://newsonair.gov.in/parliament-approves-bill-enabling-govt-to-appropriate-some-funds-for-additional-expenditure/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T18:28:57+05:30",
-      "topic": "current_affairs",
-      "sha256": "fc355e9300e2701aadc9f5622730d4085735f50e617f024fec82d7d36901c8cf"
-    },
-    {
-      "title": "MP: Bargi Project to benefit around 3.24 lakh farmer families in more than 1000 villages",
-      "url": "https://newsonair.gov.in/mp-bargi-project-to-benefit-around-3-24-lakh-farmer-families-in-more-than-1000-villages/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T17:49:31+05:30",
-      "topic": "current_affairs",
-      "sha256": "40c3de93c795d5883ecea96640a7a99b7ce6697a9421b58ede2efa9661638a6e"
-    },
-    {
-      "title": "Naxal-free India enabled remote tribal areas to benefit from development says VP Radhakrishnan",
-      "url": "https://newsonair.gov.in/naxal-free-india-enabled-remote-tribal-areas-to-benefit-from-development-says-vp-radhakrishnan/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T16:36:01+05:30",
-      "topic": "current_affairs",
-      "sha256": "5ea51a077846ea06091644aa86180658868db3a9ab3e1d9678bee016e8b44c6f"
-    },
-    {
-      "title": "Agriculture Minister Shivraj Singh Chouhan calls upon people to resolve to make India world’s food basket",
-      "url": "https://newsonair.gov.in/agriculture-minister-shivraj-singh-chouhan-calls-upon-people-to-resolve-to-make-india-worlds-food-basket/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T14:35:01+05:30",
-      "topic": "other",
-      "sha256": "fb4dc883b22736d5108e4d78e2e75e0e3394aa42efe08ce86f90f8df7f7f7797"
-    },
-    {
-      "title": "Protected areas in Jammu and Kashmir revised through Immigration and Foreigners (Second Amendment) Order, 2026.",
-      "url": "https://newsonair.gov.in/protected-areas-in-jammu-and-kashmir-revised-through-immigration-and-foreigners-second-amendment-order-2026/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T14:28:57+05:30",
-      "topic": "current_affairs",
-      "sha256": "d13f188e0039875dbb226485871ab0652b50e55943745f2ac267519c3f5621e5"
-    },
-    {
-      "title": "Prime Minister meets with Secretary-General of Muslim World League in New Delhi",
-      "url": "https://newsonair.gov.in/prime-minister-meets-with-secretary-general-of-muslim-world-league-in-new-delhi/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T14:25:54+05:30",
-      "topic": "current_affairs",
-      "sha256": "2d3e5b44652e89398e4f1f44047937dd3655ed59b9420537c6767e53e2f1adb6"
-    },
-    {
-      "title": "PM expresses grief over loss of lives due to mishap in Kandhamal district of Odisha",
-      "url": "https://newsonair.gov.in/pm-expresses-grief-over-loss-of-lives-due-to-mishap-in-kandhamal-district-of-odisha/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T14:22:42+05:30",
-      "topic": "current_affairs",
-      "sha256": "68afa9d16f5b15f33df6324f3bdfe84310f1a781783f6a313168249604285e43"
-    },
-    {
-      "title": "Shaurya Stambh will serve as lasting reminder to future generations of history of Shri Ram Janmabhoomi movement: Amit Shah",
-      "url": "https://newsonair.gov.in/shaurya-stambh-will-serve-as-lasting-reminder-to-future-generations-of-history-of-shri-ram-janmabhoomi-movement-amit-shah/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T14:19:22+05:30",
-      "topic": "current_affairs",
-      "sha256": "b9c1e9173688948fd0d2b7b56cb616dcbcdfc09aa292673abe54827be9869a79"
-    },
-    {
-      "title": "Japan: Keisei Electric Railway commuter train derails in Tokyo, 5 passengers injured",
-      "url": "https://newsonair.gov.in/japan-keisei-electric-railway-commuter-train-derails-in-tokyo-5-passengers-injured/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T14:07:45+05:30",
-      "topic": "current_affairs",
-      "sha256": "38a26bca2e13d079e9578cb7c6cb196ef07711f499abaa8048783bbce5be6ea9"
-    },
-    {
-      "title": "Parliamentary Affairs Minister Kiren Rijiju says, govt agreed to discuss tribal issues in both houses of Parliament on Dec 28",
-      "url": "https://newsonair.gov.in/govt-agrees-to-discuss-issues-related-to-tribals-in-parliament-on-dec-28-kiren-rijiju/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T14:05:21+05:30",
-      "topic": "current_affairs",
-      "sha256": "79ed8da19a90d2de3a70472a9dbc18189da690c933fcba66834b703ee689d7c8"
-    },
-    {
-      "title": "Israeli military says it killed Hamas commander Muhammad Salah Ali Aidi",
-      "url": "https://newsonair.gov.in/israeli-military-says-it-killed-hamas-commander-muhammad-salah-ali-aidi/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T14:03:07+05:30",
-      "topic": "current_affairs",
-      "sha256": "7f41e5116c09f38b3216d6547eeb12d18061ae58f53e01b9a042a2aadab07961"
-    },
-    {
-      "title": "Jharkhand: Cable explosion reported in Seam No. 16 of BCCL’s Munidih, 26 workers injured",
-      "url": "https://newsonair.gov.in/jharkhand-cable-explosion-reported-in-seam-no-16-of-bccls-munidih-26-workers-injured/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T13:56:41+05:30",
-      "topic": "current_affairs",
-      "sha256": "5413c23ddc4fa12ffa42731fd2b6230a9e69da982032c7e4302a7d05984aabe9"
+      "sha256": "b7500146d52f08cd0d5088fbf624971b9632fad82d6c8c22836bceb82648c4ff",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "53a4e1b7ba843928fbebba8f243dbda509f27a0fbfede002aba3799fab4fd773",
+      "publisher_id": 2038537,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-23T21:51:11+05:30"
     },
     {
       "title": "PM Surya Ghar yojana achieves milestone of 75 lakh rooftop solar installations in just 2.5 years: Pralhad Joshi",
@@ -222,103 +21,14 @@
       "published_date": "2026-12-23",
       "published": "2026-12-23T13:47:34+05:30",
       "topic": "current_affairs",
-      "sha256": "0b05df1f7fd1c4632b455978f770e6cdc4237a470e9d9f7634e7c63d7b703b09"
-    },
-    {
-      "title": "Pakistan airstrike kills 12 civilians, injures 20 in Afghanistan’s Paktika province",
-      "url": "https://newsonair.gov.in/afghanistan-12-civilians-killed-and-around-20-others-injured-in-pakistani-airstrike-in-paktika-province/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T13:45:09+05:30",
-      "topic": "current_affairs",
-      "sha256": "20a98e4642eeb813f185f024256e99c4c657f0bd7ff0d0f9606d78e59b88b37d"
-    },
-    {
-      "title": "Several trains affected due to dense fog across northern India",
-      "url": "https://newsonair.gov.in/several-trains-affected-due-to-dense-fog-across-northern-india/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T12:53:19+05:30",
-      "topic": "other",
-      "sha256": "4cb8414e9c32f73e45978a17c77dcd533aee8681f7721c571b8f94a40a067513"
-    },
-    {
-      "title": "Multiple violence incidents reported across Bangladesh",
-      "url": "https://newsonair.gov.in/multiple-violence-incidents-reported-across-bangladesh/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T12:44:19+05:30",
-      "topic": "current_affairs",
-      "sha256": "dfefe2404e6760e56f0247631410574739e5045b419f5d244b0b9ae5f88be9f1"
-    },
-    {
-      "title": "Govt placed special emphasis on modernisation of Railways, its expansion over last decade: Ashwini Vaishnaw",
-      "url": "https://newsonair.gov.in/govt-placed-special-emphasis-on-modernisation-of-railways-its-expansion-over-last-decade-ashwini-vaishnaw/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T12:27:25+05:30",
-      "topic": "current_affairs",
-      "sha256": "b3d4c49490275dac467bf79bb108173a1f2d5ed20ba8eec98fca5f9b22874788"
-    },
-    {
-      "title": "Oscar-winning Hollywood actor and filmmaker Clint Eastwood dies at 96",
-      "url": "https://newsonair.gov.in/oscar-winning-hollywood-actor-and-filmmaker-clint-eastwood-dies-at-96/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T12:08:42+05:30",
-      "topic": "entertainment",
-      "sha256": "3329f9d8971e349b6627bfd2d8ff91b5096211b83a5e5eab8b7857d53ae174d4"
-    },
-    {
-      "title": "US, Brazil agree to resolve dispute over visas for ambassadors",
-      "url": "https://newsonair.gov.in/us-brazil-agree-to-resolve-dispute-over-visas-for-ambassadors/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T11:58:02+05:30",
-      "topic": "current_affairs",
-      "sha256": "ad959384295380ac2a7181d430de44234dfb2204e08401f805ec2b21c676b630"
-    },
-    {
-      "title": "Vice President C P Radhakrishnan extends greetings on occasion of Hethai Happa",
-      "url": "https://newsonair.gov.in/vice-president-c-p-radhakrishnan-extends-greetings-on-occasion-of-hethai-happa/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T10:33:34+05:30",
-      "topic": "current_affairs",
-      "sha256": "e65f748eed28ed55153736c002b52faa95e6ef096662188909911b51980e20db"
-    },
-    {
-      "title": "Jammu and Kashmir bags 10 medals at 8th Khelo India Youth Games 2026",
-      "url": "https://newsonair.gov.in/jammu-and-kashmir-bags-10-medals-at-8th-khelo-india-youth-games-2026/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T10:31:23+05:30",
-      "topic": "sports",
-      "sha256": "d54e4a75634c586ebebfeb65746544a0d119bfafdd55c8c80da7da421d4a31b3"
-    },
-    {
-      "title": "Domestic equity benchmark indices open on weak note",
-      "url": "https://newsonair.gov.in/domestic-equity-benchmark-indices-open-on-weak-note/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T10:29:45+05:30",
-      "topic": "current_affairs",
-      "sha256": "c62ee9e874432f527219abf67f2fe25050b63bd9e94bf3190100c52227159e35"
-    },
-    {
-      "title": "Indo-German Summit 2026 was held in Gurugram",
-      "url": "https://newsonair.gov.in/indo-german-summit-2026-was-held-in-gurugram/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T10:26:38+05:30",
-      "topic": "current_affairs",
-      "sha256": "4fb2e65403dde2932950becac105441518e7bb376d37f087dc3a2f15570d3512"
-    },
-    {
-      "title": "Lok Sabha passes first batch of Supplementary Demands for Grants for 2026-27",
-      "url": "https://newsonair.gov.in/lok-sabha-passes-first-batch-of-supplementary-demands-for-grants-for-2026-27/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T10:19:21+05:30",
-      "topic": "current_affairs",
-      "sha256": "affdd6ef73cba3b4fccea37862950e9eea8155ea91f6a3cf1787f2d762b869b6"
-    },
-    {
-      "title": "Vice President, PM pay tributes to former Prime Minister Chaudhary Charan Singh",
-      "url": "https://newsonair.gov.in/vice-president-pm-pay-tributes-to-former-prime-minister-chaudhary-charan-singh/",
-      "published_date": "2026-12-23",
-      "published": "2026-12-23T10:15:11+05:30",
-      "topic": "current_affairs",
-      "sha256": "7f744446d26050ab962b139ed77dda0540e5e6e1c32c98ea3118d6a84ec89185"
+      "sha256": "c5be1c85ea77eeb329ef60e671a1f7f65ee6c91907d32d20adb0a75f741134c1",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "bc2c3cfa7f21c06489b74d54b055537e4d7a1d7bbbac8978949e99997ca3c66a",
+      "publisher_id": 2037769,
+      "sections": [
+        39
+      ],
+      "modified": "2026-12-23T13:48:17+05:30"
     },
     {
       "title": "Rajasthan: Advanced Traffic Management Systems approved across 2,447 km of NHs in state",
@@ -326,23 +36,59 @@
       "published_date": "2026-12-23",
       "published": "2026-12-23T10:09:06+05:30",
       "topic": "current_affairs",
-      "sha256": "ac98a7bb1ba49b4538adad4d3b0e9fe417e52e0c8f0c05c6f984c9aecf721228"
+      "sha256": "1bec88992349e317639c1ccd4bae190a0ccd83c44e5e938acb533ec0cb98f2f3",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "a66474daac5564b61d2ece7bcd4e193d3974cabc924f2481087d581fa50c4313",
+      "publisher_id": 2037650,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-23T10:20:23+05:30"
     },
     {
-      "title": "SIR 2026 of electoral rolls in Telangana concluded",
-      "url": "https://newsonair.gov.in/sir-2026-of-electoral-rolls-in-telangana-concluded/",
+      "title": "Pakistan airstrike kills 12 civilians, injures 20 in Afghanistan’s Paktika province",
+      "url": "https://newsonair.gov.in/afghanistan-12-civilians-killed-and-around-20-others-injured-in-pakistani-airstrike-in-paktika-province/",
       "published_date": "2026-12-23",
-      "published": "2026-12-23T09:56:28+05:30",
-      "topic": "current_affairs",
-      "sha256": "903885a9927a59f474c25a4a9d68fae801a43cf80658f8d87ecf6c9c83940de7"
+      "published": "2026-12-23T13:45:09+05:30",
+      "topic": "other",
+      "sha256": "68c093d27b26b11e1a850f0436a0e6dbbbe3318f545e4712c4ce75827bb13eb0",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "57afb67f075bfdd39d4862cd43875bc3eaa259b192be0c78305944ee083337c9",
+      "publisher_id": 2037763,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-23T13:46:49+05:30"
     },
     {
-      "title": "West Bengal: 4 workers died, 2 fell ill following suspected toxic gas leak",
-      "url": "https://newsonair.gov.in/west-bengal-4-workers-died-2-fell-ill-following-suspected-toxic-gas-leak/",
+      "title": "Agriculture Minister Shivraj Singh Chouhan calls upon people to resolve to make India world’s food basket",
+      "url": "https://newsonair.gov.in/agriculture-minister-shivraj-singh-chouhan-calls-upon-people-to-resolve-to-make-india-worlds-food-basket/",
       "published_date": "2026-12-23",
-      "published": "2026-12-23T09:52:08+05:30",
+      "published": "2026-12-23T14:35:01+05:30",
+      "topic": "other",
+      "sha256": "10f90b836d7a11f74751b69aa9fde4ee8c8dbe298e4fc7129c5df0f90403b63f",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "a975b8f46d4213d26a89b898ffb36caadefacc602985ab54a4b1e44b2006a927",
+      "publisher_id": 2038072,
+      "sections": [
+        39
+      ],
+      "modified": "2026-12-23T14:35:01+05:30"
+    },
+    {
+      "title": "Bangladesh gets $378m funding from World Bank for health, digital projects",
+      "url": "https://newsonair.gov.in/bangladesh-gets-378m-funding-from-world-bank-for-health-digital-projects/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T18:42:39+05:30",
       "topic": "current_affairs",
-      "sha256": "536cebe4d4923cdbee3bd181b4f1d163802b8b2a858fa9cb0e6a9179acf8702f"
+      "sha256": "e816425187338ac16aa47567c57931eb0392a39c49bb1f96e393d54daaa010be",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "473674415af0986782cefdcb8bc9812e499275812c8a8d5275fec7e4d70460a5",
+      "publisher_id": 2038179,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-23T18:42:39+05:30"
     },
     {
       "title": "BJP National President to inaugurate Bargi Diversion Project in Satna district, Madhya Pradesh",
@@ -350,7 +96,14 @@
       "published_date": "2026-12-23",
       "published": "2026-12-23T09:08:29+05:30",
       "topic": "current_affairs",
-      "sha256": "ac64750245be64777d346eaab7ca0608032796309e656df9c2fc24baa8af3930"
+      "sha256": "a4b133730ee5f24d5326092b3f1e6f1d68e86535acbe3f123cd139e3bfe468f1",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "0eadb1ddf43c1ec5841163b1fada1fd9a5935dcc11cb0e8d2748b0d72c970524",
+      "publisher_id": 2037536,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-23T09:08:29+05:30"
     },
     {
       "title": "Centre summons Meta officials after 5.44 million posts blocked in 6 months",
@@ -358,7 +111,479 @@
       "published_date": "2026-12-23",
       "published": "2026-12-23T08:58:57+05:30",
       "topic": "current_affairs",
-      "sha256": "d6eb28193c55356f6eb16efc27e1a9de376771fd200301d7a20b819a725150f3"
+      "sha256": "b7004d1d59a614242a7325c8abc74c8a53db77a0305d4fc21265f611f0be4cbf",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "bf6928bef2f90e6674f85dd953f7baea9cc857586ae939cc0f39705dbd2caa74",
+      "publisher_id": 2037519,
+      "sections": [
+        39
+      ],
+      "modified": "2026-12-23T09:01:11+05:30"
+    },
+    {
+      "title": "Death toll of Indians in Sharjah road accident rises to 11; Consulate extends assistance",
+      "url": "https://newsonair.gov.in/death-toll-of-indians-in-sharjah-road-accident-rises-to-11-consulate-extends-assistance/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T08:46:34+05:30",
+      "topic": "other",
+      "sha256": "225f26e3c55802769445708b7ecb35664d17034c9f7bf44ea762dc231f78af1a",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "4bb87c531485223b5456e091e2c7eac9d562586b87f969fd5088a31c070e815c",
+      "publisher_id": 2037506,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-23T08:46:34+05:30"
+    },
+    {
+      "title": "Domestic equity benchmark indices open on weak note",
+      "url": "https://newsonair.gov.in/domestic-equity-benchmark-indices-open-on-weak-note/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T10:29:45+05:30",
+      "topic": "current_affairs",
+      "sha256": "a06874bbf0e158ac384bd4b700e2250fefbbc97283e5ddf31e66771dbad606cd",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "779ca24efbecc92160de9b5a021a2868d45716d410424ddce950efe4e586312b",
+      "publisher_id": 2037702,
+      "sections": [
+        39
+      ],
+      "modified": "2026-12-23T10:29:45+05:30"
+    },
+    {
+      "title": "Facilities ranging from cancer treatment to trauma care developed in Varanasi now serving entire Purvanchal region: PM",
+      "url": "https://newsonair.gov.in/facilities-ranging-from-cancer-treatment-to-trauma-care-developed-in-varanasi-now-serving-entire-purvanchal-region-pm/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T08:25:30+05:30",
+      "topic": "other",
+      "sha256": "4ca42a2dc860376e7da4ff106130511bc891a16db2522502fd538c25b1ecd609",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "017096bb0053a5186b0f4153d6a949718b05491e9d2b7a9e3663bff39dfc36bc",
+      "publisher_id": 2037341,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-23T08:35:12+05:30"
+    },
+    {
+      "title": "Govt placed special emphasis on modernisation of Railways, its expansion over last decade: Ashwini Vaishnaw",
+      "url": "https://newsonair.gov.in/govt-placed-special-emphasis-on-modernisation-of-railways-its-expansion-over-last-decade-ashwini-vaishnaw/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T12:27:25+05:30",
+      "topic": "other",
+      "sha256": "f5f673078ae6af8963132027c7247e5d8df38ba32034bd730d7c48478b0e1974",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "0321db7dd8804511b80ae953fedf276deb4b43f4beab5ac7b3b5162ad8cc2e46",
+      "publisher_id": 2037811,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-23T12:33:44+05:30"
+    },
+    {
+      "title": "Gujarat: DRI busts tax refund fraud of 65cr at Mundra Port",
+      "url": "https://newsonair.gov.in/gujarat-dri-busts-tax-refund-fraud-of-65cr-at-mundra-port/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T18:58:45+05:30",
+      "topic": "current_affairs",
+      "sha256": "2136b692bf788216e199b522aff9951553c079be73dcc969644a8ac3adea0af0",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "b2e34261f13d3e41019c045b99b15abefbb34031f6d26ab6703fc4318193ab0a",
+      "publisher_id": 2038364,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-23T18:58:45+05:30"
+    },
+    {
+      "title": "ICAR scientists explore ways to boost agricultural production & rural development in Ladakh",
+      "url": "https://newsonair.gov.in/icar-scientists-explore-ways-to-boost-agricultural-production-rural-development-in-ladakh/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T20:11:19+05:30",
+      "topic": "other",
+      "sha256": "94c5cf918e75e41d78efd8ea09ae7eedbf1f03e7e799fd52b5ca30b31d2ab777",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "1faa834643881a8bf38097d8dc411448d8fb590e9b0cdfed6141ea9b33449bfe",
+      "publisher_id": 2038473,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-23T20:11:19+05:30"
+    },
+    {
+      "title": "India condemns Pak airstrikes on Afghan territory, extends condolences to affected families",
+      "url": "https://newsonair.gov.in/india-condemns-paks-airstrike-on-afghan-territory-extends-condolences-to-affected-families/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T20:23:35+05:30",
+      "topic": "other",
+      "sha256": "5739c48edb668e143f4d0f91c96c7b487627a45d9cfd618e576296bf68467b7f",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "6132165f59d204d8cd570f563590bbb81ca9da972111b2b24526f1735fdd9d1f",
+      "publisher_id": 2038590,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-23T22:10:48+05:30"
+    },
+    {
+      "title": "India improves its ranking by climbing nine places to 31st in Travel and Tourism Development Index 2026",
+      "url": "https://newsonair.gov.in/india-improves-its-ranking-by-climbing-nine-places-to-31st-in-travel-and-tourism-development-index-2026/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T21:53:15+05:30",
+      "topic": "other",
+      "sha256": "6399627c49f04c8c55e71c8e585f3a448e977c260a7da4a34dabbaf1d9ce8993",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "e0a6614ca33a7cb50e174eb59ccba59c7c49d9ba18c67b41f173ce80b63871cb",
+      "publisher_id": 2038737,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-23T21:53:15+05:30"
+    },
+    {
+      "title": "Indo-German Summit 2026 was held in Gurugram",
+      "url": "https://newsonair.gov.in/indo-german-summit-2026-was-held-in-gurugram/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T10:26:38+05:30",
+      "topic": "current_affairs",
+      "sha256": "26e32cda6e7047c314fb0d1c9b34367a90bc1b89417f974882b43a8e2e1f92e9",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "8184f5577a24b94094df17960bf2d0ce48eb8df77796caca5621867fbd5cca88",
+      "publisher_id": 2037675,
+      "sections": [
+        39
+      ],
+      "modified": "2026-12-23T10:26:38+05:30"
+    },
+    {
+      "title": "Israeli military says it killed Hamas commander Muhammad Salah Ali Aidi",
+      "url": "https://newsonair.gov.in/israeli-military-says-it-killed-hamas-commander-muhammad-salah-ali-aidi/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T14:03:07+05:30",
+      "topic": "other",
+      "sha256": "8829a088fd52be1d3009877836e0bfff7015a9b280ee3f7d55e4cf484e6dc72c",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "472f13a74625dfd9a2409171187b77b0a47a6e4b2e49c3c0a21b4c9e9127dff4",
+      "publisher_id": 2038022,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-23T14:03:07+05:30"
+    },
+    {
+      "title": "Jammu and Kashmir bags 10 medals at 8th Khelo India Youth Games 2026",
+      "url": "https://newsonair.gov.in/jammu-and-kashmir-bags-10-medals-at-8th-khelo-india-youth-games-2026/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T10:31:23+05:30",
+      "topic": "sports",
+      "sha256": "81f9d7bdaab3d0e2e23687f6bf57b2e02fbe5bc3eb26a6ea6e7d4408b2087073",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "e47d5cefacc95fe6473d4c4ee717da587c4dd902e588e94f8ff075b51d945177",
+      "publisher_id": 2037705,
+      "sections": [
+        11
+      ],
+      "modified": "2026-12-23T10:31:23+05:30"
+    },
+    {
+      "title": "Japan: Keisei Electric Railway commuter train derails in Tokyo, 5 passengers injured",
+      "url": "https://newsonair.gov.in/japan-keisei-electric-railway-commuter-train-derails-in-tokyo-5-passengers-injured/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T14:07:45+05:30",
+      "topic": "other",
+      "sha256": "102c05eff2152e48d38625365e997bf4257ec7b1b7fe93efbcf2b1c88266cb98",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "56eee3653016839b73076f4bda6b8a8d83816ad72682fd495d5a17cd5f0810fd",
+      "publisher_id": 2038025,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-23T14:07:45+05:30"
+    },
+    {
+      "title": "Jharkhand: Cable explosion reported in Seam No. 16 of BCCL’s Munidih, 26 workers injured",
+      "url": "https://newsonair.gov.in/jharkhand-cable-explosion-reported-in-seam-no-16-of-bccls-munidih-26-workers-injured/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T13:56:41+05:30",
+      "topic": "other",
+      "sha256": "1b58736387c156859e335cbe8b808639162c2596aa3f4db89a0444679bc90f42",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "c72b29c2d8a29af8af0d240c3936653a11f5e313848a9666dc1d62f214f87524",
+      "publisher_id": 2038000,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-23T13:56:41+05:30"
+    },
+    {
+      "title": "Parliament passes bill protecting Delhi slums, unauthorised structures from punitive action",
+      "url": "https://newsonair.gov.in/key-bills-listed-for-consideration-and-passage-today-in-both-houses-of-parliament/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T20:30:13+05:30",
+      "topic": "current_affairs",
+      "sha256": "e1272015708add580f7273e5364a59549704af11ac5b39e72c8320b04cd4d1a2",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "aa1ba7fbab4e2b48d09befc721119168923348c49b5f45891926276f0e446344",
+      "publisher_id": 2037257,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-23T20:43:42+05:30"
+    },
+    {
+      "title": "Ladakh: Administration operates two sorties to airlift stranded people",
+      "url": "https://newsonair.gov.in/ladakh-administration-operates-two-sorties-to-airlift-stranded-people/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T21:30:57+05:30",
+      "topic": "other",
+      "sha256": "1268c17dde47bc35b9310170a73ecdb3637613eb5749ca49f7142b9c121e3aac",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "2db7431c1a2defc263a1477f9856f7843d1753ccb384f1517061e9cdddd2aebc",
+      "publisher_id": 2038070,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-23T22:02:29+05:30"
+    },
+    {
+      "title": "Lok Sabha passes first batch of Supplementary Demands for Grants for 2026-27",
+      "url": "https://newsonair.gov.in/lok-sabha-passes-first-batch-of-supplementary-demands-for-grants-for-2026-27/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T10:19:21+05:30",
+      "topic": "current_affairs",
+      "sha256": "b59f847f7af11937a34b737aa690108dca28be13f5b118bb8d9c822a26fc24d1",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "30e24c1f294a3bfe04a60890165f6cc4352d007c09b01bba47f02b07312e1326",
+      "publisher_id": 2037663,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-23T10:19:21+05:30"
+    },
+    {
+      "title": "Men’s squad for three-match ODI series against Zimbabwe announced; Shreyas Iyer to lead the side",
+      "url": "https://newsonair.gov.in/mens-squad-for-three-match-odi-series-against-zimbabwe-announced-shreyas-iyer-to-lead-the-side/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T19:44:44+05:30",
+      "topic": "sports",
+      "sha256": "b3688b9cac8a2ce9f38e1e78976439fc9ff23ac385802111cc4309d179c13707",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "114eddda85ca080a43bacb7406ac7a2bcdf8e2d8d5404b471e36933259b41009",
+      "publisher_id": 2038336,
+      "sections": [
+        11
+      ],
+      "modified": "2026-12-23T19:53:07+05:30"
+    },
+    {
+      "title": "MP: Bargi Project to benefit around 3.24 lakh farmer families in more than 1000 villages",
+      "url": "https://newsonair.gov.in/mp-bargi-project-to-benefit-around-3-24-lakh-farmer-families-in-more-than-1000-villages/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T17:49:31+05:30",
+      "topic": "current_affairs",
+      "sha256": "216ae683a8336c902ad5b31e35550e70d88f8780909df9924d1b8c61f385a8d3",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "aa7e6fa1fd35e51e7fc782c43255548e28f32f79ed0c121d0e5537be95ea8fa1",
+      "publisher_id": 2038226,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-23T17:49:31+05:30"
+    },
+    {
+      "title": "Multiple violence incidents reported across Bangladesh",
+      "url": "https://newsonair.gov.in/multiple-violence-incidents-reported-across-bangladesh/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T12:44:19+05:30",
+      "topic": "other",
+      "sha256": "01b7bd249b7397e01c6367ed31afede1a04c3aad62c9063dd335656ed510f984",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "5305659e704a1c0d1658b13a0942ed326c529e5831f8d7e6222f8f28b4e47270",
+      "publisher_id": 2037835,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-23T12:45:23+05:30"
+    },
+    {
+      "title": "Naxal-free India enabled remote tribal areas to benefit from development says VP Radhakrishnan",
+      "url": "https://newsonair.gov.in/naxal-free-india-enabled-remote-tribal-areas-to-benefit-from-development-says-vp-radhakrishnan/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T16:36:01+05:30",
+      "topic": "other",
+      "sha256": "10624ba38d6ebe3a6ecb2cd16025dc24c9acd28586c7820865d7e2b4ccaf5bb9",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "64f24d8cb02cc545c18e82ad6da3eb3539d9a5e461ae1fa35e6d609a1f99d219",
+      "publisher_id": 2038178,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-23T16:36:01+05:30"
+    },
+    {
+      "title": "Odisha: 9 construction workers die due to toxic fumes; CM orders inquiry",
+      "url": "https://newsonair.gov.in/odisha-9-construction-workers-die-due-to-toxic-fumes-cm-orders-inquiry/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T20:19:27+05:30",
+      "topic": "other",
+      "sha256": "4057fab64b17175919d3dd815749e008f685bbf874b30c9e83c438135b27c87d",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "5f71798b6eafd028376574f93efe1bf5f720ebbd3633bbf59dcd1a37486276a2",
+      "publisher_id": 2038471,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-23T22:11:09+05:30"
+    },
+    {
+      "title": "Oscar-winning Hollywood actor and filmmaker Clint Eastwood dies at 96",
+      "url": "https://newsonair.gov.in/oscar-winning-hollywood-actor-and-filmmaker-clint-eastwood-dies-at-96/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T12:08:42+05:30",
+      "topic": "entertainment",
+      "sha256": "5755c623a748356f817c649ba298d45ef13cc7cf34cbc0f1df8c1fdb67159101",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "090e78409e010039a8ab8d4d8d7b8854b2fb553a914b0ad91f87f1704645d5e6",
+      "publisher_id": 2037782,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-23T12:08:42+05:30"
+    },
+    {
+      "title": "Parliament approves bill enabling govt to appropriate some funds for additional expenditure",
+      "url": "https://newsonair.gov.in/parliament-approves-bill-enabling-govt-to-appropriate-some-funds-for-additional-expenditure/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T18:28:57+05:30",
+      "topic": "current_affairs",
+      "sha256": "64b4533dda5832673c0d54e6e90f4c6654603d58f931c532041c32dd847384f7",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "218f6842b89f3fe76acb8e64a224dde2837d9723a3775a1e20319aa0bd961624",
+      "publisher_id": 2038252,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-23T18:37:28+05:30"
+    },
+    {
+      "title": "Peru: 23 people died and 120 injured following landslide in San Gabán",
+      "url": "https://newsonair.gov.in/peru-23-people-died-and-120-others-injured-following-landslide-in-san-gaban/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T06:49:31+05:30",
+      "topic": "other",
+      "sha256": "db0bd2e1dff867bea51dba173929c98b1ed338a841445c19e292890a05c48b5b",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "0dfb4a168b3c8a2c69f032f403b75fb55eb08d130628e788bd44422d75269662",
+      "publisher_id": 2037275,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-23T06:54:19+05:30"
+    },
+    {
+      "title": "PM expresses grief over loss of lives due to mishap in Kandhamal district of Odisha",
+      "url": "https://newsonair.gov.in/pm-expresses-grief-over-loss-of-lives-due-to-mishap-in-kandhamal-district-of-odisha/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T14:22:42+05:30",
+      "topic": "other",
+      "sha256": "9d32eb5040ad85aae84b697445a12e7551082563750dd40f087a256d26feba67",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "b1094cff53b62728587c41061672177edc96e93abd9482c9d71b706c6ca825b6",
+      "publisher_id": 2038054,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-23T14:22:42+05:30"
+    },
+    {
+      "title": "PM Modi assures farmers of uninterrupted availability of essential commodities despite Gulf conflicts",
+      "url": "https://newsonair.gov.in/pm-inaugurates-125th-birth-anniversary-celebrations-of-former-prime-minister-chaudhary-charan-singh-in-hapur-up/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T20:35:51+05:30",
+      "topic": "current_affairs",
+      "sha256": "a67a4f4a90347749929854da1116f28109dd69b0dc4e5d3115c21a53d5ee95fa",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "1624b217e0d4f7272015e25025e296031d1c4f5c738bafca518802f0bae47cc3",
+      "publisher_id": 2037282,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-23T20:48:33+05:30"
+    },
+    {
+      "title": "PM Modi describes meeting with Captain Smit Machchhar as memorable interaction with hero",
+      "url": "https://newsonair.gov.in/pm-modi-describes-meeting-with-captain-smit-machchhar-as-memorable-interaction-with-hero/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T20:25:38+05:30",
+      "topic": "current_affairs",
+      "sha256": "4cdcf45dc93299a0a33b13c0cb3f46cd3a8e316fc1482bfb1fcb205a7c2bd772",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "55ba5ab31f1f1bd483be216788a17cd56a2d7d6499246450956903b5f5ee6d6c",
+      "publisher_id": 2038181,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-23T21:52:12+05:30"
+    },
+    {
+      "title": "Prime Minister meets with Secretary-General of Muslim World League in New Delhi",
+      "url": "https://newsonair.gov.in/prime-minister-meets-with-secretary-general-of-muslim-world-league-in-new-delhi/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T14:25:54+05:30",
+      "topic": "current_affairs",
+      "sha256": "210e321ab57fa469659f16037903c241b615afee3dc897d82030dbdba3c80970",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "ea8f20d08f4337e63b6ed4c2bf993e68a2c933daaf92b64264f41847f46ed250",
+      "publisher_id": 2038062,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-23T14:25:54+05:30"
+    },
+    {
+      "title": "Protected areas in Jammu and Kashmir revised through Immigration and Foreigners (Second Amendment) Order, 2026.",
+      "url": "https://newsonair.gov.in/protected-areas-in-jammu-and-kashmir-revised-through-immigration-and-foreigners-second-amendment-order-2026/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T14:28:57+05:30",
+      "topic": "current_affairs",
+      "sha256": "9395740d87933a6648ffe377ca9d203c4afeb02d0764f6b3c84ed18356b24d64",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "09964d7a837d84908da015fb93f443b0dff1c2dfe00eb25ffc877cfce4025af0",
+      "publisher_id": 2038066,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-23T14:28:57+05:30"
+    },
+    {
+      "title": "Gill & Kohli retain top two spots; Rohit Sharma climbs to fourth in ICC Men’s ODI batting rankings",
+      "url": "https://newsonair.gov.in/rohit-sharma-reaches-fourth-spot-in-icc-mens-odi-batting-ranking/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T20:20:36+05:30",
+      "topic": "sports",
+      "sha256": "524be8a2001ca479c8f10caa694c2321108d47813ff37d9020700078f6aeb3db",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "76cfa15ed8a715cecb78c7a8e12e9f92bb5a1177e58a863ad2a3d0ff3f5a2d9b",
+      "publisher_id": 2038272,
+      "sections": [
+        11
+      ],
+      "modified": "2026-12-23T21:08:40+05:30"
+    },
+    {
+      "title": "RS passes Bill to align penal provisions for doping with revised World Anti-Doping Code",
+      "url": "https://newsonair.gov.in/rs-passes-bill-to-align-penal-provisions-for-doping-with-revised-world-anti-doping-code/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T21:37:33+05:30",
+      "topic": "current_affairs",
+      "sha256": "436f3bf76bdfc75bb97051460e4e84581925574990d8f0b2109ac36a2ea83326",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "a8cc2cac4d66a950352d3a35b059f8f01fcee88a5a7a4a016161f0f2e19e13ab",
+      "publisher_id": 2038693,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-23T21:37:33+05:30"
     },
     {
       "title": "SEBI eases additional disclosure norms for Foreign Portfolio Investors",
@@ -366,23 +591,59 @@
       "published_date": "2026-12-23",
       "published": "2026-12-23T08:49:55+05:30",
       "topic": "current_affairs",
-      "sha256": "86d9e42f15c1bb2f15162e4ce405afac047cf63be6e1aba561b38ae372dc3ea1"
+      "sha256": "7357cd6a47b5e5c5a80e872fe5e03bab642264a1b9e3f44ae8cbd9a52d2e3a42",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "b903e177e79c91ac7c98f138859dc9846d7d68f4b14bc48c893760f0a329aed4",
+      "publisher_id": 2037493,
+      "sections": [
+        39
+      ],
+      "modified": "2026-12-23T08:52:26+05:30"
     },
     {
-      "title": "Death toll of Indians in Sharjah road accident rises to 11; Consulate extends assistance",
-      "url": "https://newsonair.gov.in/death-toll-of-indians-in-sharjah-road-accident-rises-to-11-consulate-extends-assistance/",
+      "title": "Several trains affected due to dense fog across northern India",
+      "url": "https://newsonair.gov.in/several-trains-affected-due-to-dense-fog-across-northern-india/",
       "published_date": "2026-12-23",
-      "published": "2026-12-23T08:46:34+05:30",
-      "topic": "current_affairs",
-      "sha256": "05e1c0c627eb74c7f69fcfb78f4f4c423d1c7ecd86c7ea1906dfcb34cc4378f8"
+      "published": "2026-12-23T12:53:19+05:30",
+      "topic": "other",
+      "sha256": "a75e9b29fdd2dedfcf7e3a8b5aeaf8f3e4ee6e2c1d173b400915e9ffa60623b1",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "68813744b7888379f670d8c214c4eeab031143eacbecfa264bb03ea3a1a1f6d7",
+      "publisher_id": 2037858,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-23T13:03:35+05:30"
     },
     {
-      "title": "Facilities ranging from cancer treatment to trauma care developed in Varanasi now serving entire Purvanchal region: PM",
-      "url": "https://newsonair.gov.in/facilities-ranging-from-cancer-treatment-to-trauma-care-developed-in-varanasi-now-serving-entire-purvanchal-region-pm/",
+      "title": "Shaurya Stambh will serve as lasting reminder to future generations of history of Shri Ram Janmabhoomi movement: Amit Shah",
+      "url": "https://newsonair.gov.in/shaurya-stambh-will-serve-as-lasting-reminder-to-future-generations-of-history-of-shri-ram-janmabhoomi-movement-amit-shah/",
       "published_date": "2026-12-23",
-      "published": "2026-12-23T08:25:30+05:30",
+      "published": "2026-12-23T14:19:22+05:30",
+      "topic": "other",
+      "sha256": "ebcfa58f65c90c2924791671cff4cbf5a4787f302958878830aa35bf9df1515b",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "0ab6d03da671730bbb6433ce8439aa19e50d92955619191765d7d92f3ce7d220",
+      "publisher_id": 2038043,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-23T14:19:22+05:30"
+    },
+    {
+      "title": "SIR 2026 of electoral rolls in Telangana concluded",
+      "url": "https://newsonair.gov.in/sir-2026-of-electoral-rolls-in-telangana-concluded/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T09:56:28+05:30",
       "topic": "current_affairs",
-      "sha256": "a5dc7e1085a52e65a309eae4566e60a2cdac066e3f7baf4eec91146d0379a74a"
+      "sha256": "95380e6634298209ed7b4bb16066fd3d5264a6b2a3939265602c136042046c91",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "bbeba7b9b4b84b541cc14a83b07a62e05da7890af2a0c7f73ae4f6eada870a03",
+      "publisher_id": 2037642,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-23T09:56:28+05:30"
     },
     {
       "title": "UN Security Council recommends Guyanese diplomat Catherine Pollard as Interim Secretary-General",
@@ -390,19 +651,133 @@
       "published_date": "2026-12-23",
       "published": "2026-12-23T08:20:12+05:30",
       "topic": "current_affairs",
-      "sha256": "f7f570f8b03e3a5220fa8092dfd454d2ec04ca11ca6d0e42bf21b5ca5821107c"
+      "sha256": "64acce0210089efb5169009b13b4c2b445839b0993ce72e9053022e79d6d8f40",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "492845b8c3e0e2a926d7434f6f7743ecd10e96c9a4aede22bc6f06072233cef7",
+      "publisher_id": 2037278,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-23T08:25:05+05:30"
     },
     {
-      "title": "Peru: 23 people died and 120 injured following landslide in San Gabán",
-      "url": "https://newsonair.gov.in/peru-23-people-died-and-120-others-injured-following-landslide-in-san-gaban/",
+      "title": "US, Brazil agree to resolve dispute over visas for ambassadors",
+      "url": "https://newsonair.gov.in/us-brazil-agree-to-resolve-dispute-over-visas-for-ambassadors/",
       "published_date": "2026-12-23",
-      "published": "2026-12-23T06:49:31+05:30",
+      "published": "2026-12-23T11:58:02+05:30",
+      "topic": "other",
+      "sha256": "41e15dc1956d7d338fd6a188911d23648d1a47a17ce2028852f3e3b31a2d090d",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "a10cfd584c6662834796e9032a07294b6d89c24f5b7adb03d2085229c478fcf4",
+      "publisher_id": 2037778,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-23T11:58:02+05:30"
+    },
+    {
+      "title": "Vice President C P Radhakrishnan extends greetings on occasion of Hethai Happa",
+      "url": "https://newsonair.gov.in/vice-president-c-p-radhakrishnan-extends-greetings-on-occasion-of-hethai-happa/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T10:33:34+05:30",
+      "topic": "other",
+      "sha256": "2ab05158578eabf16d1e38c6326dcc946b5db69ed8ea1175f6383a3a220f806c",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "5b12a659deb16e6dac1b2c58de1de9621eb1a3bb7d9e5149d7bc6d95a28416d1",
+      "publisher_id": 2037722,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-23T10:33:34+05:30"
+    },
+    {
+      "title": "Vice President, PM pay tributes to former Prime Minister Chaudhary Charan Singh",
+      "url": "https://newsonair.gov.in/vice-president-pm-pay-tributes-to-former-prime-minister-chaudhary-charan-singh/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T10:15:11+05:30",
       "topic": "current_affairs",
-      "sha256": "da09956d1682215e02cce18bcc368bf1dc055c8fdc0b3d3cc864672da90200cf"
+      "sha256": "a58451f540ebbaba654ec1a4a9087fba874c8b3d2804ee95e87f3dd6307937d3",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "413026d33553438392f7746bff8b79fa78d7164c877909c4562a3c37100871b0",
+      "publisher_id": 2037653,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-23T10:15:11+05:30"
+    },
+    {
+      "title": "West Bengal: 4 workers died, 2 fell ill following suspected toxic gas leak",
+      "url": "https://newsonair.gov.in/west-bengal-4-workers-died-2-fell-ill-following-suspected-toxic-gas-leak/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T09:52:08+05:30",
+      "topic": "other",
+      "sha256": "453037534424443342bde6b960325744ef40b0410cb521e432ad1154c529e2a2",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "71da1d924479962aeceb2b55d81136452abb15b6240e57cdc7e75bba5e6a7447",
+      "publisher_id": 2037607,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-23T09:52:08+05:30"
+    },
+    {
+      "title": "West Bengal: Rescue and relief operations in full swing at Chinakuri coal mine",
+      "url": "https://newsonair.gov.in/west-bengal-rescue-and-relief-operations-in-full-swing-at-chinakuri-coal-mine/",
+      "published_date": "2026-12-23",
+      "published": "2026-12-23T21:19:49+05:30",
+      "topic": "other",
+      "sha256": "e4fafd74a7ecb98c8679552abba46677b81766c6caf8e7427e404a0d778c42b7",
+      "received": "2027-01-01T22:16:54.004345+05:30",
+      "content_hash": "0d6f3df6f23149e7982357e5176dc4ab60dfba0debd7e32658c606ea81d19952",
+      "publisher_id": 2038675,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-23T21:19:49+05:30"
     }
   ],
-  "corpus": "63e5b9d158176b32b067acccb905d0e055688525311fd8fec2e3ee7a9abf8e6f",
-  "candidates": 347,
+  "feed": {
+    "day": "2026-12-23",
+    "query": "https://newsonair.gov.in/wp-json/wp/v2/posts?after=2026-12-23T00:00:00&before=2026-12-23T23:59:59&per_page=100&categories=11,384,9,10,39,12,388,43,382,33,37,41706&_fields=id,title,date,date_gmt,modified,modified_gmt,link,categories,content",
+    "pages": 1,
+    "available": 1,
+    "received": "2027-01-01T22:16:54.004345+05:30",
+    "digest": "528d4dc0e141cdcf286a87345563e14f23a303b5e2a252a8cdf40b3f04d8a9fa"
+  },
+  "availability": {
+    "current_affairs": 22,
+    "other": 23,
+    "sports": 3,
+    "entertainment": 1
+  },
+  "available_answers": {
+    "current_affairs": 21,
+    "other": 4,
+    "sports": 8
+  },
+  "candidate_rejections": {
+    "sensitive story": 17,
+    "incomplete or unsuitable clause": 184,
+    "dependent reference": 6,
+    "unsuitable token": 216,
+    "ambiguous alternative": 0,
+    "eligible pairs": 33
+  },
+  "search": {
+    "candidate_pairs": 33,
+    "sources": 15,
+    "answers": 30,
+    "accepted_boards": 100,
+    "rejects": {
+      "illegal geometry": 2917074,
+      "clue reveals another entry": 371964,
+      "duplicate grid": 15
+    },
+    "requested": 100
+  },
+  "latency_s": 8.1208,
+  "corpus": "835ad80162c4d8f913fc5e3ea89ebff948690d4dea3af12a3694aaf1c74eb55a",
+  "candidates": 33,
   "boards": 100,
-  "portfolio": "496a59c10fc697602a6e0e8b6325be259f33a8482124191e800221fd80344b53"
+  "portfolio": "e6ea8e9279d44ffaaa92d3d51971470013e5a84b905774b4e43f329ca5923a8a"
 }

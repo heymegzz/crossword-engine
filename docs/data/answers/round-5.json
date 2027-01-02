@@ -2,28 +2,28 @@
   "puzzle_id": "round-5",
   "news_date": "2026-12-24",
   "grid": [
-    "##BANKING",
-    "#####O##Y",
-    "###GOLD#A",
-    "#####K##N",
-    "###TRADE#",
-    "##G##T###",
-    "#PUNJAB##",
-    "##L######",
-    "##FOG####"
+    "DROUPADI#",
+    "#A#####N#",
+    "#J#K###D#",
+    "#I#O#C#I#",
+    "#V#L#ATAL",
+    "###K#N###",
+    "##NAGAR##",
+    "###T#D###",
+    "##SAPAM##"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 3,
-      "answer": "BANKING",
-      "clue": "Industry · … opposed the introduction of the ___ Corporate Governance Reform Bill",
-      "topic": "current_affairs",
+      "col": 1,
+      "answer": "DROUPADI",
+      "clue": "President ___ Murmu has extended greetings to the people on the eve of Christmas",
+      "topic": "other",
       "source": {
-        "title": "Banking Corporate Governance Reform Bill sent to the Parliamentary Standing Committee for further scrutiny",
-        "url": "https://newsonair.gov.in/banking-corporate-governance-reform-bill-sent-to-the-parliamentary-standing-committee-for-further-scrutiny/",
+        "title": "Churches decked in lights to welcome Jesus Christ; President Murmu extends warm wishes",
+        "url": "https://newsonair.gov.in/churches-decked-in-lights-to-welcome-jesus-christ-president-murmu-extends-warm-wishes/",
         "published_date": "2026-12-24"
       }
     },
@@ -31,7 +31,35 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 6,
+      "col": 2,
+      "answer": "RAJIV",
+      "clue": "The national celebration will be attended by Union Minister of Panchayati Raj, ___ Ranjan Singh",
+      "topic": "other",
+      "source": {
+        "title": "National PESA Day to be commemorated in New Delhi, marking 30 years of the Act",
+        "url": "https://newsonair.gov.in/national-pesa-day-to-be-commemorated-in-new-delhi-marking-30-years-of-the-act/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "INDIA",
+      "clue": "Country that extended support to Catherine Pollard as UN caretaker Secretary-General",
+      "topic": "other",
+      "source": {
+        "title": "India extends support to Catherine Pollard as UN caretaker Secretary-General",
+        "url": "https://newsonair.gov.in/india-extends-support-to-catherine-pollard-as-un-caretaker-secretary-general/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
       "answer": "KOLKATA",
       "clue": "City · 32nd ___ International Film Festival concludes at Rabindra Sadan",
       "topic": "entertainment",
@@ -42,58 +70,30 @@
       }
     },
     {
-      "id": "3D",
+      "id": "5D",
       "direction": "down",
-      "row": 1,
-      "col": 9,
-      "answer": "GYAN",
-      "clue": "21,948 Gurmukhi manuscripts reported under ___ Bharatam Mission: Gajendra Singh Shekhawat in RS",
-      "topic": "current_affairs",
+      "row": 4,
+      "col": 6,
+      "answer": "CANADA",
+      "clue": "Country that extended work permits for eligible foreign workers in Quebec by one year",
+      "topic": "other",
       "source": {
-        "title": "21,948 Gurmukhi manuscripts reported under Gyan Bharatam Mission: Gajendra Singh Shekhawat in RS",
-        "url": "https://newsonair.gov.in/21948-gurmukhi-manuscripts-reported-under-gyan-bharatam-mission-gajendra-singh-shekhawat-in-rs/",
+        "title": "Canada extends work permits for eligible foreign workers in Quebec by one year",
+        "url": "https://newsonair.gov.in/canada-extends-work-permits-for-eligible-foreign-workers-in-quebec-by-one-year/",
         "published_date": "2026-12-24"
       }
     },
     {
-      "id": "4A",
-      "direction": "across",
-      "row": 3,
-      "col": 4,
-      "answer": "GOLD",
-      "clue": "Metal · … surpassing its previous best of seven ___ medals achieved in 2024",
-      "topic": "sports",
-      "source": {
-        "title": "India win 19 medals including 10 Gold to top medal’s tally at Asian Youth Archery Championships in Sharjah",
-        "url": "https://newsonair.gov.in/india-win-19-medals-including-10-gold-to-top-medals-tally-at-asian-youth-archery-championships-in-sharjah/",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "5A",
+      "id": "6A",
       "direction": "across",
       "row": 5,
-      "col": 4,
-      "answer": "TRADE",
-      "clue": "Industry · … the country’s recent ___ agreements can expand export markets …",
-      "topic": "current_affairs",
+      "col": 6,
+      "answer": "ATAL",
+      "clue": "Good Governance Day commemorates birth anniversary of former PM ___ Bihari Vajpayee",
+      "topic": "other",
       "source": {
-        "title": "PM Modi says country’s growing integration with global markets is opening new opportunities for domestic manufacturers, exporters and businesses",
-        "url": "https://newsonair.gov.in/pm-modi-says-countrys-growing-integration-with-global-markets-is-opening-new-opportunities-for-domestic-manufacturers-exporters-and-businesses/",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 6,
-      "col": 3,
-      "answer": "GULF",
-      "clue": "Indian vessel Desh Mahima carries out swift rescue operation in ___ of Oman",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Indian vessel Desh Mahima carries out swift rescue operation in Gulf of Oman",
-        "url": "https://newsonair.gov.in/indian-vessel-desh-mahima-rescues-13-crew-members-including-six-indians-after-gulf-of-oman-attack/",
+        "title": "Good Governance Day commemorates birth anniversary of former PM Atal Bihari Vajpayee",
+        "url": "https://newsonair.gov.in/good-governance-day-commemorates-birth-anniversary-of-former-pm-atal-bihari-vajpayee/",
         "published_date": "2026-12-24"
       }
     },
@@ -101,13 +101,13 @@
       "id": "7A",
       "direction": "across",
       "row": 7,
-      "col": 2,
-      "answer": "PUNJAB",
-      "clue": "State · … Jammu and Kashmir, Himachal Pradesh, ___ and Uttarakhand from 25th to 27th",
+      "col": 3,
+      "answer": "NAGAR",
+      "clue": "SAS ___, Mohali and Amritsar are leading with over 6000 manuscripts followed by Moga at 2869",
       "topic": "other",
       "source": {
-        "title": "IMD warns of dense fog conditions over East Uttar Pradesh tomorrow",
-        "url": "https://newsonair.gov.in/imd-warns-of-dense-fog-conditions-over-east-uttar-pradesh-tomorrow/",
+        "title": "21,948 Gurmukhi manuscripts reported under Gyan Bharatam Mission: Gajendra Singh Shekhawat in RS",
+        "url": "https://newsonair.gov.in/21948-gurmukhi-manuscripts-reported-under-gyan-bharatam-mission-gajendra-singh-shekhawat-in-rs/",
         "published_date": "2026-12-24"
       }
     },
@@ -116,12 +116,12 @@
       "direction": "across",
       "row": 9,
       "col": 3,
-      "answer": "FOG",
-      "clue": "Weather · IMD issues orange alert for very dense ___ in Uttar Pradesh",
-      "topic": "other",
+      "answer": "SAPAM",
+      "clue": "Two Manipur MLAs, Sheikh Noorul Hassan and ___ Nishikanta Singh, join BJP",
+      "topic": "current_affairs",
       "source": {
-        "title": "IMD issues orange alert for very dense fog in Uttar Pradesh",
-        "url": "https://newsonair.gov.in/imd-issues-orange-alert-for-very-dense-fog-in-uttar-pradesh/",
+        "title": "Two Manipur MLAs, Sheikh Noorul Hassan and Sapam Nishikanta Singh, join BJP",
+        "url": "https://newsonair.gov.in/two-manipur-mlas-sheikh-noorul-hassan-and-sapam-nishikanta-singh-join-bjp/",
         "published_date": "2026-12-24"
       }
     }
@@ -131,32 +131,32 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "GYAN"
-        },
-        {
-          "word": "4A",
-          "guess": "GOLD"
-        },
-        {
-          "word": "6D",
-          "guess": "GULF"
+          "word": "6A",
+          "guess": "ATAL"
         },
         {
           "word": "8A",
-          "guess": "FOG"
+          "guess": "SAPAM"
         },
         {
-          "word": "2D",
+          "word": "4D",
           "guess": "KOLKATA"
         },
         {
-          "word": "1A",
-          "guess": "BANKING"
+          "word": "5D",
+          "guess": "CANADA"
         },
         {
-          "word": "5A",
-          "guess": "YEARS"
+          "word": "3D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "1A",
+          "guess": "DROUPADI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
         },
         {
           "word": "7A",
@@ -170,32 +170,32 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "GYAN"
-        },
-        {
-          "word": "6D",
-          "guess": "GULF"
+          "word": "6A",
+          "guess": "ATAL"
         },
         {
           "word": "8A",
-          "guess": "FOG"
+          "guess": "SAPAM"
         },
         {
-          "word": "2D",
+          "word": "4D",
           "guess": "KOLKATA"
         },
         {
+          "word": "5D",
+          "guess": "CANADA"
+        },
+        {
+          "word": "3D",
+          "guess": "INDIA"
+        },
+        {
           "word": "1A",
-          "guess": "BANKING"
+          "guess": "DROUPADI"
         },
         {
-          "word": "5A",
-          "guess": "SYAMA"
-        },
-        {
-          "word": "4A",
-          "guess": "GULF"
+          "word": "2D",
+          "guess": ""
         },
         {
           "word": "7A",
@@ -203,42 +203,42 @@
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "GYAN"
-        },
-        {
-          "word": "1A",
-          "guess": "BANKING"
-        },
-        {
-          "word": "6D",
-          "guess": "GULF"
+          "word": "6A",
+          "guess": "ATAL"
         },
         {
           "word": "8A",
-          "guess": "FOG"
+          "guess": "SAPAM"
         },
         {
-          "word": "5A",
-          "guess": "TRADE"
-        },
-        {
-          "word": "2D",
+          "word": "4D",
           "guess": "KOLKATA"
         },
         {
-          "word": "7A",
-          "guess": "YUMNAM"
+          "word": "5D",
+          "guess": "CANADA"
         },
         {
-          "word": "4A",
-          "guess": "WILL"
+          "word": "3D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "1A",
+          "guess": "DROUPADI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
         }
       ],
       "gave_up": false,

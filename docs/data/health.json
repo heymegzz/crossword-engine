@@ -1,5 +1,10 @@
 {
   "status": "ok",
   "count": 8,
-  "kind": "rehearsal"
+  "kind": "rehearsal",
+  "version": 2,
+  "training": "a48ceab2-d53d-4d95-b1aa-5935e37410ec",
+  "experiment": "94d060ab-6766-4e8e-9d08-dbc8562c6bc3",
+  "checkpoint": "4eb85c705f079a49ee3a4a18b43ac699fd5b20d063f5149662bf37d0b6434d8d",
+  "revision": "2f5ea2882000fbfd39cf23430f1f28c75e413e22"
 }

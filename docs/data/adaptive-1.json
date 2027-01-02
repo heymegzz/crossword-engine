@@ -2,88 +2,88 @@
   "id": "adaptive-1",
   "date": "2026-12-07",
   "mask": [
-    "##....###",
-    ".###.####",
-    ".#....###",
-    ".###.####",
-    "......###",
-    ".##.#####",
-    "##.....##",
-    "###.#####",
-    "###......"
+    "#########",
+    "#####....",
+    ".#.#.##.#",
+    ".#....#.#",
+    ".#.#.##.#",
+    ".#....#.#",
+    ".#.#.##.#",
+    ".........",
+    ".########"
   ],
   "entries": [
     {
       "id": "1A",
-      "row": 1,
-      "col": 3,
-      "clue": "PM ___ says, India’s soft power making global impact",
+      "row": 2,
+      "col": 6,
+      "clue": "President Droupadi Murmu to confer Shilp ___ and National Handicrafts Awards 2025 on December 11",
       "direction": "across",
-      "topic": "current_affairs",
+      "topic": "other",
       "size": 4
     },
     {
       "id": "2D",
-      "row": 1,
-      "col": 5,
-      "clue": "City · … the Swasthya Sangam digital system in New ___ on Monday",
+      "row": 2,
+      "col": 8,
+      "clue": "Officer Trainees of Indian ___ Service call on President Droupadi Murmu",
       "direction": "down",
       "topic": "other",
-      "size": 5
+      "size": 7
     },
     {
       "id": "3D",
-      "row": 2,
+      "row": 3,
       "col": 1,
-      "clue": "… HC extends interim relief to actor ___ Khan in ‘Leave India’ notice case",
+      "clue": "Similar demonstrations were held in states including ___, Queretaro and Yucatan",
       "direction": "down",
-      "topic": "entertainment",
-      "size": 5
+      "topic": "current_affairs",
+      "size": 7
     },
     {
-      "id": "4A",
+      "id": "4D",
       "row": 3,
       "col": 3,
-      "clue": "Manipur Assembly ratifies 132nd Constitutional Amendment ___",
-      "direction": "across",
+      "clue": "Union Health Minister JP Nadda launched the Swasthya ___ digital system in New Delhi on Monday",
+      "direction": "down",
+      "topic": "other",
+      "size": 6
+    },
+    {
+      "id": "5D",
+      "row": 3,
+      "col": 5,
+      "clue": "River · The Delhi government has set a target to clean the ___ River by 2029",
+      "direction": "down",
       "topic": "current_affairs",
+      "size": 6
+    },
+    {
+      "id": "6A",
+      "row": 4,
+      "col": 3,
+      "clue": "Asian Games champions ___ Sehrawat and Sujeet Kalkal were among the gold medallists",
+      "direction": "across",
+      "topic": "sports",
       "size": 4
     },
     {
-      "id": "5A",
-      "row": 5,
-      "col": 1,
-      "clue": "Saudi ___ reports drone attack on Riyadh skyscraper, power plant on Farasan island",
-      "direction": "across",
-      "topic": "current_affairs",
-      "size": 6
-    },
-    {
-      "id": "6D",
-      "row": 5,
-      "col": 4,
-      "clue": "State · … Food Technology Entrepreneurship and Management at Vaishali district in ___",
-      "direction": "down",
-      "topic": "other",
-      "size": 5
-    },
-    {
       "id": "7A",
-      "row": 7,
+      "row": 6,
       "col": 3,
-      "clue": "Sport · In the World ___ Championship, Indian Grandmaster D",
+      "clue": "The steam locomotive returned on Sunday, the concluding day of the DHR ___ Winter Festival 2026",
       "direction": "across",
-      "topic": "sports",
-      "size": 5
+      "topic": "other",
+      "size": 4
     },
     {
       "id": "8A",
-      "row": 9,
-      "col": 4,
-      "clue": "Currency · Cash in Sri Lankan ___ and US dollars was also …",
+      "row": 8,
+      "col": 1,
+      "clue": "Wing ___ Khushboo Gupta becomes first woman to command IAF operational flying unit",
       "direction": "across",
-      "topic": "current_affairs",
-      "size": 6
+      "topic": "other",
+      "size": 9
     }
   ]
 }

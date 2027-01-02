@@ -4,113 +4,122 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "KERALA"
+          "word": "8A",
+          "guess": "WATER"
         },
         {
-          "word": "7A",
-          "guess": "MODI"
+          "word": "5A",
+          "guess": "NEPAL"
         },
         {
           "word": "4D",
-          "guess": "TOKYO"
+          "guess": "NAGALAND"
         },
         {
-          "word": "6A",
-          "guess": "KERALAM"
+          "word": "2D",
+          "guess": "TELANGANA"
         },
         {
           "word": "3D",
-          "guess": "SUMMIT"
+          "guess": "KERALAM"
         },
         {
-          "word": "4A",
-          "guess": "TIGER"
+          "word": "1D",
+          "guess": "NATION"
         },
         {
-          "word": "1A",
+          "word": "6A",
           "guess": ""
         },
         {
-          "word": "5D",
+          "word": "7A",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 6
+      "gave_up": true,
+      "words_solved": 5
     },
+    "limit": 3,
     "events": [
       {
         "order": 1,
+        "word": "8A",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0,
+        "full": false
+      },
+      {
+        "order": 2,
+        "word": "5A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0,
+        "full": false
+      },
+      {
+        "order": 3,
+        "word": "4D",
+        "topic": "entertainment",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1,
+        "full": false
+      },
+      {
+        "order": 4,
         "word": "2D",
         "topic": "current_affairs",
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 0
-      },
-      {
-        "order": 2,
-        "word": "7A",
-        "topic": "current_affairs",
-        "correct": true,
-        "empty": false,
-        "streak": 0,
-        "support": 0
-      },
-      {
-        "order": 3,
-        "word": "4D",
-        "topic": "current_affairs",
-        "correct": true,
-        "empty": false,
-        "streak": 0,
-        "support": 1
-      },
-      {
-        "order": 4,
-        "word": "6A",
-        "topic": "sports",
-        "correct": true,
-        "empty": false,
-        "streak": 0,
-        "support": 2
+        "support": 1,
+        "full": false
       },
       {
         "order": 5,
         "word": "3D",
-        "topic": "current_affairs",
+        "topic": "sports",
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 1
+        "support": 1,
+        "full": true
       },
       {
         "order": 6,
-        "word": "4A",
-        "topic": "other",
-        "correct": true,
+        "word": "1D",
+        "topic": "current_affairs",
+        "correct": false,
         "empty": false,
-        "streak": 0,
-        "support": 2
+        "streak": 1,
+        "support": 0,
+        "full": false
       },
       {
         "order": 7,
-        "word": "1A",
+        "word": "6A",
         "topic": "current_affairs",
         "correct": false,
         "empty": true,
-        "streak": 1,
-        "support": 1
+        "streak": 2,
+        "support": 1,
+        "full": false
       },
       {
         "order": 8,
-        "word": "5D",
-        "topic": "other",
+        "word": "7A",
+        "topic": "current_affairs",
         "correct": false,
         "empty": true,
-        "streak": 2,
-        "support": 3
+        "streak": 3,
+        "support": 3,
+        "full": false
       }
     ]
   },
@@ -119,113 +128,122 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "KERALA"
+          "word": "8A",
+          "guess": "WATER"
         },
         {
-          "word": "7A",
-          "guess": "MODI"
+          "word": "5A",
+          "guess": "NEPAL"
         },
         {
           "word": "4D",
-          "guess": "TOKYO"
+          "guess": "NAGALAND"
         },
         {
-          "word": "6A",
-          "guess": "KERALAM"
+          "word": "2D",
+          "guess": "TELANGANA"
         },
         {
           "word": "3D",
-          "guess": "SUMMIT"
+          "guess": "KERALAM"
         },
         {
-          "word": "4A",
-          "guess": "TIGER"
+          "word": "1D",
+          "guess": "NATION"
         },
         {
-          "word": "1A",
+          "word": "6A",
           "guess": ""
         },
         {
-          "word": "5D",
+          "word": "7A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
     },
+    "limit": 4,
     "events": [
       {
         "order": 1,
+        "word": "8A",
+        "topic": "other",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0,
+        "full": false
+      },
+      {
+        "order": 2,
+        "word": "5A",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 0,
+        "full": false
+      },
+      {
+        "order": 3,
+        "word": "4D",
+        "topic": "entertainment",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 1,
+        "full": true
+      },
+      {
+        "order": 4,
         "word": "2D",
         "topic": "current_affairs",
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 0
-      },
-      {
-        "order": 2,
-        "word": "7A",
-        "topic": "current_affairs",
-        "correct": true,
-        "empty": false,
-        "streak": 0,
-        "support": 0
-      },
-      {
-        "order": 3,
-        "word": "4D",
-        "topic": "current_affairs",
-        "correct": true,
-        "empty": false,
-        "streak": 0,
-        "support": 1
-      },
-      {
-        "order": 4,
-        "word": "6A",
-        "topic": "sports",
-        "correct": true,
-        "empty": false,
-        "streak": 0,
-        "support": 2
+        "support": 1,
+        "full": false
       },
       {
         "order": 5,
         "word": "3D",
-        "topic": "current_affairs",
+        "topic": "sports",
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 1
+        "support": 1,
+        "full": false
       },
       {
         "order": 6,
-        "word": "4A",
-        "topic": "other",
-        "correct": true,
+        "word": "1D",
+        "topic": "current_affairs",
+        "correct": false,
         "empty": false,
-        "streak": 0,
-        "support": 2
+        "streak": 1,
+        "support": 0,
+        "full": false
       },
       {
         "order": 7,
-        "word": "1A",
+        "word": "6A",
         "topic": "current_affairs",
         "correct": false,
         "empty": true,
-        "streak": 1,
-        "support": 1
+        "streak": 2,
+        "support": 1,
+        "full": false
       },
       {
         "order": 8,
-        "word": "5D",
-        "topic": "other",
+        "word": "7A",
+        "topic": "current_affairs",
         "correct": false,
         "empty": true,
-        "streak": 2,
-        "support": 3
+        "streak": 3,
+        "support": 3,
+        "full": false
       }
     ]
   },
@@ -234,59 +252,62 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "KERALA"
+          "word": "8A",
+          "guess": "WATER"
         },
         {
-          "word": "1A",
-          "guess": "LANKA"
+          "word": "5A",
+          "guess": "NEPAL"
         },
         {
           "word": "7A",
-          "guess": "MODI"
+          "guess": "LAHKMEN"
         },
         {
           "word": "4D",
-          "guess": "TOKYO"
+          "guess": "NAGALAND"
         },
         {
           "word": "6A",
-          "guess": "KERALAM"
+          "guess": "GOA"
+        },
+        {
+          "word": "2D",
+          "guess": "TELANGANA"
         },
         {
           "word": "3D",
-          "guess": "SUMMIT"
+          "guess": "KERALAM"
         },
         {
-          "word": "4A",
-          "guess": "TOWER"
-        },
-        {
-          "word": "5D",
-          "guess": "KIRTI"
+          "word": "1D",
+          "guess": "PRAGUE"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 8
     },
+    "limit": 6,
     "events": [
       {
         "order": 1,
-        "word": "2D",
-        "topic": "current_affairs",
+        "word": "8A",
+        "topic": "other",
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 0
+        "support": 0,
+        "full": false
       },
       {
         "order": 2,
-        "word": "1A",
+        "word": "5A",
         "topic": "current_affairs",
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 1
+        "support": 0,
+        "full": true
       },
       {
         "order": 3,
@@ -295,52 +316,58 @@
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 0
+        "support": 0,
+        "full": true
       },
       {
         "order": 4,
         "word": "4D",
-        "topic": "current_affairs",
+        "topic": "entertainment",
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 1
+        "support": 2,
+        "full": false
       },
       {
         "order": 5,
         "word": "6A",
-        "topic": "sports",
-        "correct": true,
-        "empty": false,
-        "streak": 0,
-        "support": 2
-      },
-      {
-        "order": 6,
-        "word": "3D",
         "topic": "current_affairs",
         "correct": true,
         "empty": false,
         "streak": 0,
-        "support": 1
+        "support": 0,
+        "full": true
+      },
+      {
+        "order": 6,
+        "word": "2D",
+        "topic": "current_affairs",
+        "correct": true,
+        "empty": false,
+        "streak": 0,
+        "support": 3,
+        "full": true
       },
       {
         "order": 7,
-        "word": "4A",
-        "topic": "other",
-        "correct": false,
+        "word": "3D",
+        "topic": "sports",
+        "correct": true,
         "empty": false,
-        "streak": 1,
-        "support": 2
+        "streak": 0,
+        "support": 2,
+        "full": false
       },
       {
         "order": 8,
-        "word": "5D",
-        "topic": "other",
-        "correct": false,
+        "word": "1D",
+        "topic": "current_affairs",
+        "correct": true,
         "empty": false,
-        "streak": 2,
-        "support": 2
+        "streak": 0,
+        "support": 1,
+        "full": true
       }
     ]
   }

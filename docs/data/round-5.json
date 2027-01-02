@@ -2,88 +2,88 @@
   "id": "round-5",
   "date": "2026-12-24",
   "mask": [
-    "##.......",
-    "#####.##.",
-    "###....#.",
-    "#####.##.",
-    "###.....#",
-    "##.##.###",
-    "#......##",
-    "##.######",
-    "##...####"
+    "........#",
+    "#.#####.#",
+    "#.#.###.#",
+    "#.#.#.#.#",
+    "#.#.#....",
+    "###.#.###",
+    "##.....##",
+    "###.#.###",
+    "##.....##"
   ],
   "entries": [
     {
       "id": "1A",
       "row": 1,
-      "col": 3,
-      "clue": "Industry · … opposed the introduction of the ___ Corporate Governance Reform Bill",
+      "col": 1,
+      "clue": "President ___ Murmu has extended greetings to the people on the eve of Christmas",
       "direction": "across",
-      "topic": "current_affairs",
-      "size": 7
+      "topic": "other",
+      "size": 8
     },
     {
       "id": "2D",
       "row": 1,
-      "col": 6,
+      "col": 2,
+      "clue": "The national celebration will be attended by Union Minister of Panchayati Raj, ___ Ranjan Singh",
+      "direction": "down",
+      "topic": "other",
+      "size": 5
+    },
+    {
+      "id": "3D",
+      "row": 1,
+      "col": 8,
+      "clue": "Country that extended support to Catherine Pollard as UN caretaker Secretary-General",
+      "direction": "down",
+      "topic": "other",
+      "size": 5
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 4,
       "clue": "City · 32nd ___ International Film Festival concludes at Rabindra Sadan",
       "direction": "down",
       "topic": "entertainment",
       "size": 7
     },
     {
-      "id": "3D",
-      "row": 1,
-      "col": 9,
-      "clue": "21,948 Gurmukhi manuscripts reported under ___ Bharatam Mission: Gajendra Singh Shekhawat in RS",
+      "id": "5D",
+      "row": 4,
+      "col": 6,
+      "clue": "Country that extended work permits for eligible foreign workers in Quebec by one year",
       "direction": "down",
-      "topic": "current_affairs",
-      "size": 4
+      "topic": "other",
+      "size": 6
     },
     {
-      "id": "4A",
-      "row": 3,
-      "col": 4,
-      "clue": "Metal · … surpassing its previous best of seven ___ medals achieved in 2024",
-      "direction": "across",
-      "topic": "sports",
-      "size": 4
-    },
-    {
-      "id": "5A",
+      "id": "6A",
       "row": 5,
-      "col": 4,
-      "clue": "Industry · … the country’s recent ___ agreements can expand export markets …",
+      "col": 6,
+      "clue": "Good Governance Day commemorates birth anniversary of former PM ___ Bihari Vajpayee",
       "direction": "across",
-      "topic": "current_affairs",
-      "size": 5
-    },
-    {
-      "id": "6D",
-      "row": 6,
-      "col": 3,
-      "clue": "Indian vessel Desh Mahima carries out swift rescue operation in ___ of Oman",
-      "direction": "down",
-      "topic": "current_affairs",
+      "topic": "other",
       "size": 4
     },
     {
       "id": "7A",
       "row": 7,
-      "col": 2,
-      "clue": "State · … Jammu and Kashmir, Himachal Pradesh, ___ and Uttarakhand from 25th to 27th",
+      "col": 3,
+      "clue": "SAS ___, Mohali and Amritsar are leading with over 6000 manuscripts followed by Moga at 2869",
       "direction": "across",
       "topic": "other",
-      "size": 6
+      "size": 5
     },
     {
       "id": "8A",
       "row": 9,
       "col": 3,
-      "clue": "Weather · IMD issues orange alert for very dense ___ in Uttar Pradesh",
+      "clue": "Two Manipur MLAs, Sheikh Noorul Hassan and ___ Nishikanta Singh, join BJP",
       "direction": "across",
-      "topic": "other",
-      "size": 3
+      "topic": "current_affairs",
+      "size": 5
     }
   ]
 }

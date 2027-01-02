@@ -1,0 +1,26 @@
+{
+  "frozen": "4eb85c705f079a49ee3a4a18b43ac699fd5b20d063f5149662bf37d0b6434d8d",
+  "results": [
+    {
+      "date": "2026-12-07",
+      "initial": 17,
+      "fourth": 68,
+      "fifth": 68,
+      "portfolio": "7b1471f51ea17e7d051cfbf054c96658dd47e9f0975bcea6ae2c24b301b8ace7"
+    },
+    {
+      "date": "2026-12-09",
+      "initial": 90,
+      "fourth": 41,
+      "fifth": 41,
+      "portfolio": "1272d93a26d7fe886034ba478f54f7e2d5c6d1016bc0450a2a8e98b8891b0a2a"
+    },
+    {
+      "date": "2026-12-26",
+      "initial": 5,
+      "fourth": 5,
+      "fifth": 5,
+      "portfolio": "14cc842a76a5e02e07225b30626774462e26c5d35ab4243e05ff2c9968cab9db"
+    }
+  ]
+}

@@ -2,8 +2,10 @@
 
 import json
 import shutil
+from hashlib import sha256
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from uuid import uuid4
 from zipfile import ZIP_DEFLATED, ZipFile
 
 from .experiment import (
@@ -12,10 +14,12 @@ from .experiment import (
     TRAIN,
     audit,
     dates,
+    dump,
     evaluate,
     official,
     restore,
     signature,
+    verify_run,
 )
 from .publish import REPO, SITE, load, publish
 from .report import SITE as URL
@@ -25,7 +29,7 @@ from .report import finding, report
 def check_release(training: Path, folder: Path, submit: str) -> tuple[dict, list]:
     parent, state = restore(training)
     log = load(training / "improvement-log.json")
-    run = load(folder / "run.json")
+    run = verify_run(training, folder, dates(submit), "final")
     if (
         run.get("kind") != "final"
         or run.get("dates") != dates(submit)
@@ -64,13 +68,22 @@ def check_release(training: Path, folder: Path, submit: str) -> tuple[dict, list
 
 
 def pack(out: Path, log: list, run: dict, folder: Path, name: str) -> Path:
+    if len(log) != 5 or len(run["results"]) != 3:
+        raise ValueError("Incomplete evaluation")
+    prefix = {"final": "final", "rehearsal": "adaptive"}[run["kind"]]
     out.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=out) as temp:
         stage = Path(temp) / "submission"
         stage.mkdir()
         files = []
         for i in range(1, 4):
-            src = folder / f"final-{i}.json"
+            src = folder / f"{prefix}-{i}.json"
+            actual = load(src)
+            if (
+                actual["plays"] != run["results"][i - 1]["adaptive"]["plays"]
+                or actual["news_date"] != run["dates"][i - 1]
+            ):
+                raise ValueError("Incorrect puzzle for evaluation")
             target = stage / src.name
             shutil.copyfile(src, target)
             if target.read_bytes() != src.read_bytes():
@@ -97,19 +110,18 @@ def pack(out: Path, log: list, run: dict, folder: Path, name: str) -> Path:
                 or any(z.read(f.name) != f.read_bytes() for f in stage.iterdir())
             ):
                 raise ValueError("Submission archive mismatch")
-        for file in (archive, pdf, pdf.with_suffix(".md")):
-            file.replace(out / file.name)
         target_dir = out / "submission"
         if target_dir.exists():
-            if {f.name for f in target_dir.iterdir()} != {
-                f.name for f in stage.iterdir()
-            }:
-                raise ValueError("Existing submission directory has extra files")
-            for f in stage.iterdir():
-                f.replace(target_dir / f.name)
-        else:
-            stage.replace(target_dir)
-    if official([target_dir / f"final-{i}.json" for i in (1, 2, 3)]) != transcript:
+            raise FileExistsError(
+                "Existing release. Keep it sealed or choose a fresh staging directory."
+            )
+        for file in (archive, pdf, pdf.with_suffix(".md")):
+            if (out / file.name).exists():
+                raise FileExistsError(f"Existing artifact {file.name}")
+        stage.rename(target_dir)
+        for file in (archive, pdf, pdf.with_suffix(".md")):
+            file.rename(out / file.name)
+    if official([target_dir / f"{prefix}-{i}.json" for i in (1, 2, 3)]) != transcript:
         raise ValueError("Validation mismatch after copying")
     print(transcript)
     return out / "submission.zip"
@@ -125,7 +137,7 @@ def draft(out: Path, user: dict, run: dict) -> None:
     result = (
         finding(run)
         if formal
-        else "The creator changed its grid choice in four of the five training rounds as it learned from guesses."
+        else "Historical rehearsal only. Regenerate after evaluation."
     )
     first = user["recipient"].split("@")[0].capitalize()
     body = f"""{status}To: {user["recipient"]}
@@ -148,6 +160,100 @@ Best,
     )
 
 
+def recover_partial(target: Path, days: list[str]) -> None:
+    if not target.exists():
+        return
+    receipt = target / "run.json"
+    if receipt.exists():
+        previous = load(receipt)
+        if previous["dates"] != days or previous["kind"] != "final":
+            raise ValueError("Incompatible calendar or run kind")
+        if any(k in previous for k in ["results", "checksum", "summary"]):
+            return
+    elif any(target.iterdir()):
+        raise ValueError("Unrecognised existing folder")
+    target.rename(target.with_name("interrupted-" + uuid4().hex))
+
+
+def inventory(folder: Path) -> dict[str, str]:
+    return {
+        str(p.relative_to(folder)): sha256(p.read_bytes()).hexdigest()
+        for p in folder.rglob("*")
+        if p.is_file() and p != folder / "seal.json"
+    }
+
+
+def sealed_bundle(out: Path, log: list, run: dict, folder: Path, user: dict) -> Path:
+    out.mkdir(exist_ok=True, parents=True)
+    destination = out / (
+        "Submission-" + run["dates"][-1]
+        if run["kind"] == "final"
+        else "Practice-" + run["id"]
+    )
+    if destination.exists():
+        seal = load(destination / "seal.json")
+        if seal != {
+            "experiment": run["checksum"],
+            "files": inventory(destination),
+            "profile": signature(user),
+        }:
+            raise ValueError("Existing package changed or belongs to another run")
+        return destination
+    with TemporaryDirectory(dir=out) as scratch:
+        stage = Path(scratch) / "release"
+        pack(stage, log, run, folder, user["name"])
+        draft(stage, user, run)
+        dump(
+            stage / "seal.json",
+            {
+                "experiment": run["checksum"],
+                "files": inventory(stage),
+                "profile": signature(user),
+            },
+        )
+        stage.rename(destination)
+    return destination
+
+
+def bind_sources(
+    inputs: list[Path], ledger: list[dict], verified: dict, manifests: Path
+) -> None:
+    days = verified["dates"]
+    if len(set(days)) != 3 or {load(p)["news_date"] for p in inputs} != set(days):
+        raise ValueError("Source coverage mismatch")
+    if (
+        len(inputs) != 3
+        or len(ledger) != 24
+        or not all(
+            row["verified"]
+            and row["relationship_verified"]
+            and not row["later_day_edit"]
+            for row in ledger
+        )
+    ):
+        raise ValueError("Missing or invalid publisher evidence")
+    for f in inputs:
+        p = load(f)
+        for w in p["words"]:
+            manifest = verified["results"][days.index(p["news_date"])]["adaptive"]
+            claim = manifest["evidence"][w["id"]]
+            record = load(manifests / f"manifest-{days.index(p['news_date']) + 1}.json")
+            facts = next(x for x in record["sources"] if x["url"] == claim["url"])
+            if not any(
+                r["puzzle"] == p["puzzle_id"]
+                and r["word"] == w["id"]
+                and r["url"] == w["source"]["url"]
+                and r["published"][:10] == p["news_date"]
+                and r["published"] == claim["published"]
+                and r["modified"] == claim["modified"]
+                and r["content_hash"] == facts["content_hash"]
+                and r["source_id"] == claim["source_id"]
+                and claim["span_hash"] in r["matched_spans"]
+                for r in ledger
+            ):
+                raise ValueError("Source record missing from second audit")
+
+
 def finalize(
     submit: str,
     training: Path = RUNS / "training",
@@ -156,27 +262,23 @@ def finalize(
     profile: Path = Path("private/candidate.json"),
 ) -> None:
     days = dates(submit)
-    restore(training)
+    parent, _ = restore(training)
+    if training == RUNS / "training":
+        public = load(site / "data" / "training.json")
+        if (
+            public["checksum"] != parent["checksum"]
+            or public["frozen"] != parent["frozen"]
+        ):
+            raise ValueError("Frozen training differs from the published experiment")
     if not CHECKER.is_file():
         raise ValueError("Missing original checker")
     user = load(profile)
     out = Path(user["outputs"])
     audit(training)
-    if (
-        target.exists()
-        and (target / "run.json").is_file()
-        and "results" not in load(target / "run.json")
-    ):
-        interrupted = load(target / "run.json")
-        if interrupted["dates"] != days or interrupted["kind"] != "final":
-            raise ValueError("Unexpected partial experiment")
-        target.rename(target.with_name("interrupted-" + interrupted["id"]))
+    recover_partial(target, days)
     if not target.exists():
         evaluate(training, target, submit)
-    elif "results" not in load(target / "run.json"):
-        raise ValueError(
-            "Interrupted run. Preserve diagnostics before retrying with the same dates and cached inputs."
-        )
+    verified = verify_run(training, target, days, "final")
     from scripts.verify_sources import audit_sources
 
     sources = target / "source-audit.json"
@@ -184,29 +286,37 @@ def finalize(
     if (
         not sources.is_file()
         or len(load(sources)) != 24
-        or not all(r["verified"] for r in load(sources))
+        or not all(
+            r["verified"] and r["relationship_verified"] and not r["later_day_edit"]
+            for r in load(sources)
+        )
     ):
         audit_sources(inputs, sources)
-    ledger = load(sources)
-    for f in inputs:
-        p = load(f)
-        for w in p["words"]:
-            if not any(
-                r["puzzle"] == p["puzzle_id"]
-                and r["word"] == w["id"]
-                and r["url"] == w["source"]["url"]
-                and r["published"][:10] == p["news_date"]
-                for r in ledger
-            ):
-                raise ValueError("Source record missing from second audit")
+    bind_sources(inputs, load(sources), verified, target)
     run, log = check_release(training, target, submit)
     audit(target)
-    archive = pack(out, log, run, target, user["name"])
-    draft(out, user, run)
-    publish(training, target, site)
-    shutil.copyfile(sources, site / "data" / "final-sources.json")
-    shutil.copyfile(archive, site / "submission.zip")
-    (site / "data" / "final-check.txt").write_text((target / "checker.txt").read_text())
-    if load(site / "data/index.json")["puzzles"][0]["date"] != days[-1]:
-        raise ValueError("Site is out of sync")
-    print(f"Verified {archive}. Review the PDF and deploy the updated docs directory.")
+    out = sealed_bundle(out, log, run, target, user)
+    archive = out / "submission.zip"
+    # The personalized report, improvement log and email stay in the private package.
+    with TemporaryDirectory(dir=site.parent) as preview:
+        draft_site = Path(preview)
+        publish(training, target, draft_site)
+        api = draft_site / "data"
+        shutil.copyfile(sources, api / "final-sources.json")
+        (api / "final-check.txt").write_text((target / "checker.txt").read_text())
+        with ZipFile(draft_site / "submission.zip", "w", compression=ZIP_DEFLATED) as z:
+            for p in inputs:
+                z.write(p, p.name)
+        if load(api / "index.json")["puzzles"][0]["date"] != days[-1]:
+            raise ValueError("Inconsistent edition")
+        for item in draft_site.rglob("*"):
+            if item.is_file():
+                dest = site / item.relative_to(draft_site)
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                item.replace(dest)
+    for path in [site / "data", site / "data/answers", site / "data/players"]:
+        for i in (1, 2, 3):
+            (path / f"adaptive-{i}.json").unlink(missing_ok=True)
+    print(
+        f"Verified {archive}. Inspect the PDF and publish the generated docs directory."
+    )

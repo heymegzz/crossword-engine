@@ -1,404 +1,50 @@
 {
   "sources": [
     {
-      "title": "Indian Ambassador Meets Nepal’s Law and Justice Minister",
-      "url": "https://newsonair.gov.in/indian-ambassador-meets-nepals-law-and-justice-minister/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T22:06:59+05:30",
-      "topic": "current_affairs",
-      "sha256": "5739f3396245a64acec0a9d7be1033395d0f2927dce880490e553431c1c6b70c"
-    },
-    {
-      "title": "Nagaland Governor inaugurates traditional weaving showcase ‘Looms of Nagaland’ in Kohima",
-      "url": "https://newsonair.gov.in/nagaland-governor-inaugurates-traditional-weaving-showcase-looms-of-nagaland-in-kohima/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T22:04:06+05:30",
-      "topic": "current_affairs",
-      "sha256": "c59062e888a423f342d9d10d9a851659c70b72c42bf18754d1924d0975d0065d"
-    },
-    {
-      "title": "Union Minister Hardeep Singh Puri, Canadian minister co-chair first meeting of renewed India-Canada Energy Dialogue",
-      "url": "https://newsonair.gov.in/union-minister-hardeep-singh-puri-canadian-minister-co-chair-first-meeting-of-renewed-india-canada-energy-dialogue/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T22:01:18+05:30",
-      "topic": "current_affairs",
-      "sha256": "89b04d8d559cdb86470892ba466b14c38b7bf675c43eb1142a3cddcc4057244f"
-    },
-    {
-      "title": "Bombay HC extends interim relief to actor Imran Khan in ‘Leave India’ notice case",
-      "url": "https://newsonair.gov.in/bombay-hc-extends-interim-relief-to-actor-imran-khan-in-leave-india-notice-case/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T21:55:31+05:30",
-      "topic": "entertainment",
-      "sha256": "9c9134fe2383ff278a0cd702b077d1af3da55bd0accb75a528f19845d265feb1"
-    },
-    {
-      "title": "FTAs with 38 countries to provide Indian exporters access to $60 trillion markets: Piyush Goyal",
-      "url": "https://newsonair.gov.in/ftas-with-38-countries-to-provide-indian-exporters-access-to-60-trillion-markets-piyush-goyal/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T21:26:09+05:30",
-      "topic": "current_affairs",
-      "sha256": "74280670247ca1d64490d1e97b89cd3ce9f3bbb56fbfcf4e040baa2809bdd314"
-    },
-    {
-      "title": "State Assemblies of Bihar, Assam, Manipur, MP, Andhra ratify legislation related to Women’s Reservation and Delimitation",
-      "url": "https://newsonair.gov.in/state-assemblies-of-bihar-assam-manipur-mp-andhra-ratify-legislation-related-to-womens-reservation-and-delimitation/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T21:21:06+05:30",
-      "topic": "current_affairs",
-      "sha256": "5ba76138177b7385560d6bce3920a2ac653a8730b9e8c725422b7d34f43a6996"
-    },
-    {
-      "title": "PM Modi says, India’s soft power making global impact",
-      "url": "https://newsonair.gov.in/pm-modi-says-indias-soft-power-influence-growing-worldwide-at-india-biennale26/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T20:53:55+05:30",
-      "topic": "current_affairs",
-      "sha256": "00ef5801e1637618f52a9d01feb3880fc02ee43ff506809d1bcb82130a2ecf1b"
-    },
-    {
-      "title": "Wing Commander Khushboo Gupta becomes first woman to command IAF operational flying unit",
-      "url": "https://newsonair.gov.in/wing-commander-khushboo-gupta-becomes-first-woman-to-command-iaf-operational-flying-unit/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T20:53:17+05:30",
-      "topic": "current_affairs",
-      "sha256": "cfea51d6cfd0bc31bb5d0f3c818e406cd2148746158045018f60ae1b54db9cbc"
-    },
-    {
-      "title": "Supreme Court seeks Centre, EC response on plea challenging appointment of election commissioners",
-      "url": "https://newsonair.gov.in/supreme-court-seeks-centre-ec-response-on-plea-challenging-appointment-of-election-commissioners/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T20:52:06+05:30",
-      "topic": "current_affairs",
-      "sha256": "64884db40e8b60fe1a7f521adc0833d87c8cbd2184c5753e944d00b11542f505"
-    },
-    {
-      "title": "India rejects Pakistan’s remarks on minorities, calls them unwarranted and motivated",
-      "url": "https://newsonair.gov.in/mea-rejects-pakistans-remarks-on-minorities-in-india-cites-its-own-record-of-persecution-of-minorities/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T20:50:21+05:30",
-      "topic": "current_affairs",
-      "sha256": "02d83267fc9b624046f8ce2296a68cba682e68e743b3b264f1b93b37e5d8da52"
-    },
-    {
-      "title": "S&P Global Ratings upgrades India’s Economic growth projection to 7.2% for next FY",
-      "url": "https://newsonair.gov.in/sp-global-ratings-raises-indias-fy28-growth-forecast-to-7-2-from-7/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T20:48:48+05:30",
-      "topic": "current_affairs",
-      "sha256": "6e3dd67c285865fb91224b57baad698b26833765205f872be651d6d972855378"
-    },
-    {
-      "title": "Arunachal Pradesh Governor, CM greet people on Armed Forces Flag Day",
-      "url": "https://newsonair.gov.in/arunachal-pradesh-governor-cm-greet-people-on-armed-forces-flag-day/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T20:48:48+05:30",
-      "topic": "current_affairs",
-      "sha256": "c4a12ea5aa63057872c6082c933c20db071f116ab6b2d644b941c47b84f4f7cb"
-    },
-    {
-      "title": "UK to provide Ukraine with long-range cruise missiles next month",
-      "url": "https://newsonair.gov.in/uk-to-provide-ukraine-with-long-range-cruise-missiles-next-month/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T20:44:00+05:30",
-      "topic": "current_affairs",
-      "sha256": "36fb2be14961dced3fafe7c45160dce02f107490eed909b2cee2892c7e1efe41"
-    },
-    {
-      "title": "Manipur Assembly ratifies Constitution (132nd Amendment) Bill, 2026, by voice vote",
-      "url": "https://newsonair.gov.in/manipur-assembly-ratifies-constitution-132nd-amendment-bill-2026-by-voice-vote/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T19:31:37+05:30",
-      "topic": "current_affairs",
-      "sha256": "6d889365075027a30fd2dac81ae45a2a3d2fa6e2a79545fb2ccd3d8ac16ff2b9"
-    },
-    {
-      "title": "Indian rowers win 5 silver, 2 bronze medals on concluding day of Asian Championship",
-      "url": "https://newsonair.gov.in/india-clinch-five-silver-and-two-bronze-medals-on-final-day-of-asian-rowing-championship/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T19:28:03+05:30",
-      "topic": "sports",
-      "sha256": "86dfe4456bc06aff9f58af3f81a5c3a2d7d993446176e9d08d55e3679283e646"
-    },
-    {
-      "title": "HM Amit Shah receives Armed Forces Flag Day miniature flag, appeals for contributions to welfare fund",
-      "url": "https://newsonair.gov.in/hm-amit-shah-receives-armed-forces-flag-day-miniature-flag-appeals-for-contributions-to-welfare-fund/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T19:21:29+05:30",
-      "topic": "current_affairs",
-      "sha256": "7697549115d98cc920f03cf5aeb85d02d54c688cac8fa4f39b67d987eed267bc"
-    },
-    {
-      "title": "Food Processing Ministry receives over 99 acres for National Institute in Bihar’s Vaishali district",
-      "url": "https://newsonair.gov.in/food-processing-ministry-receives-over-99-acres-for-national-institute-in-bihars-vaishali-district/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T19:15:47+05:30",
-      "topic": "other",
-      "sha256": "701f8db7518a0811ce5f74ef2b73163df081c176b59aed9b830d1852717b9bda"
-    },
-    {
-      "title": "Union Minister Mansukh Mandaviya highlights rise in social security coverage to 101 crore people",
-      "url": "https://newsonair.gov.in/union-minister-mansukh-mandaviya-highlights-rise-in-social-security-coverage-to-101-crore-people/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T19:06:23+05:30",
-      "topic": "current_affairs",
-      "sha256": "05db5d0531b9aab8ba32f88a2f52f4e0c43e9639e0f54430a66e85b67c6c8185"
-    },
-    {
-      "title": "Vice President releases book compiling BJP MP Jagdambika Pal’s parliamentary speeches",
-      "url": "https://newsonair.gov.in/vice-president-releases-book-compiling-bjp-mp-jagdambika-pals-parliamentary-speeches/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T19:00:07+05:30",
-      "topic": "current_affairs",
-      "sha256": "62b9898b645d4b1dec94e3dfaa4c51a14405157f33a34aa9ba8eb86082c4f780"
-    },
-    {
-      "title": "Darjeeling Himalayan Railway reintroduces steam locomotive Kiren after 30 years",
-      "url": "https://newsonair.gov.in/darjeeling-himalayan-railway-reintroduces-steam-locomotive-kiren-after-30-years/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T18:55:25+05:30",
-      "topic": "current_affairs",
-      "sha256": "5002f4491406bb6a66e986d296fe0a724412f2615a7d5934f3427ed20393b8b9"
-    },
-    {
-      "title": "Union Minister Jayant Singh chairs Skill India Manthan to develop national platform for skill development funding",
-      "url": "https://newsonair.gov.in/union-minister-jayant-singh-chairs-skill-india-manthan-to-develop-national-platform-for-skill-development-funding/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T18:51:13+05:30",
-      "topic": "current_affairs",
-      "sha256": "32a8464355ddd6fa46b7e30f62ab99c9b77bb2a4aa8efad51b6442db179e754d"
-    },
-    {
-      "title": "Health Minister JP Nadda reviews Nipah situation in Telangana, directs priority assistance to state",
-      "url": "https://newsonair.gov.in/health-minister-jp-nadda-reviews-nipah-situation-in-telangana-directs-priority-assistance-to-state/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T18:47:06+05:30",
-      "topic": "other",
-      "sha256": "fa89d45e7a0592681894648181dbad48af995c8c6ce149a38d83c2351ac826f9"
-    },
-    {
-      "title": "Law Minister Arjun Ram Meghwal launches Litigation Management Portal to streamline government litigation",
-      "url": "https://newsonair.gov.in/law-minister-arjun-ram-meghwal-launches-litigation-management-portal-to-streamline-government-litigation/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T18:42:29+05:30",
-      "topic": "current_affairs",
-      "sha256": "b1b69043626f1a511ff2cdd8ca05eecd94d85d16922061b21424d64d9760ded2"
-    },
-    {
-      "title": "Health Minister JP Nadda launches Swasthya Sangam digital system to strengthen allied healthcare sector",
-      "url": "https://newsonair.gov.in/health-minister-jp-nadda-launches-swasthya-sangam-digital-system-to-strengthen-allied-healthcare-sector/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T18:31:07+05:30",
-      "topic": "other",
-      "sha256": "194bc3352c4f1094a6e298af474477c401b7e6c20ecd6380800c3c8b398ebf6a"
-    },
-    {
-      "title": "Union Minister Bhupender Yadav discusses biodiversity conservation with Kyrgyz Republic representative",
-      "url": "https://newsonair.gov.in/union-minister-bhupender-yadav-discusses-biodiversity-conservation-with-kyrgyz-republic-representative/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T18:27:25+05:30",
-      "topic": "current_affairs",
-      "sha256": "22ebc84270f0a74f15a863de43aee6012aa4cbfa67ca217793797151abcbe880"
-    },
-    {
-      "title": "Nigeria declared Ebola-free after 42 days without new infections",
-      "url": "https://newsonair.gov.in/nigeria-declared-ebola-free-after-42-days-without-new-infections/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T18:15:25+05:30",
-      "topic": "current_affairs",
-      "sha256": "f346a81e1651265a508587d6a1219c51c343fad28d37d073fe74971f6972e8a2"
-    },
-    {
-      "title": "Madhya Pradesh Assembly passes resolution supporting 132nd Constitution Amendment Bill, 2026",
-      "url": "https://newsonair.gov.in/madhya-pradesh-assembly-passes-resolution-supporting-132nd-constitution-amendment-bill-2026/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T18:12:02+05:30",
-      "topic": "current_affairs",
-      "sha256": "7bfb32cb692beff47f16b7986a3cc409dd9b2a1e66920bf86c84255c71d481ca"
-    },
-    {
-      "title": "Vice-President Radhakrishnan lauds Armed Forces personnel on Flag Day, donates month’s salary to welfare fund",
-      "url": "https://newsonair.gov.in/vice-president-radhakrishnan-lauds-armed-forces-personnel-on-flag-day-donates-months-salary-to-welfare-fund/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T17:51:28+05:30",
-      "topic": "current_affairs",
-      "sha256": "2fe2d039bbb95449799cbe926cc0de791939075ef51dddbeed9b8a139a3a0785"
-    },
-    {
-      "title": "Tripura Assembly to hold special session on December 11 to discuss proposed Delimitation Bill",
-      "url": "https://newsonair.gov.in/tripura-assembly-to-hold-special-session-on-december-11-to-discuss-proposed-delimitation-bill/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T17:46:42+05:30",
-      "topic": "current_affairs",
-      "sha256": "9e4089c454acb3069b638d44e2aa4d5fdc240b2a7f4501ec31361fd3d2ca48fe"
-    },
-    {
-      "title": "President Murmu advises officer trainees to uphold empathy, fairness and innovation in public service",
-      "url": "https://newsonair.gov.in/president-murmu-advises-officer-trainees-to-uphold-empathy-fairness-and-innovation-in-public-service/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T17:43:36+05:30",
-      "topic": "current_affairs",
-      "sha256": "cbc632bf900a42e32b944a810c930d32644f4edce84dda17cdfad0574b4d653b"
-    },
-    {
-      "title": "National conference on insolvency resolution to be held in New Delhi tomorrow to deliberate on IBC reforms",
-      "url": "https://newsonair.gov.in/national-conference-on-insolvency-resolution-to-be-held-in-new-delhi-tomorrow-to-deliberate-on-ibc-reforms/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T17:39:14+05:30",
-      "topic": "current_affairs",
-      "sha256": "a1e472b39f6579b32dd17a91e078dd30b80490a797f345b5cffcf51f7513ae26"
-    },
-    {
-      "title": "I&B Minister Ashwini Vaishnaw says proposed delimitation will ensure fair increase in representation of southern states",
-      "url": "https://newsonair.gov.in/ib-minister-ashwini-vaishnaw-says-proposed-delimitation-will-ensure-fair-increase-in-representation-of-southern-states/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T17:30:55+05:30",
-      "topic": "current_affairs",
-      "sha256": "190ac2d1a9f6a44caacdf402619a854d62a0a953a702a5c0e305b521052694b7"
-    },
-    {
-      "title": "Law Minister Arjun Ram Meghwal reviews progress of e-Courts Phase III project to strengthen digital justice delivery",
-      "url": "https://newsonair.gov.in/law-minister-arjun-ram-meghwal-reviews-progress-of-e-courts-phase-iii-project-to-strengthen-digital-justice-delivery/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T17:24:05+05:30",
-      "topic": "current_affairs",
-      "sha256": "473fdf0ec5eacd23393764bb2c2ea2a74149ef4b7fa61aedcea1604b08e9e601"
-    },
-    {
       "title": "11th Vibrant Gujarat Summit to focus on job creation through new-age technologies: Gujarat Deputy CM Harsh Sanghavi",
       "url": "https://newsonair.gov.in/11th-vibrant-gujarat-summit-to-focus-on-job-creation-through-new-age-technologies-gujarat-deputy-cm-harsh-sanghavi/",
       "published_date": "2026-12-07",
       "published": "2026-12-07T17:21:18+05:30",
       "topic": "current_affairs",
-      "sha256": "853d7624c47dbe1630dbc88f0a6586bcc8c7f13a8eec764ce87a4bd644e140f2"
+      "sha256": "664106f97389be37a80d5bb5afd516f2b8e0ad68f38156b7644fcf2e8bffcdf4",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "99189e0d4dcb391b4a7f9b7c029a2844369ac39f1cf5d481153192faabd4ea73",
+      "publisher_id": 2010080,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T17:21:18+05:30"
     },
     {
-      "title": "Indian Ambassador Meets Nepal’s Chief Secretary; Discusses Follow-up to PM Shah’s India Visit",
-      "url": "https://newsonair.gov.in/indian-ambassador-meets-nepals-chief-secretary-discusses-follow-up-to-pm-shahs-india-visit/",
+      "title": "27th Hornbill Festival continues to showcase Nagaland’s rich cultural heritage and traditional performances",
+      "url": "https://newsonair.gov.in/27th-hornbill-festival-continues-to-showcase-nagalands-rich-cultural-heritage-and-traditional-performances/",
       "published_date": "2026-12-07",
-      "published": "2026-12-07T16:27:20+05:30",
-      "topic": "current_affairs",
-      "sha256": "47d8419c8816925af3aca3057ac861a766eb462ad4d3fdc4e3de6d52069e23ba"
+      "published": "2026-12-07T08:28:08+05:30",
+      "topic": "entertainment",
+      "sha256": "b774009a2fc49fe082b8937c0987259a19d3ed98403af36f63548499b1a13887",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "f831a5c2e4e9997699c7472feb30bd8aab9b5177338cff4e5028b265a3c64627",
+      "publisher_id": 2009273,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T08:28:08+05:30"
     },
     {
       "title": "Allahabad HC stays orders quashing PCS 2024, PCS 2025 and APO 2025 results",
       "url": "https://newsonair.gov.in/allahabad-hc-stays-orders-quashing-pcs-2024-pcs-2025-and-apo-2025-results/",
       "published_date": "2026-12-07",
       "published": "2026-12-07T16:22:19+05:30",
-      "topic": "current_affairs",
-      "sha256": "f2fd4d7afc6a6a861873352a58b2e8a12b3fc6c7905fe53f3cb390ee7b9dd55f"
-    },
-    {
-      "title": "India emerging as frontrunner in technology and deep-tech innovation: Union Minister Jitendra Singh",
-      "url": "https://newsonair.gov.in/india-emerging-as-frontrunner-in-technology-and-deep-tech-innovation-union-minister-jitendra-singh/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T16:01:47+05:30",
-      "topic": "current_affairs",
-      "sha256": "61cf36c1dac5200f48db8b20cbe470413344a5edd3c1e9ffc48fa6a9f091b0d5"
-    },
-    {
-      "title": "WOAH mission reviews India’s aquatic animal disease surveillance and antimicrobial resistance monitoring capabilities",
-      "url": "https://newsonair.gov.in/woah-mission-reviews-indias-aquatic-animal-disease-surveillance-and-antimicrobial-resistance-monitoring-capabilities/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T15:51:41+05:30",
       "topic": "other",
-      "sha256": "d5e8ee973dbe5a8ebe75547a0c737362dee445163c6cc3eecdf894ff11454379"
-    },
-    {
-      "title": "Lok Sabha Speaker Om Birla urges IRS trainee officers to focus on taxpayer trust and nation-building",
-      "url": "https://newsonair.gov.in/lok-sabha-speaker-om-birla-urges-irs-trainee-officers-to-focus-on-taxpayer-trust-and-nation-building/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T15:45:19+05:30",
-      "topic": "current_affairs",
-      "sha256": "3d5e169c58b05a2a93df1442d768a76f4f7cfbb101be156729c2e620614202f0"
-    },
-    {
-      "title": "Tushar Kanti Bhattacharjee sworn in as Agartala Municipal Corporation Mayor",
-      "url": "https://newsonair.gov.in/tushar-kanti-bhattacharjee-sworn-in-as-agartala-municipal-corporation-mayor/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T15:36:29+05:30",
-      "topic": "current_affairs",
-      "sha256": "e1b9ed15af1faa3cf291ccbe984b817683cee96b9e9d6afe719dd41cc4c89a08"
-    },
-    {
-      "title": "Defence Minister Rajnath Singh, Telangana CM Revanth Reddy lay foundation stone for Gandhi Sarovar project",
-      "url": "https://newsonair.gov.in/defence-minister-rajnath-singh-telangana-cm-revanth-reddy-lay-foundation-stone-for-gandhi-sarovar-project/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T15:13:20+05:30",
-      "topic": "current_affairs",
-      "sha256": "26f998f66679079fc763e13f0fb6a55d81b052064db1401d91899896d34b9103"
-    },
-    {
-      "title": "Manipur Assembly ratifies 132nd Constitutional Amendment Bill",
-      "url": "https://newsonair.gov.in/manipur-assembly-ratifies-132nd-constitutional-amendment-bill/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T14:35:05+05:30",
-      "topic": "current_affairs",
-      "sha256": "f185c374e11cee41ff3bc9e6057c7569626c7100c7f5bedfa3e835d0efd05587"
-    },
-    {
-      "title": "Calcutta HC directs Kolkata Municipal Corporation to complete demolition of illegal buildings within 14 days",
-      "url": "https://newsonair.gov.in/calcutta-hc-directs-kolkata-municipal-corporation-to-complete-demolition-of-illegal-buildings-within-14-days/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T14:29:17+05:30",
-      "topic": "current_affairs",
-      "sha256": "8aad44356ed4c5db16cdb11c560b4ffeb3d66b9876d150288761dadb21443c49"
-    },
-    {
-      "title": "SC seeks response of Centre on PIL seeking uniform framework for verifying professional credentials of journalists",
-      "url": "https://newsonair.gov.in/sc-seeks-response-of-centre-on-pil-seeking-uniform-framework-for-verifying-professional-credentials-of-journalists/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T14:24:35+05:30",
-      "topic": "current_affairs",
-      "sha256": "e1bdae7362ea1723402915508a3c4246292cac1012036f70a4a5325e445098eb"
-    },
-    {
-      "title": "Committee constituted for reviewing UGC 2026 regulations: Centre tells SC",
-      "url": "https://newsonair.gov.in/committee-constituted-for-reviewing-ugc-2026-regulations-centre-tells-sc/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T14:20:16+05:30",
-      "topic": "current_affairs",
-      "sha256": "a04f3821ad2d2f16a6602a513f6fa477628e11e36a0728fa5443239aecf998ee"
-    },
-    {
-      "title": "Officer Trainees of Indian Revenue Service call on President Droupadi Murmu",
-      "url": "https://newsonair.gov.in/officer-trainees-of-indian-revenue-service-call-on-president-droupadi-murmu/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T14:10:36+05:30",
-      "topic": "current_affairs",
-      "sha256": "cbf3eab6a49dfda1d7cd884dc2b606c056290ee0f418b3c81457a910c76e8251"
-    },
-    {
-      "title": "PM Modi to inaugurate India Biennale 2026 to showcase contemporary art, architecture, and cultural exchange in New Delhi today",
-      "url": "https://newsonair.gov.in/pm-modi-to-inaugurate-india-biennale-2026-at-purana-qila-in-new-delhi-today/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T14:00:46+05:30",
-      "topic": "current_affairs",
-      "sha256": "7c60b20441ad9e43ea0302c2fae73f47594a0d323aeddeb49ed9ea9e0c6e1bae"
-    },
-    {
-      "title": "Assam Legislative Assembly passes 132nd Constitutional Amendment Bill",
-      "url": "https://newsonair.gov.in/winter-session-of-assam-legislative-assembly-to-begin-today/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T13:57:23+05:30",
-      "topic": "current_affairs",
-      "sha256": "34b6205623e5b185a89d4d357dc08612ef21595adc611221ed42bab56c2fafe9"
-    },
-    {
-      "title": "Sri Lanka arrests 39 Chinese nationals in major cybercrime crackdown in Colombo",
-      "url": "https://newsonair.gov.in/sri-lanka-arrests-39-chinese-nationals-in-major-cybercrime-crackdown-in-colombo/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T13:52:20+05:30",
-      "topic": "current_affairs",
-      "sha256": "97944c471a28eef60365b54b2d5a3e34ae4b2be59465a825e9ce718f9e6d572d"
-    },
-    {
-      "title": "Defence Minister Rajnath Singh hails courage, valour & supreme sacrifices of Defence Forces on Armed Forces Flag Day",
-      "url": "https://newsonair.gov.in/defence-minister-rajnath-singh-pays-tribute-to-armed-forces-personnel-on-armed-forces-flag-day/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T13:50:02+05:30",
-      "topic": "current_affairs",
-      "sha256": "6d2dc4123f5edfdb7921e9353a439b705f8b147b7f2a2252b93e29e87471d27c"
+      "sha256": "4a600d89165c0e95bd17db33117cd73fbd7d060775d9e4173a87692852d0e0bb",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "d110911de58eae5fedd260d8ffd8c6264a5e0ce038bfcecb31949209a5156ac3",
+      "publisher_id": 2010034,
+      "sections": [
+        37,
+        41706
+      ],
+      "modified": "2026-12-07T17:16:03+05:30"
     },
     {
       "title": "Andhra Pradesh Legislative Assembly takes up resolutions supporting Women’s Reservation Bill",
@@ -406,23 +52,29 @@
       "published_date": "2026-12-07",
       "published": "2026-12-07T13:41:56+05:30",
       "topic": "current_affairs",
-      "sha256": "98467e1a44df54a9b78e42ab1f8d73e555d3709f0f19c478493d25bfb0ac2e4d"
+      "sha256": "70654be8d323037fe7673f9ca84c2de10ffc7ae7b47e88157f7162d11a1e0df8",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "12e6ed1a4cd37f999a03324e8389e56890d0a2aa7107917d4dc81c51da8b0039",
+      "publisher_id": 2009713,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T13:41:56+05:30"
     },
     {
-      "title": "IMD forecasts dense to very dense fog conditions over Punjab, Delhi, Haryana and parts of North-Eastern",
-      "url": "https://newsonair.gov.in/imd-forecasts-dense-to-very-dense-fog-conditions-over-punjab-till-tomorrow-dense-fog-expected-in-several-states-today/",
+      "title": "Arunachal Pradesh Governor, CM greet people on Armed Forces Flag Day",
+      "url": "https://newsonair.gov.in/arunachal-pradesh-governor-cm-greet-people-on-armed-forces-flag-day/",
       "published_date": "2026-12-07",
-      "published": "2026-12-07T13:35:21+05:30",
-      "topic": "other",
-      "sha256": "7fa38f6d316508f79bf83c3ff75ab03cf6818597d3eb1a641f1545de4b6cd069"
-    },
-    {
-      "title": "West Bengal creates 4.75 crore Ayushman Cards in six months, ranks second in India",
-      "url": "https://newsonair.gov.in/west-bengal-creates-4-75-crore-ayushman-cards-in-six-months-ranks-second-in-india/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T13:34:05+05:30",
+      "published": "2026-12-07T20:48:48+05:30",
       "topic": "current_affairs",
-      "sha256": "99640795f14ef70f471de2f1cbd60dd9c8e727b3d84cfcfd1c50e72e06e6e8f4"
+      "sha256": "a4533bb7ced67f53878d5a4bebfe453369a5789e5c22e1dab667a7f50144b87c",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "3b204db08541b87bd9a6e1bea9edb5cb9945dda783db96e1abc32a904c145294",
+      "publisher_id": 2010733,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T20:48:48+05:30"
     },
     {
       "title": "BJP claims Congress and Samajwadi Party together in the INDIA bloc solely for power",
@@ -430,135 +82,44 @@
       "published_date": "2026-12-07",
       "published": "2026-12-07T13:30:33+05:30",
       "topic": "current_affairs",
-      "sha256": "c0c14b9554a77d0184388e8ee7a2b2429357b6b0bcf23494311fc9a770f42a69"
+      "sha256": "183f1544b3de709ddbf3b7445b00c8ddd7e9237c8bf7b271bed202b1768494e7",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "a006548c6b86be417d6d7b261afd62c491455cf3b825fb4dca845770077f38f7",
+      "publisher_id": 2009697,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T13:30:33+05:30"
     },
     {
-      "title": "Thai PM faces no-confidence vote in Parliament as opposition accuses him of corruption",
-      "url": "https://newsonair.gov.in/thai-pm-faces-no-confidence-vote-in-parliament-as-opposition-accuses-him-of-corruption/",
+      "title": "Bombay HC extends interim relief to actor Imran Khan in ‘Leave India’ notice case",
+      "url": "https://newsonair.gov.in/bombay-hc-extends-interim-relief-to-actor-imran-khan-in-leave-india-notice-case/",
       "published_date": "2026-12-07",
-      "published": "2026-12-07T13:21:14+05:30",
-      "topic": "current_affairs",
-      "sha256": "bdd240fa33c77930136ccd0db8527b7b32a6669ff6b4163ca974a9f95500c751"
+      "published": "2026-12-07T21:55:31+05:30",
+      "topic": "entertainment",
+      "sha256": "8ea74f272bc28c932308944c051d573642d1959ce6b864796fafe44e4e8d5997",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "a89d8ebb73e1c6bd8c23be902dbd5dde68544967c0c3a8e94b4b589042aa1801",
+      "publisher_id": 2010813,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T21:55:31+05:30"
     },
     {
-      "title": "President Droupadi Murmu to confer Shilp Guru and National Handicrafts Awards 2025 on December 11",
-      "url": "https://newsonair.gov.in/president-droupadi-murmu-to-confer-shilp-guru-and-national-handicrafts-awards-2025-on-december-11/",
+      "title": "Calcutta HC directs Kolkata Municipal Corporation to complete demolition of illegal buildings within 14 days",
+      "url": "https://newsonair.gov.in/calcutta-hc-directs-kolkata-municipal-corporation-to-complete-demolition-of-illegal-buildings-within-14-days/",
       "published_date": "2026-12-07",
-      "published": "2026-12-07T13:05:24+05:30",
-      "topic": "current_affairs",
-      "sha256": "63bff6c3afe3a1c3509e9a1cd5180c1f93ea8a9fdfe3e4b2a0e913d7ccb42b36"
-    },
-    {
-      "title": "Delhi Cabinet Minister Parvesh Sahib Singh reviews ongoing efforts towards Yamuna River cleaning & rejuvenation",
-      "url": "https://newsonair.gov.in/delhi-cabinet-minister-parvesh-sahib-singh-reviews-ongoing-efforts-towards-yamuna-river-cleaning-rejuvenation/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T13:00:07+05:30",
-      "topic": "current_affairs",
-      "sha256": "467acbd316dadae1d9ece1c376aed23e62f6113f0022c661682f686f14081a92"
-    },
-    {
-      "title": "World Chess Championship: Match ends in a draw, Uzbekistan’s Javokhir Sindarov leads D Gukesh 6-4 in Game 10",
-      "url": "https://newsonair.gov.in/world-chess-championship-match-ends-in-a-draw-uzbekistans-javokhir-sindarov-leads-d-gukesh-6-4-in-game-10/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T12:22:14+05:30",
-      "topic": "sports",
-      "sha256": "f9cb75ba2c18c235caccb731c7a7b17e5b3724b0223387a15aa3560597d44254"
-    },
-    {
-      "title": "Telangana: Health Department issues health advisory against Nipah virus",
-      "url": "https://newsonair.gov.in/telangana-health-department-issues-health-advisory-against-nipah-virus/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T12:13:55+05:30",
+      "published": "2026-12-07T14:29:17+05:30",
       "topic": "other",
-      "sha256": "dd7714aa5eda7833eae777277c72419766d479ccd0c5ae1b74f693320a468ebc"
-    },
-    {
-      "title": "North Korea launches public fundraising drive to raise money for construction of warships",
-      "url": "https://newsonair.gov.in/north-korea-launches-public-fundraising-drive-to-raise-money-for-construction-of-warships/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T12:10:06+05:30",
-      "topic": "current_affairs",
-      "sha256": "37f22f056b5b7976fc1fb213945c4dfd962df2fa7d96e9a8dbf4e10b9fed970c"
-    },
-    {
-      "title": "Union Minister Kiren Rijiju visits Mount Nebo in Jordan ahead of High-Level Conference on Humanity in War",
-      "url": "https://newsonair.gov.in/union-minister-kiren-rijiju-visits-mount-nebo-in-jordan/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T12:02:05+05:30",
-      "topic": "current_affairs",
-      "sha256": "14b7d556c3c94b6dcf1380c2a5d81b4260b874aa9892adf0eafac1a482d04740"
-    },
-    {
-      "title": "Nigeria: 80 killed in attacks on villages in central Plateau state",
-      "url": "https://newsonair.gov.in/nigeria-80-killed-in-attacks-on-villages-in-central-plateau-state/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T11:52:18+05:30",
-      "topic": "current_affairs",
-      "sha256": "2192badcc094fc93e3af6ff23b60916b08d1e9938438518967ab267db9f24dc0"
-    },
-    {
-      "title": "Indian Navy will commission indigenously designed & constructed DSC A21 in Mumbai on Dec 8",
-      "url": "https://newsonair.gov.in/indian-navy-will-commission-indigenously-designed-constructed-dsc-a21-in-mumbai-on-dec-8/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T11:44:42+05:30",
-      "topic": "current_affairs",
-      "sha256": "942d6eb28b8d73aa24a0855dd252cac690b5dbc042e19d1482dd274816524e43"
-    },
-    {
-      "title": "Thousands protest in Mexico, other cities over election rules accused of favouring ruling party",
-      "url": "https://newsonair.gov.in/thousands-protest-in-mexico-other-cities-over-election-rules-accused-of-favouring-ruling-party/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T11:37:49+05:30",
-      "topic": "current_affairs",
-      "sha256": "51b63bc861ac1926a05d2fc52ea2f175af05909b09dc813ea719795826aeaf6f"
-    },
-    {
-      "title": "India-Bangladesh Friendship: 55th Maitri Diwas Celebrated in Dhaka",
-      "url": "https://newsonair.gov.in/india-bangladesh-friendship-55th-maitri-diwas-celebrated-in-dhaka/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T11:15:41+05:30",
-      "topic": "current_affairs",
-      "sha256": "113b49d620b73e8469044f59bf5b61dcc2b10abd1518dbdc01cb5b617bd4ff87"
-    },
-    {
-      "title": "Saudi Arabia reports drone attack on Riyadh skyscraper, power plant on Farasan island",
-      "url": "https://newsonair.gov.in/saudi-arabia-reports-drone-attack-on-riyadh-skyscraper-power-plant-on-farasan-island/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T11:12:25+05:30",
-      "topic": "current_affairs",
-      "sha256": "14ca3962b35814912e7b92b036d64ec9834d6e58f6dae121f53046d3bf45c141"
-    },
-    {
-      "title": "Iran allows women to get motorcycle licenses after years of restrictions",
-      "url": "https://newsonair.gov.in/iran-allows-women-to-get-motorcycle-licenses-after-years-of-restrictions/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T10:48:10+05:30",
-      "topic": "current_affairs",
-      "sha256": "c316f7d27f52c9d5f892ad389a9b0e1a094a591f3249b49f68f7f3b746b17d1a"
-    },
-    {
-      "title": "Two killed in strike on suspected drug-smuggling boat in the Caribbean Sea: US military",
-      "url": "https://newsonair.gov.in/two-killed-in-strike-on-suspected-drug-smuggling-boat-in-the-caribbean-sea-us-military/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T10:28:49+05:30",
-      "topic": "current_affairs",
-      "sha256": "a81c26a9ef43471c331f9399f64351f84b981c56acd2bb83c439234f49233b9c"
-    },
-    {
-      "title": "EF-3 tornado leaves 36 injured in US’ Arkansas, governor declares state of emergency",
-      "url": "https://newsonair.gov.in/ef-3-tornado-leaves-36-injured-in-us-arkansas-governor-declares-state-of-emergency/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T10:14:29+05:30",
-      "topic": "current_affairs",
-      "sha256": "10d815812a1dc7ecc65c534ed41d01d58dfc2faef1b935993888f2c2831fb752"
-    },
-    {
-      "title": "Rajouri district shines at UT-Level Cultural and Challenge Track PPT Round (Stage-IV) held under VBYLD-2027",
-      "url": "https://newsonair.gov.in/rajouri-district-shines-at-ut-level-cultural-and-challenge-track-ppt-round-stage-iv-held-under-vbyld-2027/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T09:56:44+05:30",
-      "topic": "current_affairs",
-      "sha256": "4418dc251e783c0ec09950a1a25da18a68eb2aa0dee3a9df0f98dbbd1127ae82"
+      "sha256": "050018566d8e69e52672f9d4654313ed864272bb64dd6a8f91ab3e8797288e89",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "a330e311c6e356bed6912d58155e82cae98b963f19d42919e3228ba19d1e0a84",
+      "publisher_id": 2009866,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T14:29:17+05:30"
     },
     {
       "title": "Canadian company suspends operations in Balochistan after attack",
@@ -566,23 +127,14 @@
       "published_date": "2026-12-07",
       "published": "2026-12-07T09:41:23+05:30",
       "topic": "current_affairs",
-      "sha256": "8d87114fbd5bf8231ccb8bcbb3a13e217b7359c7f8b06efb4b2756aee2c5bc32"
-    },
-    {
-      "title": "Union Minister Manohar Lal stresses the need for making cleanliness civic habit",
-      "url": "https://newsonair.gov.in/union-minister-manohar-lal-stresses-the-need-for-making-cleanliness-civic-habit/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T09:33:51+05:30",
-      "topic": "current_affairs",
-      "sha256": "2bcebbf51fb253839b1f23ade891258a29136ea296be1d21da22db88b468bf98"
-    },
-    {
-      "title": "27th Hornbill Festival continues to showcase Nagaland’s rich cultural heritage and traditional performances",
-      "url": "https://newsonair.gov.in/27th-hornbill-festival-continues-to-showcase-nagalands-rich-cultural-heritage-and-traditional-performances/",
-      "published_date": "2026-12-07",
-      "published": "2026-12-07T08:28:08+05:30",
-      "topic": "other",
-      "sha256": "b3a23280b57b9dacda1bcd16454ba9b14020b61d2d73f4568db1a0c1a84b18a4"
+      "sha256": "4e1f2c37897cd945f350306f2f670babb293fdf827714c587be5564f76254242",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "bd223f16e22b11d954fcb4ce865b067914b82329c178e194548c38634b028bb9",
+      "publisher_id": 2009442,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-07T09:41:23+05:30"
     },
     {
       "title": "Civil Aviation Ministry launches Hub & Spoke flight operations from Guwahati to 14 international destinations",
@@ -590,31 +142,271 @@
       "published_date": "2026-12-07",
       "published": "2026-12-07T07:47:23+05:30",
       "topic": "current_affairs",
-      "sha256": "1f0104b5aebf36c57f43a70ec2511c7ac3253676b33b5c1f84282331629316fa"
+      "sha256": "b5fe2b527a132a0e99014f6e8dd13d4f1997bc8c95d4e51db998ddabf501a76b",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "f8436d725ec418efd2c1e9e5bc0c4586440d6a8f423b4ef85bc9a88acbc6e76e",
+      "publisher_id": 2009191,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T08:10:51+05:30"
+    },
+    {
+      "title": "Committee constituted for reviewing UGC 2026 regulations: Centre tells SC",
+      "url": "https://newsonair.gov.in/committee-constituted-for-reviewing-ugc-2026-regulations-centre-tells-sc/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T14:20:16+05:30",
+      "topic": "current_affairs",
+      "sha256": "bdce387dcd3e2ea8471847b672bbeeae74c40f4b35410fb94cc2c4b1fe983eb0",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "fd5e55204de2b14391ea1c4c6e9c7a236751ab9d37fb6b3cdab8898ef7455a86",
+      "publisher_id": 2009852,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T14:20:16+05:30"
+    },
+    {
+      "title": "Darjeeling Himalayan Railway reintroduces steam locomotive Kiren after 30 years",
+      "url": "https://newsonair.gov.in/darjeeling-himalayan-railway-reintroduces-steam-locomotive-kiren-after-30-years/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T18:55:25+05:30",
+      "topic": "other",
+      "sha256": "6b909b7dd389029e5d978ba8ce88021b5f1c5b509f02acac75c609992d864daf",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "d19c007a0bd1a4a34fc7c819d7c19f8a9fcae6f2b0d4fd891092bf9d8a132674",
+      "publisher_id": 2010333,
+      "sections": [
+        37,
+        382
+      ],
+      "modified": "2026-12-07T18:55:25+05:30"
+    },
+    {
+      "title": "Defence Minister Rajnath Singh hails courage, valour & supreme sacrifices of Defence Forces on Armed Forces Flag Day",
+      "url": "https://newsonair.gov.in/defence-minister-rajnath-singh-pays-tribute-to-armed-forces-personnel-on-armed-forces-flag-day/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T13:50:02+05:30",
+      "topic": "other",
+      "sha256": "793c776f808b2e9cfd0a19f9bfd6a270f331f1967f879912e1b7028ecd55beff",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "995249615c4d44e4edf6fc45a3ccfb23b440d1091d75b352a54908ec2b06837c",
+      "publisher_id": 2009235,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T14:47:36+05:30"
+    },
+    {
+      "title": "Defence Minister Rajnath Singh, Telangana CM Revanth Reddy lay foundation stone for Gandhi Sarovar project",
+      "url": "https://newsonair.gov.in/defence-minister-rajnath-singh-telangana-cm-revanth-reddy-lay-foundation-stone-for-gandhi-sarovar-project/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T15:13:20+05:30",
+      "topic": "current_affairs",
+      "sha256": "173945ea265df971922b97152244948ce9def7ec5554d90562b4b2db81764089",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "6e220855004f57fde22c72f032ae36f8742747b84f2c7b609bb2920850ea2eb8",
+      "publisher_id": 2009949,
+      "sections": [
+        37,
+        41706
+      ],
+      "modified": "2026-12-07T15:13:20+05:30"
+    },
+    {
+      "title": "Delhi Cabinet Minister Parvesh Sahib Singh reviews ongoing efforts towards Yamuna River cleaning & rejuvenation",
+      "url": "https://newsonair.gov.in/delhi-cabinet-minister-parvesh-sahib-singh-reviews-ongoing-efforts-towards-yamuna-river-cleaning-rejuvenation/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T13:00:07+05:30",
+      "topic": "current_affairs",
+      "sha256": "891919b5110c8c467471893d53bacb83a59daacaf2f5ee3880876ddf747b2823",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "35a3722900a2ce6b5eb4815064fd2be8b34c209ab91c23f683b948a54cd54e82",
+      "publisher_id": 2009655,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T13:00:07+05:30"
+    },
+    {
+      "title": "EF-3 tornado leaves 36 injured in US’ Arkansas, governor declares state of emergency",
+      "url": "https://newsonair.gov.in/ef-3-tornado-leaves-36-injured-in-us-arkansas-governor-declares-state-of-emergency/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T10:14:29+05:30",
+      "topic": "current_affairs",
+      "sha256": "63691986ac701a2d4a4821d835c5c49b34f88813f279b4aaa49c3d9f4bc5a683",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "39cbe70fc9edf0712eafe467a213f66d2e8c5494202b0972a3ba7aed0202b8a3",
+      "publisher_id": 2009479,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-07T10:14:29+05:30"
+    },
+    {
+      "title": "Food Processing Ministry receives over 99 acres for National Institute in Bihar’s Vaishali district",
+      "url": "https://newsonair.gov.in/food-processing-ministry-receives-over-99-acres-for-national-institute-in-bihars-vaishali-district/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T19:15:47+05:30",
+      "topic": "other",
+      "sha256": "5ef33da804737344bea5cf2e2acd9e7e16588f524955925b70de8b0281af94af",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "ccd9e7b4a520c34fa71a06fd3745b47d6a8487dee7a127a0c0929a747069be11",
+      "publisher_id": 2010431,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T19:15:47+05:30"
+    },
+    {
+      "title": "FTAs with 38 countries to provide Indian exporters access to $60 trillion markets: Piyush Goyal",
+      "url": "https://newsonair.gov.in/ftas-with-38-countries-to-provide-indian-exporters-access-to-60-trillion-markets-piyush-goyal/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T21:26:09+05:30",
+      "topic": "current_affairs",
+      "sha256": "2a6387e01d5a0fd7b08c271dc7b8962bb5f96b91152b6195fede659b2b238ac9",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "4f27489386909108ec50004cfb392eb161f3996c488d89ed244e72c4bf006098",
+      "publisher_id": 2010731,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T21:26:09+05:30"
+    },
+    {
+      "title": "Health Minister JP Nadda launches Swasthya Sangam digital system to strengthen allied healthcare sector",
+      "url": "https://newsonair.gov.in/health-minister-jp-nadda-launches-swasthya-sangam-digital-system-to-strengthen-allied-healthcare-sector/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T18:31:07+05:30",
+      "topic": "other",
+      "sha256": "042bb934bd829d68545b3ce85cef661a10ef1898cd2a637532ab36ed5c225e91",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "c82d014be292ea44778b2b7d8961240a36aa5978887a77048286f7f5d2afd4a0",
+      "publisher_id": 2010242,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T18:34:31+05:30"
+    },
+    {
+      "title": "Health Minister JP Nadda reviews Nipah situation in Telangana, directs priority assistance to state",
+      "url": "https://newsonair.gov.in/health-minister-jp-nadda-reviews-nipah-situation-in-telangana-directs-priority-assistance-to-state/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T18:47:06+05:30",
+      "topic": "other",
+      "sha256": "ae2a94a3a36f1410dc470562dc58bd2bcc171f5753e2f7ba517464d5f3b53ebd",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "31f3e8b5c8d7900e5d0cdd13411ef6d093805a9da7a2d7a110040e8847a1e49e",
+      "publisher_id": 2010273,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T18:50:17+05:30"
+    },
+    {
+      "title": "HM Amit Shah receives Armed Forces Flag Day miniature flag, appeals for contributions to welfare fund",
+      "url": "https://newsonair.gov.in/hm-amit-shah-receives-armed-forces-flag-day-miniature-flag-appeals-for-contributions-to-welfare-fund/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T19:21:29+05:30",
+      "topic": "other",
+      "sha256": "dd448cc5740e7e54d0641e16cb81c06c214abba941c8ee6c6cdb4f64908b1223",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "f5a5c70c74d5b6c8fcd5d5b0821400706559596fff6c79e5427007d5ff5f2527",
+      "publisher_id": 2010438,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T19:21:29+05:30"
+    },
+    {
+      "title": "I&B Minister Ashwini Vaishnaw says proposed delimitation will ensure fair increase in representation of southern states",
+      "url": "https://newsonair.gov.in/ib-minister-ashwini-vaishnaw-says-proposed-delimitation-will-ensure-fair-increase-in-representation-of-southern-states/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T17:30:55+05:30",
+      "topic": "other",
+      "sha256": "db5da8bab988e4b76e4077029bb4bc6a3d6bf37ff33647987a1be9afdb71b155",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "99ef0eed8451bf031bbcd8e6005867ff7b5b825a487ad635b939a4d6e6185eaf",
+      "publisher_id": 2010121,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T20:41:40+05:30"
+    },
+    {
+      "title": "IMD forecasts dense to very dense fog conditions over Punjab, Delhi, Haryana and parts of North-Eastern",
+      "url": "https://newsonair.gov.in/imd-forecasts-dense-to-very-dense-fog-conditions-over-punjab-till-tomorrow-dense-fog-expected-in-several-states-today/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T13:35:21+05:30",
+      "topic": "other",
+      "sha256": "17deeeba7cc92bcb966853e1393a5b7108e12a61d9fc494314708dba6fc6bba6",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "e805c0d0536946bb7528032006feda11f35f1b9451ead9cf425b1f118d6e670c",
+      "publisher_id": 2009591,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T14:17:05+05:30"
+    },
+    {
+      "title": "India-Bangladesh Friendship: 55th Maitri Diwas Celebrated in Dhaka",
+      "url": "https://newsonair.gov.in/india-bangladesh-friendship-55th-maitri-diwas-celebrated-in-dhaka/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T11:15:41+05:30",
+      "topic": "other",
+      "sha256": "4687e1dd681bba0e9a689b63b0f1fe897ff6e1d04ada1d22d9f7132b28e5fa7d",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "dda33afea6313e9a78dbf5c4ea21f0617f6dc4280b84026089e2fbd422ba4b18",
+      "publisher_id": 2009563,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-07T11:15:41+05:30"
     },
     {
       "title": "India categorically rejects Pakistan’s allegations over Reko Diq mining project attack in Balochistan",
       "url": "https://newsonair.gov.in/india-categorically-rejects-pakistans-allegations-over-reko-diq-mining-project-attack-in-balochistan/",
       "published_date": "2026-12-07",
       "published": "2026-12-07T07:33:20+05:30",
-      "topic": "current_affairs",
-      "sha256": "d2e8f9fd3b7a36e8c001593429f0205a28f0d2f3eaf852dfbe990946c3d6d355"
+      "topic": "other",
+      "sha256": "03aba290314e3d42baa9e5deceed19a2fed2bb9a5e4d5b1be2daf7164a301134",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "996f2bb3279e671c524ac9eb64cfc110c240ff26028a783269cde6578cecd764",
+      "publisher_id": 2009148,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T08:19:22+05:30"
     },
     {
-      "title": "Israeli opposition leader Gadi Eisenkot says, he is ready to form new govt",
-      "url": "https://newsonair.gov.in/israeli-opposition-leader-gadi-eisenkot-says-he-is-ready-to-form-new-govt/",
+      "title": "Indian rowers win 5 silver, 2 bronze medals on concluding day of Asian Championship",
+      "url": "https://newsonair.gov.in/india-clinch-five-silver-and-two-bronze-medals-on-final-day-of-asian-rowing-championship/",
       "published_date": "2026-12-07",
-      "published": "2026-12-07T07:25:56+05:30",
-      "topic": "current_affairs",
-      "sha256": "9c6f31fa95c6038cf52d7917c22944cfcd440f7779c1128ca810f6becb16cdd8"
+      "published": "2026-12-07T19:28:03+05:30",
+      "topic": "sports",
+      "sha256": "f5f99a07fee0c03248288f0ec1d1ab545344d07bc7bf4ca8cebe050b09c72b5d",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "c844eea97c78451fa6fbe80bcbced5ab09e7822ad6e03af985953c2bdb394485",
+      "publisher_id": 2010362,
+      "sections": [
+        11
+      ],
+      "modified": "2026-12-07T21:12:25+05:30"
     },
     {
-      "title": "Israel kills Hamas military chief Nafez Sabih in overnight air strike in Gaza City",
-      "url": "https://newsonair.gov.in/israel-kills-hamas-military-chief-nafez-sabih-in-overnight-air-strike-in-gaza-city/",
+      "title": "India emerging as frontrunner in technology and deep-tech innovation: Union Minister Jitendra Singh",
+      "url": "https://newsonair.gov.in/india-emerging-as-frontrunner-in-technology-and-deep-tech-innovation-union-minister-jitendra-singh/",
       "published_date": "2026-12-07",
-      "published": "2026-12-07T06:55:00+05:30",
+      "published": "2026-12-07T16:01:47+05:30",
       "topic": "current_affairs",
-      "sha256": "061af443235a6a839bbe55e2bdd26bcc568d6d2879ea375f98e347beb1b3e153"
+      "sha256": "fa6e6d3b5fd11306752f97fddf9e9a08d9a5fd11cbb0862005b95cb03fa3b77b",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "346e86b1bda7105010de2d7966c1c1b78af21c369582ae469536f382ca4869aa",
+      "publisher_id": 2010028,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T16:01:47+05:30"
     },
     {
       "title": "India win all 30 Senior Gold medals at 2026 Commonwealth Wrestling Championships in South Africa",
@@ -622,11 +414,794 @@
       "published_date": "2026-12-07",
       "published": "2026-12-07T06:37:57+05:30",
       "topic": "sports",
-      "sha256": "00b7fe3084ace09498ac27db1409c9d0ac1bcb03c07f43a87e51a3b6938eb506"
+      "sha256": "882749d78b2aa5ca2069354eb42961dc6e853fae965d38d9fcd003c9406851ad",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "f1bb4edb4ba12904527f15ba67ce53d795f54016637658c10172a9a64281277b",
+      "publisher_id": 2009085,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T06:40:07+05:30"
+    },
+    {
+      "title": "Indian Ambassador Meets Nepal’s Chief Secretary; Discusses Follow-up to PM Shah’s India Visit",
+      "url": "https://newsonair.gov.in/indian-ambassador-meets-nepals-chief-secretary-discusses-follow-up-to-pm-shahs-india-visit/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T16:27:20+05:30",
+      "topic": "current_affairs",
+      "sha256": "1199a4753ce89c7a41a77334744a74ea136fcb89f8dff563cc8b88d16ae56d6a",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "a077b8d3a49f3fc7ac1bb046c1049a3e71887daeef4de3e2e436607cf3ca4099",
+      "publisher_id": 2009995,
+      "sections": [
+        33,
+        41706
+      ],
+      "modified": "2026-12-07T16:27:20+05:30"
+    },
+    {
+      "title": "Indian Ambassador Meets Nepal’s Law and Justice Minister",
+      "url": "https://newsonair.gov.in/indian-ambassador-meets-nepals-law-and-justice-minister/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T22:06:59+05:30",
+      "topic": "current_affairs",
+      "sha256": "ce3bf6f0fe7395cdbe6c16c03d84ba459e7dcd11ea00d587f50a0baaeb79e596",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "366dc332383e6518a175fdf9f8c8499eef2c5c834fc6330a4d74b1a8fc62de80",
+      "publisher_id": 2010832,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-07T22:06:59+05:30"
+    },
+    {
+      "title": "Indian Navy will commission indigenously designed & constructed DSC A21 in Mumbai on Dec 8",
+      "url": "https://newsonair.gov.in/indian-navy-will-commission-indigenously-designed-constructed-dsc-a21-in-mumbai-on-dec-8/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T11:44:42+05:30",
+      "topic": "other",
+      "sha256": "6d753e02356206358ff738d9e8c6e2ebf8c0de8109af99640202f7f2ad945b26",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "adc57d3c0a2aa6ef0a95aca4386e381b428548c9fe7429a3674d275e0fbf1289",
+      "publisher_id": 2009573,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T12:19:54+05:30"
+    },
+    {
+      "title": "Iran allows women to get motorcycle licenses after years of restrictions",
+      "url": "https://newsonair.gov.in/iran-allows-women-to-get-motorcycle-licenses-after-years-of-restrictions/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T10:48:10+05:30",
+      "topic": "other",
+      "sha256": "0cd31a65b5aec3851a3d354ad7afb4c099cee4224d0e5d57eda5bfadb61605ec",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "909c30ea1a1582fb3319cf7e9bb8637f8abb887030f051a6aaada5b629dd0ff5",
+      "publisher_id": 2009532,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-07T10:48:10+05:30"
+    },
+    {
+      "title": "Israel kills Hamas military chief Nafez Sabih in overnight air strike in Gaza City",
+      "url": "https://newsonair.gov.in/israel-kills-hamas-military-chief-nafez-sabih-in-overnight-air-strike-in-gaza-city/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T06:55:00+05:30",
+      "topic": "other",
+      "sha256": "201dc8e1a068c64918d9b8fba7c7ef9c3554ef7214672bc70272e2ba2dd66afa",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "8b75bc50ed26994de5dbb8daa3aacdafff26c561339cc8fb8e8ca0a39938cb95",
+      "publisher_id": 2009128,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-07T06:57:05+05:30"
+    },
+    {
+      "title": "Israeli opposition leader Gadi Eisenkot says, he is ready to form new govt",
+      "url": "https://newsonair.gov.in/israeli-opposition-leader-gadi-eisenkot-says-he-is-ready-to-form-new-govt/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T07:25:56+05:30",
+      "topic": "other",
+      "sha256": "640766fd5e424d97d11bfa63909b00a31e4462cfecd57f24ff93ee37f3bae2af",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "f5b2215f82a3993cd9b05b5e4b45a0ce6b5402f132628e356b85247633c2d4e6",
+      "publisher_id": 2009142,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-07T07:28:09+05:30"
+    },
+    {
+      "title": "Law Minister Arjun Ram Meghwal launches Litigation Management Portal to streamline government litigation",
+      "url": "https://newsonair.gov.in/law-minister-arjun-ram-meghwal-launches-litigation-management-portal-to-streamline-government-litigation/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T18:42:29+05:30",
+      "topic": "current_affairs",
+      "sha256": "bbe31c7735d28c53a56f3222d138b223a3b6ca502739586c3db550559ffec86e",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "d4bc84a328c8cc9663a5cb019a33552ac74af0f0e31ed0c7405250b75ca57309",
+      "publisher_id": 2010233,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T18:42:29+05:30"
+    },
+    {
+      "title": "Law Minister Arjun Ram Meghwal reviews progress of e-Courts Phase III project to strengthen digital justice delivery",
+      "url": "https://newsonair.gov.in/law-minister-arjun-ram-meghwal-reviews-progress-of-e-courts-phase-iii-project-to-strengthen-digital-justice-delivery/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T17:24:05+05:30",
+      "topic": "current_affairs",
+      "sha256": "bda4f85bcf25f5661b8f0ba0d36d7725cbb6a35ecfed1eeb069097990ea78fd2",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "a9f391cc68a053ca3dfbf1b7a283452d0df25834d598d61d2311cc060661f816",
+      "publisher_id": 2010082,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T17:24:05+05:30"
+    },
+    {
+      "title": "Lok Sabha Speaker Om Birla urges IRS trainee officers to focus on taxpayer trust and nation-building",
+      "url": "https://newsonair.gov.in/lok-sabha-speaker-om-birla-urges-irs-trainee-officers-to-focus-on-taxpayer-trust-and-nation-building/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T15:45:19+05:30",
+      "topic": "current_affairs",
+      "sha256": "8f56bc6aa1fbdc6356af7de6331cd7a9faf9d55149fa923df03b0d32b5ec52fa",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "f087cb13b9a04d6337da56b59afe15a2eb34322102da26c4534e07f0811b975a",
+      "publisher_id": 2010015,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T15:45:19+05:30"
+    },
+    {
+      "title": "Madhya Pradesh Assembly passes resolution supporting 132nd Constitution Amendment Bill, 2026",
+      "url": "https://newsonair.gov.in/madhya-pradesh-assembly-passes-resolution-supporting-132nd-constitution-amendment-bill-2026/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T18:12:02+05:30",
+      "topic": "current_affairs",
+      "sha256": "a3ae7884ba440833bfe0328d533298bd34bfa451615710e7256532843422045b",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "0275a869acd0fcaf66944485b7c108b2bf1146b61cb3793b2f85f5a31d13bc70",
+      "publisher_id": 2010139,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T18:12:02+05:30"
+    },
+    {
+      "title": "Manipur Assembly ratifies 132nd Constitutional Amendment Bill",
+      "url": "https://newsonair.gov.in/manipur-assembly-ratifies-132nd-constitutional-amendment-bill/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T14:35:05+05:30",
+      "topic": "current_affairs",
+      "sha256": "adecf8c851344ec22d41f820c58fac01d65a8e3e2d4f6b15166190f1a1b7d9be",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "5cb674c7c6e3c54f13cc4c7304dce1c81b1e70e58e36b1d1ed41481c05dc57b3",
+      "publisher_id": 2009898,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T14:36:10+05:30"
+    },
+    {
+      "title": "Manipur Assembly ratifies Constitution (132nd Amendment) Bill, 2026, by voice vote",
+      "url": "https://newsonair.gov.in/manipur-assembly-ratifies-constitution-132nd-amendment-bill-2026-by-voice-vote/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T19:31:37+05:30",
+      "topic": "current_affairs",
+      "sha256": "5c3817fed8820b5d7c03a907a0b588a8aaac4ff0acce3a38b08197acf2d2192d",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "02f662a549ccf13c329fb9c234e2fdc619579e2fb70fb99b865c4f67eaa711b3",
+      "publisher_id": 2010472,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T19:31:37+05:30"
+    },
+    {
+      "title": "India rejects Pakistan’s remarks on minorities, calls them unwarranted and motivated",
+      "url": "https://newsonair.gov.in/mea-rejects-pakistans-remarks-on-minorities-in-india-cites-its-own-record-of-persecution-of-minorities/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T20:50:21+05:30",
+      "topic": "other",
+      "sha256": "10a01625051d07924dd991e352227215d72bbe964b1845df365defbd7fccf3c6",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "b9cd2160a362ff8caa775390952eb2a4ab092f4ae559b719f9700191d2f2886a",
+      "publisher_id": 2009950,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T21:12:13+05:30"
+    },
+    {
+      "title": "Nagaland Governor inaugurates traditional weaving showcase ‘Looms of Nagaland’ in Kohima",
+      "url": "https://newsonair.gov.in/nagaland-governor-inaugurates-traditional-weaving-showcase-looms-of-nagaland-in-kohima/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T22:04:06+05:30",
+      "topic": "other",
+      "sha256": "0aaf59ef5e242749cb46412cc336d250cc18ddc03290a5acbd75fe6f400ffca3",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "16216968e99c84e27d3a09d7b01d66355390354ec5fdab44d220bbb2a346dce0",
+      "publisher_id": 2010841,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T22:04:06+05:30"
+    },
+    {
+      "title": "National conference on insolvency resolution to be held in New Delhi tomorrow to deliberate on IBC reforms",
+      "url": "https://newsonair.gov.in/national-conference-on-insolvency-resolution-to-be-held-in-new-delhi-tomorrow-to-deliberate-on-ibc-reforms/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T17:39:14+05:30",
+      "topic": "other",
+      "sha256": "c6fb382375c2b5250db70da60de6746dfe5485ef11dab42e0c7a4c6433f43fa0",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "90bf766cb7a6fecf73a6a2f8d3b153512619ea72e306dc9ba133ab5db1b48a34",
+      "publisher_id": 2010108,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T17:39:14+05:30"
+    },
+    {
+      "title": "Nigeria: 80 killed in attacks on villages in central Plateau state",
+      "url": "https://newsonair.gov.in/nigeria-80-killed-in-attacks-on-villages-in-central-plateau-state/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T11:52:18+05:30",
+      "topic": "other",
+      "sha256": "53cb4b63133f8be7044565cb542e14c3f7186824e2afbba073dc03cf4774367d",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "fc52ee85f6db1e890d93e48a2c64949ad5d37771032e1c284d0435acf4b891c4",
+      "publisher_id": 2009582,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-07T11:52:18+05:30"
+    },
+    {
+      "title": "Nigeria declared Ebola-free after 42 days without new infections",
+      "url": "https://newsonair.gov.in/nigeria-declared-ebola-free-after-42-days-without-new-infections/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T18:15:25+05:30",
+      "topic": "other",
+      "sha256": "f83ba9fb90e568fe3343ba0dc6660167710714959910627dbf51e273966e733a",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "cd7a207a4b2540a4a6d457991e1cd230f8ecaa624eb044d25b005a4afe14e3c9",
+      "publisher_id": 2010189,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-07T18:15:25+05:30"
+    },
+    {
+      "title": "North Korea launches public fundraising drive to raise money for construction of warships",
+      "url": "https://newsonair.gov.in/north-korea-launches-public-fundraising-drive-to-raise-money-for-construction-of-warships/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T12:10:06+05:30",
+      "topic": "other",
+      "sha256": "1cef9ecf892ef81aa90d5bd57981c71a3029563a9b3ec3fd186bd0a6398dfc7a",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "e7be54f7dc4e079825022f1902eee16e7b2f8a98b5d60c77a74f338d54912984",
+      "publisher_id": 2009602,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-07T12:10:06+05:30"
+    },
+    {
+      "title": "Officer Trainees of Indian Revenue Service call on President Droupadi Murmu",
+      "url": "https://newsonair.gov.in/officer-trainees-of-indian-revenue-service-call-on-president-droupadi-murmu/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T14:10:36+05:30",
+      "topic": "other",
+      "sha256": "029c389ebedb878085691098597ac14cd9a361d45c7a08f6e7a4cbf9b0c4d414",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "127aa81e799063af3b9e21e4a3633bfeb27a68952749091891c1a563bd6cc8a9",
+      "publisher_id": 2009833,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T14:10:36+05:30"
+    },
+    {
+      "title": "PM Modi says, India’s soft power making global impact",
+      "url": "https://newsonair.gov.in/pm-modi-says-indias-soft-power-influence-growing-worldwide-at-india-biennale26/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T20:53:55+05:30",
+      "topic": "other",
+      "sha256": "6d8152dbad2916626f61dd523ee41fc48bd35e6bd5b76dca1ae19fe79d39a0c4",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "7de3b9c0fd5a85b0f1fca60342deb8231f9b5ee36d3e90b7b91e722cd4af3459",
+      "publisher_id": 2010520,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T20:54:50+05:30"
+    },
+    {
+      "title": "President Droupadi Murmu to confer Shilp Guru and National Handicrafts Awards 2025 on December 11",
+      "url": "https://newsonair.gov.in/president-droupadi-murmu-to-confer-shilp-guru-and-national-handicrafts-awards-2025-on-december-11/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T13:05:24+05:30",
+      "topic": "other",
+      "sha256": "600a289d83729dd9ea60811b6bd18b06ede109b7057aae03544050c834765bf3",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "2afc6c7a14b116f788f34b6efa9ab8ff0b4c5ed7aee21131e694e048622f3942",
+      "publisher_id": 2009656,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T13:07:27+05:30"
+    },
+    {
+      "title": "President Murmu advises officer trainees to uphold empathy, fairness and innovation in public service",
+      "url": "https://newsonair.gov.in/president-murmu-advises-officer-trainees-to-uphold-empathy-fairness-and-innovation-in-public-service/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T17:43:36+05:30",
+      "topic": "other",
+      "sha256": "ea3b01667cdd5f768bd884c2115d6724166a9974650700111340f7a7a0bab566",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "911560c210297a9c4b97f8ffb0e5395db4fccb26a1dca718ecbcd6a29299204e",
+      "publisher_id": 2010127,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T17:43:36+05:30"
+    },
+    {
+      "title": "Rajouri district shines at UT-Level Cultural and Challenge Track PPT Round (Stage-IV) held under VBYLD-2027",
+      "url": "https://newsonair.gov.in/rajouri-district-shines-at-ut-level-cultural-and-challenge-track-ppt-round-stage-iv-held-under-vbyld-2027/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T09:56:44+05:30",
+      "topic": "other",
+      "sha256": "b6d027f3f197d03d0ffdaf806168b23d41ab831f96c563dc93632d374a3ba0f8",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "e641881602949053b8dbe909643d99262036249fbfd039e4b4503bc1170868fc",
+      "publisher_id": 2009446,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T09:58:36+05:30"
+    },
+    {
+      "title": "Saudi Arabia reports drone attack on Riyadh skyscraper, power plant on Farasan island",
+      "url": "https://newsonair.gov.in/saudi-arabia-reports-drone-attack-on-riyadh-skyscraper-power-plant-on-farasan-island/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T11:12:25+05:30",
+      "topic": "current_affairs",
+      "sha256": "7782a5339114016f41d1185b9a410115c9dd73cb6ea57411349a5c219e3a871d",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "d55c0d2fceea2e3962c846f0022a2abede8742d456bba76dab280e2b529fc974",
+      "publisher_id": 2009555,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-07T11:12:25+05:30"
+    },
+    {
+      "title": "SC seeks response of Centre on PIL seeking uniform framework for verifying professional credentials of journalists",
+      "url": "https://newsonair.gov.in/sc-seeks-response-of-centre-on-pil-seeking-uniform-framework-for-verifying-professional-credentials-of-journalists/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T14:24:35+05:30",
+      "topic": "other",
+      "sha256": "c2e7b8106fdc0d2f8e2da802d45a0a73fbb026054fcba07e67555d84c35182b5",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "e364b9046d417fcea6e55e19464c8680e15506a3919317284b3c34396697c27a",
+      "publisher_id": 2009862,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T14:24:35+05:30"
+    },
+    {
+      "title": "S&P Global Ratings upgrades India’s Economic growth projection to 7.2% for next FY",
+      "url": "https://newsonair.gov.in/sp-global-ratings-raises-indias-fy28-growth-forecast-to-7-2-from-7/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T20:48:48+05:30",
+      "topic": "current_affairs",
+      "sha256": "774fee384d9af4f30622a362e2f5c2107f2c6e185f834a0e9eba663655a11639",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "2c9799d4b204ebf3f74d41e18b41d5b89f0971b596883f64b87590edb28aa289",
+      "publisher_id": 2010031,
+      "sections": [
+        39
+      ],
+      "modified": "2026-12-07T21:25:05+05:30"
+    },
+    {
+      "title": "Sri Lanka arrests 39 Chinese nationals in major cybercrime crackdown in Colombo",
+      "url": "https://newsonair.gov.in/sri-lanka-arrests-39-chinese-nationals-in-major-cybercrime-crackdown-in-colombo/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T13:52:20+05:30",
+      "topic": "current_affairs",
+      "sha256": "47e09056fffd070a79f3239d44670efb2be132a4b00f9a934f12350aa2e0642d",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "9c4c52acc1802e6fdfe5f18028e4b8cc4dd48eb9cfa32281398fbf88a91a3b0a",
+      "publisher_id": 2009754,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-07T13:52:20+05:30"
+    },
+    {
+      "title": "State Assemblies of Bihar, Assam, Manipur, MP, Andhra ratify legislation related to Women’s Reservation and Delimitation",
+      "url": "https://newsonair.gov.in/state-assemblies-of-bihar-assam-manipur-mp-andhra-ratify-legislation-related-to-womens-reservation-and-delimitation/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T21:21:06+05:30",
+      "topic": "current_affairs",
+      "sha256": "b1f46e27eeecef75ab5c512ce2a2e15dd4a1fe2b3daa096eb80be91dc6af249e",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "ea14001a6a2ab5a0106dfc443668ecf023ae39ddceceb18bf027f95e2ef74942",
+      "publisher_id": 2010738,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T21:23:20+05:30"
+    },
+    {
+      "title": "Supreme Court seeks Centre, EC response on plea challenging appointment of election commissioners",
+      "url": "https://newsonair.gov.in/supreme-court-seeks-centre-ec-response-on-plea-challenging-appointment-of-election-commissioners/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T20:52:06+05:30",
+      "topic": "current_affairs",
+      "sha256": "f9cb8c64f1b1874e6cc690cdcea23ce81beb0d9070d2925121c0afc6636b1d73",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "afb9ece3cad89f7120fe5feae529af2857a52ee0f2cb44e90810dad97948b73d",
+      "publisher_id": 2010249,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T20:56:55+05:30"
+    },
+    {
+      "title": "Telangana: Health Department issues health advisory against Nipah virus",
+      "url": "https://newsonair.gov.in/telangana-health-department-issues-health-advisory-against-nipah-virus/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T12:13:55+05:30",
+      "topic": "other",
+      "sha256": "4e939294a155bbbb1c4d35279b3bbf86dd9dc221364c4148c2b5f7aaabee4cdc",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "44620336379eb8216721262720b193176221c4b403f53054653ba23f6cec8d53",
+      "publisher_id": 2009609,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T12:17:01+05:30"
+    },
+    {
+      "title": "Thai PM faces no-confidence vote in Parliament as opposition accuses him of corruption",
+      "url": "https://newsonair.gov.in/thai-pm-faces-no-confidence-vote-in-parliament-as-opposition-accuses-him-of-corruption/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T13:21:14+05:30",
+      "topic": "current_affairs",
+      "sha256": "bbe15f774a41782728fb986ab7b227aaa7afb33d3945d090eacfd574643e0190",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "b85a27f31e6aed2e291eef965a4a4082ec96a82f14013a81df16e67c7a1aa15e",
+      "publisher_id": 2009842,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-07T14:14:58+05:30"
+    },
+    {
+      "title": "Thousands protest in Mexico, other cities over election rules accused of favouring ruling party",
+      "url": "https://newsonair.gov.in/thousands-protest-in-mexico-other-cities-over-election-rules-accused-of-favouring-ruling-party/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T11:37:49+05:30",
+      "topic": "current_affairs",
+      "sha256": "aba3b0f985fe3c463b8ec001b03f0ce2a79f1ae99da39b59c11d5f65af3cafe2",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "82f5b89eb110fa30414b01d09e65f6c6bcc3f727c9eff53e2420872fcaa2ba15",
+      "publisher_id": 2009570,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-07T11:37:49+05:30"
+    },
+    {
+      "title": "Tripura Assembly to hold special session on December 11 to discuss proposed Delimitation Bill",
+      "url": "https://newsonair.gov.in/tripura-assembly-to-hold-special-session-on-december-11-to-discuss-proposed-delimitation-bill/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T17:46:42+05:30",
+      "topic": "current_affairs",
+      "sha256": "d66101171788391c8241fc2d9b26650feb29012372d23fdd01cbed7befb67817",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "28cfe1235e6bc4de327aa2d3f5d901a6d4ccd39819eb3e5f2f75e178d20dfb67",
+      "publisher_id": 2010136,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T17:46:42+05:30"
+    },
+    {
+      "title": "Tushar Kanti Bhattacharjee sworn in as Agartala Municipal Corporation Mayor",
+      "url": "https://newsonair.gov.in/tushar-kanti-bhattacharjee-sworn-in-as-agartala-municipal-corporation-mayor/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T15:36:29+05:30",
+      "topic": "other",
+      "sha256": "35c49ce098dd676cc780b8cad409ba58dcf70ec3f31d35e1463bf051cabcc289",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "e8d9e8765e6c150b447bae1b2cac333f54e92f14587ebc78fb06ee22c0411525",
+      "publisher_id": 2009989,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T15:36:29+05:30"
+    },
+    {
+      "title": "Two killed in strike on suspected drug-smuggling boat in the Caribbean Sea: US military",
+      "url": "https://newsonair.gov.in/two-killed-in-strike-on-suspected-drug-smuggling-boat-in-the-caribbean-sea-us-military/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T10:28:49+05:30",
+      "topic": "other",
+      "sha256": "b8a3cdb7f8752d87500fdcb5efef09f331d5b0693e2fe8f245ee14e4c2a4c029",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "a41d6bead64fd7840a100a4bfa5c4eec92a81835b67d4cfea803f26321ada68e",
+      "publisher_id": 2009497,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-07T10:28:49+05:30"
+    },
+    {
+      "title": "UK to provide Ukraine with long-range cruise missiles next month",
+      "url": "https://newsonair.gov.in/uk-to-provide-ukraine-with-long-range-cruise-missiles-next-month/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T20:44:00+05:30",
+      "topic": "other",
+      "sha256": "e6007cd3d038aa43ca1252f4c3931b5c7296d018990a95a58f6dbc3e7bd9886d",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "17870c79ae63cad0dd4c56ae1c5178217ff9108cfa516b67fd9c92fccf0159cb",
+      "publisher_id": 2010722,
+      "sections": [
+        33
+      ],
+      "modified": "2026-12-07T20:44:00+05:30"
+    },
+    {
+      "title": "Union Minister Bhupender Yadav discusses biodiversity conservation with Kyrgyz Republic representative",
+      "url": "https://newsonair.gov.in/union-minister-bhupender-yadav-discusses-biodiversity-conservation-with-kyrgyz-republic-representative/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T18:27:25+05:30",
+      "topic": "other",
+      "sha256": "ead0fa75fbc7bf00a1eae337280be515b3b105730780dcdc719f35a1021c8a30",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "0a0986d8a2f72fb506d0a3d746c59b9715c74a28ace5de97c2c63398898540e6",
+      "publisher_id": 2010230,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T18:27:25+05:30"
+    },
+    {
+      "title": "Union Minister Hardeep Singh Puri, Canadian minister co-chair first meeting of renewed India-Canada Energy Dialogue",
+      "url": "https://newsonair.gov.in/union-minister-hardeep-singh-puri-canadian-minister-co-chair-first-meeting-of-renewed-india-canada-energy-dialogue/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T22:01:18+05:30",
+      "topic": "current_affairs",
+      "sha256": "e311621cce077cb27fe9d035a4b3937f996f3cc8153f10049bd88788dbfe5c8a",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "ca8bb35b30311bf98773e1daabe39b7e6163da625150f71ce27dbf5ce92f32d6",
+      "publisher_id": 2010835,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T22:01:18+05:30"
+    },
+    {
+      "title": "Union Minister Jayant Singh chairs Skill India Manthan to develop national platform for skill development funding",
+      "url": "https://newsonair.gov.in/union-minister-jayant-singh-chairs-skill-india-manthan-to-develop-national-platform-for-skill-development-funding/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T18:51:13+05:30",
+      "topic": "current_affairs",
+      "sha256": "600dcf8ee055fc78250bd26eb2eb03903838cc289c9023b3547f97e13b997678",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "45c6b2b13da69122b7236af5475786ff0da4f1ce989bb284d9a21622acfe8e73",
+      "publisher_id": 2010297,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T18:51:13+05:30"
+    },
+    {
+      "title": "Union Minister Kiren Rijiju visits Mount Nebo in Jordan ahead of High-Level Conference on Humanity in War",
+      "url": "https://newsonair.gov.in/union-minister-kiren-rijiju-visits-mount-nebo-in-jordan/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T12:02:05+05:30",
+      "topic": "current_affairs",
+      "sha256": "b2226bcb61b3445ce7efb1c629fe9170931ccf22da66eceddbaff6447665e399",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "62cf3b990d3713fa9600cdd3d60076b1339c0dffdf0edcdf857d2cbe8e3f8f1b",
+      "publisher_id": 2009595,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T12:25:43+05:30"
+    },
+    {
+      "title": "Union Minister Manohar Lal stresses the need for making cleanliness civic habit",
+      "url": "https://newsonair.gov.in/union-minister-manohar-lal-stresses-the-need-for-making-cleanliness-civic-habit/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T09:33:51+05:30",
+      "topic": "current_affairs",
+      "sha256": "f37022fc3a31b5c25cc3df168f3b41e06c03a5c55ef4ceb81eb1be0f360ee6a8",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "51b887946145c17781eb984c4bdd9e9f281563718606ad45a24bac086f4c0110",
+      "publisher_id": 2009424,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T09:45:34+05:30"
+    },
+    {
+      "title": "Union Minister Mansukh Mandaviya highlights rise in social security coverage to 101 crore people",
+      "url": "https://newsonair.gov.in/union-minister-mansukh-mandaviya-highlights-rise-in-social-security-coverage-to-101-crore-people/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T19:06:23+05:30",
+      "topic": "current_affairs",
+      "sha256": "f330dffe9b30b2b290f08146d316c0399e45e49e95b3cf6d0dbe71b4de1de4bb",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "7e406652486f4fa8476cb5a00f479bc948ae8c19ccbfccae60a9cf393f570028",
+      "publisher_id": 2010375,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T19:06:23+05:30"
+    },
+    {
+      "title": "Vice-President Radhakrishnan lauds Armed Forces personnel on Flag Day, donates month’s salary to welfare fund",
+      "url": "https://newsonair.gov.in/vice-president-radhakrishnan-lauds-armed-forces-personnel-on-flag-day-donates-months-salary-to-welfare-fund/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T17:51:28+05:30",
+      "topic": "current_affairs",
+      "sha256": "55b2e8f0bec3ccb4a98e03a11090c8aa79b7c4ba667046728e39f5c333fc7440",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "be43b573b8733e4e41eb4739d1fdb918dbb311ecfab4c89cf6877a7cfcea1733",
+      "publisher_id": 2010147,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T17:51:28+05:30"
+    },
+    {
+      "title": "Vice President releases book compiling BJP MP Jagdambika Pal’s parliamentary speeches",
+      "url": "https://newsonair.gov.in/vice-president-releases-book-compiling-bjp-mp-jagdambika-pals-parliamentary-speeches/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T19:00:07+05:30",
+      "topic": "other",
+      "sha256": "74871b3cd0823f740c9c9cace067af8061f6a3e17fe5cba942b443b67a480e3f",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "17d4cf3c08187b501c08c22fa750c38e438b143944b3180a12177a8178cb764f",
+      "publisher_id": 2010348,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T19:00:07+05:30"
+    },
+    {
+      "title": "West Bengal creates 4.75 crore Ayushman Cards in six months, ranks second in India",
+      "url": "https://newsonair.gov.in/west-bengal-creates-4-75-crore-ayushman-cards-in-six-months-ranks-second-in-india/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T13:34:05+05:30",
+      "topic": "other",
+      "sha256": "fcb5e6820b695635842168b22694dc39fd2ad7960cfca96ccdbbc208feba405a",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "2563fb5ef4f4b404c4ecdabdcb053d1bc2fbc33c45403a9ced99f36fa7995881",
+      "publisher_id": 2009708,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T13:37:46+05:30"
+    },
+    {
+      "title": "Wing Commander Khushboo Gupta becomes first woman to command IAF operational flying unit",
+      "url": "https://newsonair.gov.in/wing-commander-khushboo-gupta-becomes-first-woman-to-command-iaf-operational-flying-unit/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T20:53:17+05:30",
+      "topic": "other",
+      "sha256": "3c4f340146ebb121ef18172d8b459b557aff70c1f761317e519be4a78640a07c",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "d4a626546130e7a9ab8ce821eba5496ad42d181521518161d8441c55f9fc7de8",
+      "publisher_id": 2010812,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T22:19:09+05:30"
+    },
+    {
+      "title": "Assam Legislative Assembly passes 132nd Constitutional Amendment Bill",
+      "url": "https://newsonair.gov.in/winter-session-of-assam-legislative-assembly-to-begin-today/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T13:57:23+05:30",
+      "topic": "current_affairs",
+      "sha256": "599abc1116d5878e42b58fb70e76988495889d91c7095b6e5e3722ff6e579c23",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "6e15dc1ef4d72dd75b22bc88f248a013587a974e47907b246644424623b2f856",
+      "publisher_id": 2009452,
+      "sections": [
+        37
+      ],
+      "modified": "2026-12-07T16:16:20+05:30"
+    },
+    {
+      "title": "WOAH mission reviews India’s aquatic animal disease surveillance and antimicrobial resistance monitoring capabilities",
+      "url": "https://newsonair.gov.in/woah-mission-reviews-indias-aquatic-animal-disease-surveillance-and-antimicrobial-resistance-monitoring-capabilities/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T15:51:41+05:30",
+      "topic": "other",
+      "sha256": "d0013876a344f3f04cab4e91c31e1522343d9f5b0d307d89f22fcf7e8bb31983",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "60ed1e3dec8e902fee8d44bb0457de5e12473a46676676d677437db1abe9002e",
+      "publisher_id": 2010019,
+      "sections": [
+        41706
+      ],
+      "modified": "2026-12-07T15:51:41+05:30"
+    },
+    {
+      "title": "World Chess Championship: Match ends in a draw, Uzbekistan’s Javokhir Sindarov leads D Gukesh 6-4 in Game 10",
+      "url": "https://newsonair.gov.in/world-chess-championship-match-ends-in-a-draw-uzbekistans-javokhir-sindarov-leads-d-gukesh-6-4-in-game-10/",
+      "published_date": "2026-12-07",
+      "published": "2026-12-07T12:22:14+05:30",
+      "topic": "sports",
+      "sha256": "9440e42b77761b9bae7e1925fc402d835e4eb989f632dabbea327cc4c5f88540",
+      "received": "2027-01-01T22:17:10.974430+05:30",
+      "content_hash": "e7e98031d6621a31e445fa665f0d3774b591ea015afe03771ccafb1a20297f31",
+      "publisher_id": 2009615,
+      "sections": [
+        11
+      ],
+      "modified": "2026-12-07T12:22:14+05:30"
     }
   ],
-  "corpus": "799c84735657540ee7da4d87a2e49ca20ff4381eb59db44adb6a8e169fc935b5",
-  "candidates": 615,
+  "feed": {
+    "day": "2026-12-07",
+    "query": "https://newsonair.gov.in/wp-json/wp/v2/posts?after=2026-12-07T00:00:00&before=2026-12-07T23:59:59&per_page=100&categories=11,384,9,10,39,12,388,43,382,33,37,41706&_fields=id,title,date,date_gmt,modified,modified_gmt,link,categories,content",
+    "pages": 1,
+    "available": 1,
+    "received": "2027-01-01T22:17:10.974430+05:30",
+    "digest": "053fc7caaee1cce687387f8ff95d131c4ad7c7e3b75614c5e5686f645ebe45e0"
+  },
+  "availability": {
+    "current_affairs": 35,
+    "entertainment": 2,
+    "other": 37,
+    "sports": 3
+  },
+  "available_answers": {
+    "current_affairs": 12,
+    "other": 34,
+    "sports": 13
+  },
+  "candidate_rejections": {
+    "incomplete or unsuitable clause": 389,
+    "unsuitable token": 330,
+    "sensitive story": 11,
+    "dependent reference": 9,
+    "unreadable": 6,
+    "ambiguous alternative": 0,
+    "eligible pairs": 59
+  },
+  "search": {
+    "candidate_pairs": 59,
+    "sources": 23,
+    "answers": 54,
+    "accepted_boards": 100,
+    "rejects": {
+      "clue reveals another entry": 274191,
+      "illegal geometry": 1836716
+    },
+    "requested": 100
+  },
+  "latency_s": 5.0214,
+  "corpus": "269955463656b52b475bd15a49d277959a3f02418b03ed86cc3903e76a07c138",
+  "candidates": 59,
   "boards": 100,
-  "portfolio": "c9686bd987e4b2ab14444fe4b10e9aff108e129b5e0c80f797ab963b2d35e256"
+  "portfolio": "7b1471f51ea17e7d051cfbf054c96658dd47e9f0975bcea6ae2c24b301b8ace7"
 }

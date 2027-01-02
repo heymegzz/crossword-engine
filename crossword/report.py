@@ -95,36 +95,38 @@ def report(out: Path, name: str, log: list[dict], run: dict) -> Path:
         116,
         name
         + "    /    AI Engineering    /    "
-        + ("Three unseen news days" if formal else "Development results only"),
+        + ("Three unseen news days" if formal else "Practice dates only"),
         SANS,
         11,
         MUTE,
     )
     y = para(
         145,
-        "I wanted each reader to solve five or six of eight clues. I scored a play by its distance to that interval. An eight costs two points, just like a three. This makes excessive ease measurable even if everyone finishes.",
+        "One shared 9 x 9 grid has eight answers. Each of three readers should get five or six. I measure how many words each score lies outside that interval. Eight costs two points, just like three.",
     )
-    y = section(y + 16, "One edition, three restricted readers")
+    y = section(y + 14, "Evidence before difficulty")
     y = para(
         y,
-        "I verified publication times against Indian local dates in Akashvani News. I masked a term in a short source passage and searched for eight distinct stories that could cross in a 9 × 9 grid. A second scan rebuilt every run. I chose extractive clues over a generative model so I could trace each blank to an exact passage.",
+        "I checked Akashvani reports against the Indian publication day. Rules turn names, events and locations into clues or mask an exact span. I chose traceable edits over free-form generation. Backtracking connects eight stories, then a second pass checks every run.",
     )
     y = para(
         y + 5,
-        "Each fan reads all headlines and full reports on one beat. The reader matches nearby words and filters by length and confirmed letters. Three consecutive misses stop sports, four stop entertainment and six stop current affairs. Each new puzzle starts with an empty memory.",
+        "Readers rank terms by context, length and confirmed crossings. Everyone sees all headlines and full stories on one beat. Three consecutive misses stop sports, four stop entertainment and six stop current affairs. The readers reset every day.",
     )
-    y = section(y + 15, "What five rounds changed")
+    y = section(y + 14, "What five shared grids taught the creator")
     changed = sum(e["initial_choice"] != e["selected"] for e in log)
     pos, neg = log[-1]["after"]["sports_fan/detail/title"]
     y = para(
         y,
-        f"I started each reader and clue category with two successes and one miss as prior counts. The sports reader missed {neg - 1} of {pos + neg - 3} attempted body-only answers outside sports. Its estimated success there fell from 67% to {pos / (pos + neg):.0%}. I excluded skipped clues because stopping gives no evidence about the next answer.",
+        f"I started each reader, evidence depth and access group with two successes and one miss. Sports solved {pos - 2} of {pos + neg - 3} detail clues with only headline access. The new estimate was {pos / (pos + neg):.0%} against a 67% prior. Skipped clues add no evidence.",
     )
     y = para(
         y + 5,
-        f"I propagated score and miss streak probabilities for each board, penalising both average and worst-reader risk. Feedback changed the selected board in {changed} of five rounds. A larger model would have had at most 120 observed attempts to fit. All three readers reached the band in rounds four and five."
-        if all(e["metrics"]["distance"] == 0 for e in log[-2:])
-        else f"Feedback changed the selected board in {changed} rounds. I used a small model because there were at most 120 attempts.",
+        f"A dynamic program tracked scores and streaks to price early exits. Across five rounds, feedback changed {changed} choices against the starting prior. With at most 120 attempts, I preferred these counts to a neural policy.",
+    )
+    y = para(
+        y + 5,
+        f"The three readers hit the range together on {sum(e['metrics']['joint'] for e in log)} of five training dates. I kept the fifth update for this comparison and disabled learning on all later scores.",
     )
     y = section(y + 15, "Paired comparison on three dates")
     y += 14
@@ -136,7 +138,7 @@ def report(out: Path, name: str, log: list[dict], run: dict) -> Path:
         rows.append(
             [
                 title,
-                f"{round(9 * m['hit_rate'])}/9",
+                f"{m['hits']}/{m['sessions']}",
                 f"{m['distance']:.2f}",
                 str(m["worst"]),
                 f"{m['give_up_rate']:.0%}",
@@ -181,22 +183,21 @@ def report(out: Path, name: str, log: list[dict], run: dict) -> Path:
     ]
     y = para(
         y + 5,
-        f"Mean distance fell on {sum(x < 0 for x in changes)} dates, rose on {sum(x > 0 for x in changes)} and stayed flat on {changes.count(0)}. "
+        f"Distance fell on {sum(x < 0 for x in changes)} dates, rose on {sum(x > 0 for x in changes)} and held on {changes.count(0)}. All three readers hit the band on {run['summary']['baseline']['joint']}/3 initial and {run['summary']['adaptive']['joint']}/3 learned grids. "
         + (
-            "Three days give limited evidence about future dates."
+            "Three dates limit generalisation."
             if formal
-            else "Two dates also informed development. The official comparison is pending."
+            else "Historical practice only. Final results are pending."
         ),
     )
-    if not formal:
-        y = para(
-            y + 5,
-            "On 26 December, the sports and entertainment readers went from eight to six. The current affairs reader went from seven to eight. That regression explains why the worst miss stayed at two.",
-        )
+    y = para(
+        y + 6,
+        "While accuracy rewards every solve, the difficulty target penalises solving too many. The three dates offer little evidence about how real readers would respond.",
+    )
     y = section(y + 15, "Where the simulation falls short")
     y = para(
         y,
-        "These readers match phrases exactly but lack human background knowledge. Their confirmed letters are reliable. People can carry wrong guesses forward. I would test the same difficulty target with human solve times and voluntary exits before applying it to a daily feed.",
+        "Text retrieval favours familiar wording. People bring outside knowledge and carry wrong letters forward. My forecast approximates turn order. I would compare real solve times and exits before using it for daily recommendations.",
     )
     if y > 788:
         raise ValueError(f"Page too long: {y}")
